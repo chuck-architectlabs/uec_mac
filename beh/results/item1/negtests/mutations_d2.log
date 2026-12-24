@@ -1,0 +1,35 @@
+bytes_flipped                ast_UPK_001_bytes            FIRED  ast_UPK_001_bytes x667; also: -
+eop_err_always               ast_UPK_003_cause            FIRED  ast_UPK_003_cause x97; also: -
+first_segment_alone          ast_UPK_004_64b              FIRED  ast_UPK_004_64b x12; also: ast_UPK_009_HO3_ready, ast_UPK_009_HO5_fill, ast_UPK_TOP010_open64
+rxc_port_one_early           ast_UPK_005_port             FIRED  ast_UPK_005_port x200014; also: -
+beat_one_short               ast_UPK_005_fill             FIRED  ast_UPK_005_fill x2; also: -
+rxdesc_wrong_head            ast_UPK_006_order            FIRED  ast_UPK_006_order x293; also: -
+rxdesc_fifo0_kept_early      ast_UPK_006_no_early         FIRED  ast_UPK_006_no_early x2; also: ast_E11_RP_announced, ast_E11_W4_serve, ast_UPK_006_no_ovf, ast_UPK_006_order, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_take, ast_UPK_TOP010_beat
+rxdesc_fifo0_kept_ovf        ast_UPK_006_no_ovf           FIRED  ast_UPK_006_no_ovf x569; also: ast_E11_RP_announced, ast_E11_W4_serve, ast_UPK_006_no_early, ast_UPK_006_order, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_take, ast_UPK_TOP010_beat
+stat_len_plus1               ast_UPK_007_stat             FIRED  ast_UPK_007_stat x97; also: -
+stat_lane1_lost              ast_UPK_007_stat_time        FIRED  ast_UPK_007_stat_time x760; also: ast_UPK_007_stat
+err_code_shifted             ast_UPK_007_err              FIRED  ast_UPK_007_err x218; also: -
+beat_one_cycle_later         ast_UPK_008_budget           FIRED  ast_UPK_008_budget x1; also: ast_UPK_001_bytes, ast_UPK_007_stat
+eop_bytes_minus1             ast_UPK_009_HO1_segment      FIRED  ast_UPK_009_HO1_segment x97; also: -
+rule3_hold_off               ast_UPK_009_HO3_ready        FIRED  ast_UPK_009_HO3_ready x107; also: ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO1_segment, ast_UPK_TOP010_beat
+group_split                  ast_UPK_009_HO5_fill         FIRED  ast_UPK_009_HO5_fill x87; also: ast_UPK_005_fill, ast_UPK_TOP010_open64
+group_split_open64           ast_UPK_TOP010_open64        FIRED  ast_UPK_TOP010_open64 x87; also: ast_UPK_005_fill, ast_UPK_009_HO5_fill
+leftover_lost                ast_UPK_009_HO6_leftover     FIRED  ast_UPK_009_HO6_leftover x1450; also: ast_UPK_001_bytes, ast_UPK_005_fill, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO1_segment
+rxc_vld_always               ast_UPK_TOP010_beat          FIRED  ast_UPK_TOP010_beat x51; also: ast_UPK_009_HO3_ready
+shadow_hold_twice            ast_UPK_009_HO2_hp           FIRED  ast_UPK_009_HO2_hp x93; also: ast_UPK_009_HO3_ready
+inj_runt                     ast_UPK_unbuilt_drop         FIRED  ast_UPK_unbuilt_drop x1; also: -
+inj_portrst                  ast_UPK_unbuilt_port_rst     FIRED  ast_UPK_unbuilt_port_rst x1; also: ast_UPK_TOP010_beat
+rxdesc_fifo0_kept            ast_UPK_E11_take             FIRED  ast_UPK_E11_take x650; also: ast_E11_RP_announced, ast_E11_W4_serve, ast_UPK_006_no_early, ast_UPK_006_no_ovf, ast_UPK_006_order, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_TOP010_beat
+rptr_past_written            ast_UPK_E11_rptr_wptr        FIRED  ast_UPK_E11_rptr_wptr x12; also: ast_E11_RP_announced, ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_004_64b, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO1_segment, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use
+rptr_one_cycle_selftest      ast_UPK_E11_rptr_wptr        FIRED  ast_UPK_E11_rptr_wptr x2; also: -
+rptr_jump                    ast_UPK_E11_read_nw          FIRED  ast_UPK_E11_read_nw x156; also: ast_E11_RP_announced, ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_004_64b, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO1_segment, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_rptr_wptr
+rptr_frozen_ovf              ast_UPK_006_no_ovf           FIRED  ast_UPK_006_no_ovf x627; also: ast_UPK_001_bytes, ast_UPK_007_stat, ast_UPK_E11_discard
+rptr_wrong_port              ast_UPK_E11_read_announced   FIRED  ast_UPK_E11_read_announced x2734; also: ast_E11_RP_announced, ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_006_no_ovf, ast_UPK_007_stat, ast_UPK_E11_discard, ast_UPK_E11_rptr_wptr
+read_hp                      ast_UPK_E11_read_use         FIRED  ast_UPK_E11_read_use x8451; also: ast_UPK_001_bytes, ast_UPK_007_stat
+read_one_more                ast_UPK_E11_read_announced   FIRED  ast_UPK_E11_read_announced x190; also: ast_E11_RP_announced, ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_005_fill, ast_UPK_007_stat, ast_UPK_009_HO1_segment, ast_UPK_009_HO3_ready, ast_UPK_009_HO6_leftover, ast_UPK_E11_discard, ast_UPK_E11_read_use, ast_UPK_E11_rptr_wptr
+no_discard                   ast_UPK_E11_discard          FIRED  ast_UPK_E11_discard x8010; also: ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_006_no_ovf, ast_UPK_007_stat, ast_UPK_E11_read_nw
+lane_wrong_row               ast_UPK_001_bytes            FIRED  ast_UPK_001_bytes x301; also: -
+w4_fifo0_kept                ast_E11_W4_serve             FIRED  ast_E11_W4_serve x200016; also: ast_E11_RP_announced, ast_UPK_006_no_early, ast_UPK_006_no_ovf, ast_UPK_006_order, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_take, ast_UPK_TOP010_beat
+rp_past_written              ast_E11_RP_bound             FIRED  ast_E11_RP_bound x1; also: ast_E11_RP_announced, ast_UPK_001_bytes, ast_UPK_004_64b, ast_UPK_007_stat, ast_UPK_007_stat_time, ast_UPK_009_HO1_segment, ast_UPK_009_HO3_ready, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_rptr_wptr
+rp_one_more                  ast_E11_RP_announced         FIRED  ast_E11_RP_announced x4; also: ast_E11_RP_bound, ast_UPK_001_bytes, ast_UPK_005_fill, ast_UPK_007_stat, ast_UPK_009_HO1_segment, ast_UPK_009_HO3_ready, ast_UPK_009_HO6_leftover, ast_UPK_E11_discard, ast_UPK_E11_read_announced, ast_UPK_E11_read_use, ast_UPK_E11_rptr_wptr
+# 34/34 targets fired

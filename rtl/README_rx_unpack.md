@@ -3,12 +3,81 @@
 Spec rev 641 with rulings E5-E10, and E11 as "Ada message E11 Part B replacement.md", "Ada
 message E11 dropped words decision.md", "Ada message E11 read correction.md" (RC), its rulings and
 the RXU_BEAT_LAG ruling define it (interface: spec/step1-plan.md section 13, Rev 11); the messages
-rule over spec/step1-plan.md. The first section is the read correction's, the second E11 Part B's as
+rule over spec/step1-plan.md. The first section is uec_mac item 1's (the storage read as 32 word
+lanes; it changes only the read inside S1 and S2's word select), the next the read correction's, the second E11 Part B's as
 accepted at the Part C gate (its read port and register-free read path are superseded by the first,
 its loop and drop rules stand). The sections after them are the release design's plan and results
 ("Ada message tx_pack timing and rx_unpack RTL.md" Part B), kept as written: they still describe
 loops A and B, the lanes and STAT-RX, which E11 does not change; their RXDATA store, window and
-storage estimate are superseded by the E11 sections.
+storage estimate are superseded by the E11 sections. The section "Pipeline" is the current block
+diagram (uec_mac item 1).
+
+## uec_mac item 1: the storage read as 32 independent one-word lanes
+
+Authorized by Chuck (HANDOFF_pilotB.md, "Start here" item 1): rx_unpack reads `rx_wf_mem` as 32
+independent one-word lanes. Lane b holds a port's words n with n mod 32 = b, decodes its own row and
+reads at most one word a cycle; no rotation in the storage read cycle; S2 picks its words by lane.
+Storage addresses, `rx_wf_rptr`, RXDESC, read timing and mac_top's pins do not change.
+
+**What changed in rtl/rx_unpack.sv** (sha256 95bf4587a46bf80b; block diagram: section "Pipeline").
+
+| Item | pilotB-final (7dc79229) | Item 1 |
+| --- | --- | --- |
+| S1 read | two 32-word block selects (one-hot b0, and b1 = b0 rotated in the region), then a 64 -> 32-word rotation by rp[4:0], IN_W words in FIFO order | 32 word lanes: lane b's row is rp's row r0 when b >= rp mod 32, else the region's next row r1; one AND-OR of 8 or 16 rows per lane; no rotation |
+| R2 words | `s2_win_q[IN_W]`, place x = word rp + x | `s2_wl_q[32]`, lane b = the word n of rp .. rp + 31 with n mod 32 = b |
+| Lane position | `pos` = word number - rp (5 bits, `s1_itoff`, computed in parallel from X.start - rp, Y.start - rp) | `pos` = word number mod 32 (the item's word number's low 5 bits; `s1_itoff` and the subtractions removed) |
+| S2 word select | word j of IF-RXC lane i = `s2_win_q[pos + j]`, 0 when pos + j >= IN_W | `s2_wl_q[(pos + j) mod 32]` (a beat's words are all among rp .. rp + IN_W - 1, so no word it uses aliases; bytes past an EOP are masked as before) |
+| S2 header flags | DA in place x, length/type in x + 1 (0 past IN_W) | DA in lane b, length/type in lane (b + 1) mod 32 (a SOP segment, >= 4 words, is in the read) |
+| Flops | 3,437 / 3,728 / 3,633 (depth 2), 3,457 / 3,748 / 3,653 (depth 4) | the same on 16x2 and 8x4; 4x6 + 512 (32 lanes of 64 bits in R2 where IN_W = 24): 4,145 and 4,165 |
+
+**Pins.** All 715 runs x 4 variants (beh, txbeh_rxrtl, txrtl_rxbeh, txrtl_rxrtl) at depths 2 and 4:
+every dump byte-identical to pilotB-final's (`beh/results/item1/item1_sim_compare_*`; reference and its
+check: `beh/results/item0/README.md`). Lean: `beh/results/item1/README.md`.
+
+**Levels** (primary count, `syn/run.sh rx_unpack <w> --fast [--depth 4] --tag item1`; base = the same
+flow on pilotB-final's RTL in this repo, `--tag base`, equal to pilotB-final's figures):
+
+| Depth | Build | flop -> flop (gate < 15) | `rx_wf_mem` -> flop | read address (rp, port, speed) -> R2 words | base: flop -> flop / `rx_wf_mem` -> flop |
+| --- | --- | --- | --- | --- | --- |
+| 2 | 16x2 | **13** | **6** | 11 | 13 / 13 |
+| 2 | 8x4 | **12** | **6** | 10 | 13 / 13 |
+| 2 | 4x6 | **14** | **6** | 11 | 13 / 13 |
+| 4 | 16x2 | **13** | **5** | 11 | 14 / 14 |
+| 4 | 8x4 | **14** | **5** | 11 | 14 / 14 |
+| 4 | 4x6 | **13** | **5** | 13 | 13 / 13 |
+
+The read is no longer the deepest logic: the paths into R2 fall from 13-14 to 10-13 (address) and 5-6
+(data). The block's maximum is now set by logic this change does not touch or barely touches, at 12-14:
+S0's absolute word numbers (`aw_q` -> `s1_x_q.start`, `s1_awn_q`), loop A (`pkt_q` -> `pkt_q`), loop B's
+read end (`s1_x_q`, `s1_y_q` -> `lo_in_q.rp`) and S2's header flags (`s2_wl_q` -> `hdr_q`; on 4x6 its
+lane select grew from 24:1 to 32:1). The two 14s (4x6 depth 2, 8x4 depth 4) are on those paths; the same
+unchanged S0 and loop-A logic measures 12 to 14 across the six builds here and 13 to 14 in the base runs,
+so a level either way there is ABC's mapping of the whole block, not a change in that logic.
+
+**Widest fanout before buffering** (syn/scripts/fanout.py on the mapped netlist; the ten largest per
+build are in each report):
+
+| Depth | Build | widest (item 1) | widest read-address net (item 1) | base: widest |
+| --- | --- | --- | --- | --- |
+| 2 | 16x2 | 4,248 `s2_lane_q.pos` (S2 word select) | 176 (a lane row select) | 8,953 `lo_in_q.rp` bit 0 |
+| 2 | 8x4 | 4,783 `s2_lane_q.pos` | 201 | 9,138 `lo_in_q.rp` bit 0 |
+| 2 | 4x6 | 4,823 `s2_lane_q.pos` | 191 | 8,219 `lo_in_q.rp` bit 0 |
+| 4 | 16x2 | 4,315 `s2_lane_q.pos` | 1,131 `lo_in_q.rp` bit 5 | 13,128 `lo_in_q.rp` bit 5 |
+| 4 | 8x4 | 4,844 `s2_lane_q.pos` | 1,212 `lo_in_q.rp` bit 5 | 13,720 `lo_in_q.rp` bit 5 |
+| 4 | 4x6 | 4,856 `s2_lane_q.pos` | 865 `lo_in_q.rp` bit 5 | 13,176 `lo_in_q.rp` bit 5 |
+
+"Read-address net": a net whose input cone is only `lo_in_q.rp`, `s1_pt_q` and `s1_sp_q`. The widest
+nets are now S2's lane positions, each selecting 64-bit words for SEG_W words of its IF-RXC lane (the
+same structure as before: in the base their widest are 4,265 / 4,754 / 3,832 at depth 2 and 4,258 /
+4,769 / 3,894 at depth 4; on 4x6 the select now reaches 32 words instead of 24).
+
+**Checks.** No checker changed (they bind to ports only). Negative tests
+(beh/unit_rx_rtl/rtl_mutations.py): the 33 of pilotB-final apply unchanged (their text anchors are not
+in the read logic; each keeps its fault and target), and a new one, `lane_wrong_row` (word lane 0 reads
+rp's row even when its word is in the region's next row), fires `ast_UPK_001_bytes`: 34/34 at depth 2
+and at depth 4 (`beh/results/item1/negtests/`). None no longer applies. Unit bench
+(beh/unit_rx_rtl/run.sh): 90 / 90 pass at each depth. Lint: 0 warnings in rtl/rx_unpack.sv at either
+depth (rtl/results/lint_rx_unpack_*.log).
 
 ## E11 read correction: rx_unpack reads the storage and owns the read pointers
 
@@ -314,61 +383,78 @@ runs, so no directed bench run is added; a Step 1 run with drops would close 303
   bound checker reports both (`ast_UPK_unbuilt_*`). Cause forwarding (rxc_eop_err,
   rxc_err_cause, STAT-RX cause, the ERR-RX cause bits) is built.
 
-## Pipeline
+## Pipeline (block diagram, current: uec_mac item 1)
+
+Replaces the release's pipeline sketch and its stage text (which described the RXDATA entry store and
+window, gone since E11). Levels are the primary count (mapped netlist, buffers not counted, inverters
+counted), the maximum over the 3 builds at depths 2 and 4 (`syn/report_rx_unpack_<build>_item1[_d4].md`);
+`[n]` marks a stage's levels, `**[14]**` the critical paths (the gate is < 15).
 
 ```
- cycle t   (rx_slot)  S0: take + loop A ------------------------------> R1
- cycle t+1            S1: loop B (beat composition), lane fields, store -> R2 (IF-RXC control)
- cycle t+2            S2: word extraction + byte mask -> rxc_data;       IF-RXC out
-                          headers, STAT-RX/ERR-RX lanes -----------------> R3
- cycle t+3            STAT-RX, ERR-RX out
+          cycle t (rx_slot)                 cycle t+1                                  cycle t+2                     t+3
+          ---------- S0 ----------          ---------- S1 ----------                   ---------- S2 ----------      -- R3 --
+rx_slot_port --+
+rxdesc[p][0..1]+--> take visible heads --+-> R1: s1_pt_q s1_sp_q   --+-> loop B: k = min(...) (rules 5, 6) -+-> lo_q[p], lo_in_q  --> rx_wf_rptr[p]
+rxdesc_vld ----+    (nextj_q order) [<=10]|   s1_x_q s1_y_q (runs X,|   read end rd = it[k].pos or        |   (rp, leftover)       (= lo_q[p].rp, flops)
+rxdesc_deq <---'    loop A: pkt_q[p] **[14]**  Y: word numbers)     |   awn - H_p  **[14]**  ------------'
+                    word numbers from aw_q    s1_awn_q s1_hbw_q   |
+                    (aw_in) **[14]**          |                    +-> lane fields: sop eop eopb cause len, ---> R2: s2_lane_q --+-> rxc_vld/seg_vld/sop/eop/
+                                              |                    |   pos = word number mod 32 [<=11]                         |   eop_bytes/eop_err/cause (flops)
+                                              |                    |                                                           +-> rxc_data: lane i word j =
+lo_in_q.rp, s1_pt_q, s1_sp_q ----------------------------------------+-> 32 word lanes (below) [<=13]                            |   s2_wl_q[(pos+j) mod 32]
+rx_wf_mem[RX_WF_WORDS] (mac_core's storage) -------------------------+   rx_wf_mem -> lane [<=6] ------> R2: s2_wl_q[32] ------+   & byte mask [<=11] -> IF-RXC
+                                                                                                                                  +-> header flags per lane, SOP
+                                                                                                                                      lane's by pos, EOP lanes  --> R3 --> STAT-RX /
+                                                                                                                                      -> hdr_q[p], r3_* **[14]**    [3]  ERR-RX
+
+The storage read in S1: 32 independent one-word lanes (rx_wf_mem word a = row a / 32 of lane a mod 32;
+port p's word n is in lane n mod 32 because every region starts on a row)
+
+  lo_in_q.rp ---+-- sh = rp[4:0] ------------------------------+
+                +-- n0 = rp[5 +: 3|4]; n1 = n0 + 1               |
+  s1_pt_q, s1_sp_q: region size 2^(sp + WF_SRB) rows             |
+        r0 = {p bits, n0 bits}   r1 = {p bits, n1 bits}  [2]     |
+                 |                    |                          |
+     lane b (b = 0 .. 31):  rb = (b >= sh) ? r0 : r1  --> rb == k (k = 0 .. 7|15)  [3]
+                            word_b = OR_k (rb == k) & rx_wf_mem[32 k + b]   (AND-OR of 8|16 rows) [6|8]
+                            --> s2_wl_q[b]
+     read address path rp -> s2_wl_q: 11 / 10 / 11 at depth 2, 11 / 11 / 13 at depth 4 (16x2 / 8x4 / 4x6);
+     data path rx_wf_mem -> s2_wl_q: 6 / 6 / 6 and 5 / 5 / 5. No rotation: S2 picks a segment's words by lane.
 ```
 
-**S0, cycle t (inputs -> R1).** Port p = rx_slot_port. Select p's oldest RXDATA entry and its
-two RXDESC heads in write order (head `nextj[p]` first; descriptor rule 4), dequeue the slot's
-entries (combinational outputs: decode of rx_slot, n_ctrl and nextj), toggle `nextj[p]`.
-**Loop A** (per port: open, first, drop, H_p in words, L): from p's state and the two entries,
-compute the runs X and Y and the new state:
+**S0, cycle t (inputs -> R1).** Port p = rx_slot_port. p's visible RXDESC heads (at most 2, in write
+order: head `nextj_q[p]` first, descriptor rule 4) are taken and dequeued in this cycle
+(`rxdesc_deq`, combinational from rx_slot and `nextj_q`; E11 item 4); `nextj_q[p]` toggles when one
+entry is taken. **Loop A** (per port `pkt_q[p]`: first, drop, H_p in words, L) gives, from p's state
+and the entries, the slot's runs X (first entry's packet) and Y (second entry's) of ready segments
+(rules 2-4) and the new state: T = (continuation ? 8 x H_p : 0) + nb (nb includes a held third piece,
+E11 3.2); EOP entry: count = ceil(T / SEG_B), EOP bytes = (T - 1) mod SEG_B; otherwise full = T div
+SEG_B, hold = (T mod SEG_B = 0) (rule 3), r = full - hold, 0 until the packet's first F segments are
+ready (rule 4), and 0 for a dropped packet (its words are only passed, the dropped-words decision); a
+continuation that does not end its packet is decoded with nb = 128 (fact 2). Run starts are absolute
+word numbers: X at the first entry's words (SOP) or at H_p's first word (aw_in - H_p), Y after the
+first entry's words, the slot's end word `s1_awn_q` from parallel candidates; aw_in is `aw_q[p]`, or
+S1's `s1_awn_q` when the same port is in S1. The slot port's speed goes into R1 (`s1_sp_q`).
 
-- T = (continuation ? 8 x H_p : carry) + nb (9 bits);
-- EOP entry: count = ceil(T / SEG_B), EOP bytes = (T - 1) mod SEG_B, L = L + carry + nb;
-- otherwise: full = T div SEG_B, hold = (T mod SEG_B = 0) (rule 3: the piece ends at the
-  cycle's last byte, fact 2), r = full - hold, r = 0 while the packet's first F segments are not
-  all ready (rule 4 with F; the 64-byte rule is implied: F x SEG_B >= 64);
-  H_p' = T if r = 0, else SEG_W if hold, else T mod SEG_B (in words);
-- start word in the window: 32 - H_p (continuation), 32 - carry/8 (carried SOP), 32 + off/8.
+**S1, cycle t+1 (R1 -> R2).** **Loop B** (per port: the leftover of its last beat, `lo_q[p]`, with a
+working copy `lo_in_q` loaded at S0 from the array or from S1's own result for consecutive slots)
+composes the beat by rules 5 and 6: all of the leftover L first, then k = min(NUM_SEG - nL, SOP limit,
+EOP limit, nX + nY) segments of X ++ Y, less one when the cut would split a packet's first F segments;
+thermometer codes only. The read's end: the first segment of X ++ Y the beat does not take, or, when it
+takes them all, every announced word but the open good packet's H_p; rp moves there at the end of S1,
+and `rx_wf_rptr[p] = lo_q[p].rp` (flops). Lane fields (vld, sop, eop, EOP bytes, cause, ctl, L, pos)
+of the NUM_SEG IF-RXC lanes are one-hot selects of the items of L ++ X ++ Y; pos is the word lane of
+the segment's first word, its word number mod 32 (no subtraction of rp). **The read**: each of the 32
+word lanes reads one word of rp .. rp + 31 (its row: rp's row r0 for lanes b >= rp mod 32, else the
+region's next row r1) into R2 `s2_wl_q` (the beat uses at most IN_W of them; rulings 1 allow the rest).
 
-Loop A is one cycle (a 1.6T port has a slot every cycle): state[p] -> 8:1 port mux -> 9-bit add
--> small compare/select -> state[p]. Estimated 3 + 5 + 4 = 12 levels. Its input path (rxdesc
--> port and FIFO select -> add -> thermometer of the counts) is estimated at 13-14 levels:
-reported only (it would be under 15 even with mac_core's heads straight from flops).
-
-**S1, cycle t+1 (R1 -> R2).** **Loop B** (per port: the leftover of its last beat) composes the
-beat by handout rules 5 and 6. All of the leftover L goes first. With L's SOP and EOP flags
-(4 bits: X's SOP, Y's SOP, X's EOP, Y's EOP still unsent) and its count nL, the beat takes
-k = min(NUM_SEG - nL, SOP limit, EOP limit, nX + nY) segments of X ++ Y, less one when the cut
-would split a packet's first F segments. Every quantity is a thermometer code of at most
-2 x NUM_SEG bits (counts are <= NUM_SEG + 6): min is an AND, the limits are 2:1 selects of
-thermometers of nX, nX - 1, nX + nY, nX + nY - 1, the group rule a one-level fix-up, and the
-next leftover's count and flags AND-ORs of k with the one-hot nX and nX + nY. No adder.
-Estimated: 2 (flags) + 2 (select) + 2 (AND) + 2 (group) + 3 (next flags) + 1 (bypass) = 12.
-The working copy of the leftover is loaded one cycle ahead (at S0, for the port named by
-rx_slot) from the per-port array, or from S1's own next value when the same port is in S1
-(1.6T and clustered maps): no port mux inside the loop.
-Lane fields (position, sop, eop, EOP bytes, cause, L, ctl, valid) of the NUM_SEG lanes are
-3-bit index arithmetic on the runs, gated by k: estimated 12-13 levels to R2.
-The window registers (entries s-2, s-1, s of the port: the 2-entry store of port p read by
-an 8:1 mux, and R1's entry) are loaded into R2; the store shifts R1's entry in.
-
-**S2, cycle t+2 (R2 -> IF-RXC; R2 -> R3).** rxc_vld, seg_vld, sop, eop, eop_bytes, eop_err,
-err_cause and rxc_port are R2 flops. rxc_data: per lane, word j = window[pos + j], a 48:1 word
-mux on a registered position (6 levels) and the byte keep mask from the registered EOP byte
-count (3 levels, in parallel), AND: about 7 levels flop -> output.
-STAT-RX/ERR-RX: per lane the DA class and the length/type of a SOP segment (word 0 and 1 of the
-extracted lane: 48:1 mux + 48-bit compare, about 9), the packet's SOP lane for each EOP lane (or
-the port's stored header flags), first and second EOP lane to stat lanes 0 and 1: about 13
-levels to R3. STAT-RX comes the cycle after the beat that carries the packet's EOP segment
-(at most 2 EOP segments a beat, so at most 2 events a cycle).
+**S2, cycle t+2 (R2 -> IF-RXC; R2 -> R3).** rxc_vld, seg_vld, sop, eop, eop_bytes, eop_err, err_cause
+and rxc_port are R2 flops. rxc_data: IF-RXC lane i's word j is `s2_wl_q[(pos + j) mod 32]` (a 32:1
+word mux on a registered 5-bit lane number) with the byte keep mask from the registered EOP byte count.
+STAT-RX/ERR-RX: per word lane the DA class (word b) and the length/type flag (word lane b + 1); each
+SOP lane takes its own by pos; the packet's SOP lane for each EOP lane (or the port's stored header
+`hdr_q[p]`) and the first and second EOP lanes go to R3. STAT-RX comes the cycle after the beat that
+carries the packet's EOP segment (at most 2 a beat).
 
 ## Storage estimate
 

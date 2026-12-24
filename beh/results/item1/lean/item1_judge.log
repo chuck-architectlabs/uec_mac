@@ -1,0 +1,154 @@
+=== beh depth 2 2026-12-24T17:23:46+00:00
+build beh S16x2: ok (1 s)
+build beh S8x4: ok (1 s)
+build beh S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 715 of 715 runs have a stored verdict (rechecking 36, seed 2026)
+36 examples in 3 Grass jobs
+beh-card_random_sweep_cov_reset-j1: 9 examples judged, 9 pass; 300 s (queued 0 s)
+beh-card_random_sweep_cov_reset-j2: 25 examples judged, 25 pass; 266 s (queued 0 s)
+beh-card_random_sweep_cov_reset-j3: 2 examples judged, 2 pass; 150 s (queued 0 s)
+recheck: 36 reused verdicts rejudged, 0 mismatches
+this invocation: 715 runs, 715 without a failure; 
+=== beh depth 4 2026-12-24T17:31:13+00:00
+build beh_d4 S16x2: ok (1 s)
+build beh_d4 S8x4: ok (1 s)
+build beh_d4 S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 715 of 715 runs have a stored verdict
+this invocation: 715 runs, 715 without a failure; 
+=== txbeh_rxrtl depth 2 2026-12-24T17:31:41+00:00
+build txbeh_rxrtl S16x2: ok (1 s)
+build txbeh_rxrtl S8x4: ok (1 s)
+build txbeh_rxrtl S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 348 of 715 runs have a stored verdict (rechecking 18, seed 2026)
+385 examples in 23 Grass jobs
+txbeh_rxrtl-card_random_sweep_cov_reset-j1: 62 examples judged, 62 pass; 241 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j2: 18 examples judged, 18 pass; 227 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j3: 13 examples judged, 13 pass; 283 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j4: 9 examples judged, 9 pass; 327 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j5: 8 examples judged, 8 pass; 342 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j6: 5 examples judged, 5 pass; 379 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j7: 7 examples judged, 7 pass; 299 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j8: 38 examples judged, 38 pass; 447 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j9: 41 examples judged, 41 pass; 266 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j10: 16 examples judged, 16 pass; 233 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j11: 12 examples judged, 12 pass; 311 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j12: 9 examples judged, 9 pass; 331 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j13: 7 examples judged, 7 pass; 325 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j14: 5 examples judged, 5 pass; 321 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j15: 7 examples judged, 7 pass; 280 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j16: 48 examples judged, 48 pass; 350 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j17: 28 examples judged, 28 pass; 204 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j18: 16 examples judged, 16 pass; 243 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j19: 11 examples judged, 11 pass; 282 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j20: 8 examples judged, 8 pass; 264 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j21: 5 examples judged, 5 pass; 325 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j22: 8 examples judged, 8 pass; 239 s (queued 0 s)
+txbeh_rxrtl-card_random_sweep_cov_reset-j23: 4 examples judged, 4 pass; 320 s (queued 0 s)
+recheck: 18 reused verdicts rejudged, 0 mismatches
+this invocation: 715 runs, 715 without a failure; 
+=== txbeh_rxrtl depth 4 2026-12-24T18:31:29+00:00
+build txbeh_rxrtl_d4 S16x2: ok (1 s)
+build txbeh_rxrtl_d4 S8x4: ok (1 s)
+build txbeh_rxrtl_d4 S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 715 of 715 runs have a stored verdict
+this invocation: 715 runs, 715 without a failure; 
+=== txrtl_rxbeh depth 2 2026-12-24T18:31:56+00:00
+build txrtl_rxbeh S8x4: ok (1 s)
+build txrtl_rxbeh S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 127 of 715 runs have a stored verdict (rechecking 7, seed 2026)
+595 examples in 32 Grass jobs
+txrtl_rxbeh-card_random_sweep_cov_reset-j1: 14 examples judged, 14 pass; 406 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j2: 73 examples judged, 73 pass; 239 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j3: 27 examples judged, 27 pass; 276 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j4: 19 examples judged, 19 pass; 256 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j5: 14 examples judged, 14 pass; 235 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j6: 15 examples judged, 15 pass; 318 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j7: 10 examples judged, 10 pass; 357 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j8: 8 examples judged, 8 pass; 332 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j9: 5 examples judged, 5 pass; 410 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j10: 8 examples judged, 8 pass; 305 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j11: 9 examples judged, 9 pass; 439 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j12: 50 examples judged, 50 pass; 244 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j13: 45 examples judged, 45 pass; 247 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j14: 25 examples judged, 25 pass; 242 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j15: 16 examples judged, 16 pass; 225 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j16: 16 examples judged, 16 pass; 242 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j17: 12 examples judged, 12 pass; 277 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j18: 8 examples judged, 8 pass; 308 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j19: 7 examples judged, 7 pass; 267 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j20: 5 examples judged, 5 pass; 352 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j21: 7 examples judged, 7 pass; 247 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j22: 10 examples judged, 10 pass; 367 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j23: 56 examples judged, 56 pass; 223 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j24: 41 examples judged, 41 pass; 216 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j25: 24 examples judged, 24 pass; 203 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j26: 16 examples judged, 16 pass; 192 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j27: 16 examples judged, 16 pass; 197 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j28: 11 examples judged, 11 pass; 217 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j29: 8 examples judged, 8 pass; 270 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j30: 6 examples judged, 6 pass; 370 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j31: 8 examples judged, 8 pass; 220 s (queued 0 s)
+txrtl_rxbeh-card_random_sweep_cov_reset-j32: 6 examples judged, 6 pass; 378 s (queued 0 s)
+recheck: 7 reused verdicts rejudged, 0 mismatches
+this invocation: 715 runs, 715 without a failure; 
+=== txrtl_rxbeh depth 4 2026-12-24T19:51:04+00:00
+build txrtl_rxbeh_d4 S16x2: ok (1 s)
+build txrtl_rxbeh_d4 S8x4: ok (1 s)
+build txrtl_rxbeh_d4 S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 715 of 715 runs have a stored verdict
+this invocation: 715 runs, 715 without a failure; 
+=== txrtl_rxrtl depth 2 2026-12-24T19:51:33+00:00
+build txrtl_rxrtl S16x2: ok (1 s)
+build txrtl_rxrtl S8x4: ok (1 s)
+build txrtl_rxrtl S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+verdict reuse: 357 of 715 runs have a stored verdict (rechecking 18, seed 2026)
+376 examples in 24 Grass jobs
+txrtl_rxrtl-card_random_sweep_cov_reset-j1: 60 examples judged, 60 pass; 244 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j2: 18 examples judged, 18 pass; 228 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j3: 13 examples judged, 13 pass; 246 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j4: 9 examples judged, 9 pass; 295 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j5: 8 examples judged, 8 pass; 257 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j6: 5 examples judged, 5 pass; 348 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j7: 7 examples judged, 7 pass; 250 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j8: 4 examples judged, 4 pass; 457 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j9: 46 examples judged, 46 pass; 377 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j10: 29 examples judged, 29 pass; 226 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j11: 16 examples judged, 16 pass; 217 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j12: 11 examples judged, 11 pass; 254 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j13: 8 examples judged, 8 pass; 303 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j14: 6 examples judged, 6 pass; 233 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j15: 5 examples judged, 5 pass; 346 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j16: 7 examples judged, 7 pass; 232 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j17: 46 examples judged, 46 pass; 389 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j18: 27 examples judged, 27 pass; 200 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j19: 16 examples judged, 16 pass; 205 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j20: 11 examples judged, 11 pass; 258 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j21: 8 examples judged, 8 pass; 238 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j22: 5 examples judged, 5 pass; 426 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j23: 8 examples judged, 8 pass; 304 s (queued 0 s)
+txrtl_rxrtl-card_random_sweep_cov_reset-j24: 3 examples judged, 3 pass; 388 s (queued 0 s)
+recheck: 18 reused verdicts rejudged, 0 mismatches
+this invocation: 715 runs, 715 without a failure; 
+=== txrtl_rxrtl depth 4 2026-12-24T20:52:29+00:00
+build txrtl_rxrtl_d4 S16x2: ok (1 s)
+build txrtl_rxrtl_d4 S8x4: ok (1 s)
+build txrtl_rxrtl_d4 S4x6: ok (1 s)
+715 runs selected
+simulated 715 runs in 4 s: 715 sim pass
+verdict reuse: 715 of 715 runs have a stored verdict
+this invocation: 715 runs, 715 without a failure; 
+ITEM1_JUDGE_DONE 2026-12-24T20:52:58+00:00
