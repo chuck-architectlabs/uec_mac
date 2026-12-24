@@ -72,6 +72,10 @@ NO_DISCARD = [("        nst.hbw = '0;                       // rule 4: a dropped
 LATE_VIS = [("      for (int x = 0; x < MAX_PORTS; x++) nwr0[x] = nwr[x];   // written by the end of the cycle before last",
              "      for (int x = 0; x < MAX_PORTS; x++) nwr0[x] = nwr[x] - 1;")]
 DROPS = "+inject=drops +rxu_unbuilt_drop_ok"
+# uec_mac item 1 (32 word lanes): word lane 0 reads rp's row r0 even when its word is in the region's
+# next row r1 (rp mod 32 > 0): the lane reads the wrong row, so a beat carries a stale word.
+LANE_ROW = [("      rb       = (WL_W'(b) >= sh) ? r0 : r1;      // lane b's own row",
+             "      rb       = ((b == 0) || (WL_W'(b) >= sh)) ? r0 : r1;      // lane b's own row")]
 
 # (name, target assertion, RTL replacements or None, SVA replacements or None, SEG_W, tests, plusargs)
 CASES = [
@@ -130,6 +134,8 @@ CASES = [
     ("read_hp", "ast_UPK_E11_read_use", READ_HP, None, 16, ["pm4i", "pm8"], ""),
     ("read_one_more", "ast_UPK_E11_read_announced", READ_ONE_MORE, None, 16, ["pm4i"], ""),
     ("no_discard", "ast_UPK_E11_discard", NO_DISCARD, None, 16, ["pm1", "pm8"], DROPS),
+    # uec_mac item 1: the storage read by word lanes
+    ("lane_wrong_row", "ast_UPK_001_bytes", LANE_ROW, None, 16, ["pm1"], ""),
     # ---- beh/sva/rxwd_chk.sv (the behavioral agent's, from rx_unpack's interfaces) on the RTL
     ("w4_fifo0_kept", "ast_E11_W4_serve", DESC0_KEPT, None, 16, ["pm1"], ""),
     ("rp_past_written", "ast_E11_RP_bound", READ_PAST, None, 16, ["pm1"], ""),

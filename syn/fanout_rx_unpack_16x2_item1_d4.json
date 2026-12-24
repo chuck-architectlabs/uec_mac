@@ -1,0 +1,86 @@
+{
+ "module": "rx_unpack",
+ "netlist": "rx_unpack_16x2_item1_d4/rx_unpack_syn.json (mapped, before buffering)",
+ "rule": "load pins of non-buffer, non-inverter cells reached through buffers and inverters; clock and reset excluded",
+ "root_nets": 101433,
+ "histogram": {
+  ">128": 64,
+  "65-128": 121,
+  "33-64": 510,
+  "17-32": 133,
+  "9-16": 264,
+  "<=8": 100341
+ },
+ "top": [
+  {
+   "bit": 43472,
+   "net": "s2_lane_q.pos[0] bit 1",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4315,
+   "ports": 0
+  },
+  {
+   "bit": 36386,
+   "net": "s2_lane_q.pos[1] bit 0",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4260,
+   "ports": 0
+  },
+  {
+   "bit": 36378,
+   "net": "s2_lane_q.pos[1] bit 1",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4156,
+   "ports": 0
+  },
+  {
+   "bit": 43503,
+   "net": "s2_lane_q.pos[0] bit 0",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4137,
+   "ports": 0
+  },
+  {
+   "bit": 5,
+   "net": "rx_slot_port[0]",
+   "driver": "input port",
+   "fanout": 1418,
+   "ports": 0
+  },
+  {
+   "bit": 75721,
+   "net": "lo_in_q.rp bit 5",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 1131,
+   "ports": 0
+  },
+  {
+   "bit": 43479,
+   "net": "s2_lane_q.pos[0] bit 2",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 1090,
+   "ports": 0
+  },
+  {
+   "bit": 36368,
+   "net": "s2_lane_q.pos[1] bit 2",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 938,
+   "ports": 0
+  },
+  {
+   "bit": 6,
+   "net": "rx_slot_port[1]",
+   "driver": "input port",
+   "fanout": 661,
+   "ports": 0
+  },
+  {
+   "bit": 36374,
+   "net": "s2_lane_q.pos[1] bit 4",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 553,
+   "ports": 0
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+# Verilator 5.046 lint, build 8x4 (SEG_W 8): verilator --lint-only -Wall +define+MAC_SEG_W=8 +define+MAC_RX_DF_SLOT_DEPTH=2 beh/mac_top_pkg.sv rtl/rx_unpack.sv --top-module rx_unpack
+# warnings: 23 (0 in rtl/rx_unpack.sv; the rest UNUSEDPARAM in the shared package, see rtl/results/README_rx_unpack.md)
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:22:18: Parameter is not used: 'MAX_PKT_BYTES'
+                                              : ... note: In instance 'rx_unpack'
+   22 |   localparam int MAX_PKT_BYTES     = 9216;
+      |                  ^~~~~~~~~~~~~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.046
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:23:18: Parameter is not used: 'TX_DF_DEPTH'
+                                              : ... note: In instance 'rx_unpack'
+   23 |   localparam int TX_DF_DEPTH       = 256;
+      |                  ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:27:18: Parameter is not used: 'PCK_RD_DLY'
+                                              : ... note: In instance 'rx_unpack'
+   27 |   localparam int PCK_RD_DLY        = TX_DF_MEM_RD_LAT + 1;      
+      |                  ^~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:28:18: Parameter is not used: 'PCS_RTN_DLY'
+                                              : ... note: In instance 'rx_unpack'
+   28 |   localparam int PCS_RTN_DLY       = 7;
+      |                  ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:29:18: Parameter is not used: 'RX_FIFO_DEPTH_MAX'
+                                              : ... note: In instance 'rx_unpack'
+   29 |   localparam int RX_FIFO_DEPTH_MAX = 4;
+      |                  ^~~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:30:18: Parameter is not used: 'MC_LIST_N'
+                                              : ... note: In instance 'rx_unpack'
+   30 |   localparam int MC_LIST_N         = 8;
+      |                  ^~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:31:18: Parameter is not used: 'SEG_B'
+                                              : ... note: In instance 'rx_unpack'
+   31 |   localparam int SEG_B             = 8 * SEG_W;                 
+      |                  ^~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:35:18: Parameter is not used: 'RD_NW_W'
+                                              : ... note: In instance 'rx_unpack'
+   35 |   localparam int RD_NW_W           = 5;                         
+      |                  ^~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:36:18: Parameter is not used: 'SK_NW_W'
+                                              : ... note: In instance 'rx_unpack'
+   36 |   localparam int SK_NW_W           = 12;                        
+      |                  ^~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:39:18: Parameter is not used: 'UADDR_W'
+                                              : ... note: In instance 'rx_unpack'
+   39 |   localparam int UADDR_W           = AW + BANK_W;               
+      |                  ^~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:42:26: Parameter is not used: 'FCS_GENERATE'
+                                              : ... note: In instance 'rx_unpack'
+   42 |   localparam logic [1:0] FCS_GENERATE = 2'd0, FCS_PASS = 2'd1, FCS_CORRUPT = 2'd2;
+      |                          ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:42:47: Parameter is not used: 'FCS_PASS'
+                                              : ... note: In instance 'rx_unpack'
+   42 |   localparam logic [1:0] FCS_GENERATE = 2'd0, FCS_PASS = 2'd1, FCS_CORRUPT = 2'd2;
+      |                                               ^~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:42:64: Parameter is not used: 'FCS_CORRUPT'
+                                              : ... note: In instance 'rx_unpack'
+   42 |   localparam logic [1:0] FCS_GENERATE = 2'd0, FCS_PASS = 2'd1, FCS_CORRUPT = 2'd2;
+      |                                                                ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:44:26: Parameter is not used: 'TXW_FRAMING'
+                                              : ... note: In instance 'rx_unpack'
+   44 |   localparam logic [2:0] TXW_FRAMING = 3'd0, TXW_SEQ = 3'd1, TXW_RUNT = 3'd2, TXW_OVERSIZE = 3'd3,
+      |                          ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:44:46: Parameter is not used: 'TXW_SEQ'
+                                              : ... note: In instance 'rx_unpack'
+   44 |   localparam logic [2:0] TXW_FRAMING = 3'd0, TXW_SEQ = 3'd1, TXW_RUNT = 3'd2, TXW_OVERSIZE = 3'd3,
+      |                                              ^~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:44:62: Parameter is not used: 'TXW_RUNT'
+                                              : ... note: In instance 'rx_unpack'
+   44 |   localparam logic [2:0] TXW_FRAMING = 3'd0, TXW_SEQ = 3'd1, TXW_RUNT = 3'd2, TXW_OVERSIZE = 3'd3,
+      |                                                              ^~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:44:79: Parameter is not used: 'TXW_OVERSIZE'
+                                              : ... note: In instance 'rx_unpack'
+   44 |   localparam logic [2:0] TXW_FRAMING = 3'd0, TXW_SEQ = 3'd1, TXW_RUNT = 3'd2, TXW_OVERSIZE = 3'd3,
+      |                                                                               ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:45:26: Parameter is not used: 'TXW_DISABLED'
+                                              : ... note: In instance 'rx_unpack'
+   45 |                          TXW_DISABLED = 3'd4, TXW_OVERFLOW = 3'd5, TXW_CORRUPT = 3'd6;
+      |                          ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:45:47: Parameter is not used: 'TXW_OVERFLOW'
+                                              : ... note: In instance 'rx_unpack'
+   45 |                          TXW_DISABLED = 3'd4, TXW_OVERFLOW = 3'd5, TXW_CORRUPT = 3'd6;
+      |                                               ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:45:68: Parameter is not used: 'TXW_CORRUPT'
+                                              : ... note: In instance 'rx_unpack'
+   45 |                          TXW_DISABLED = 3'd4, TXW_OVERFLOW = 3'd5, TXW_CORRUPT = 3'd6;
+      |                                                                    ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:46:26: Parameter is not used: 'TXR_OK'
+                                              : ... note: In instance 'rx_unpack'
+   46 |   localparam logic [1:0] TXR_OK = 2'd0, TXR_UNDERRUN = 2'd1, TXR_UERR = 2'd2;
+      |                          ^~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:46:41: Parameter is not used: 'TXR_UNDERRUN'
+                                              : ... note: In instance 'rx_unpack'
+   46 |   localparam logic [1:0] TXR_OK = 2'd0, TXR_UNDERRUN = 2'd1, TXR_UERR = 2'd2;
+      |                                         ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: beh/mac_top_pkg.sv:46:62: Parameter is not used: 'TXR_UERR'
+                                              : ... note: In instance 'rx_unpack'
+   46 |   localparam logic [1:0] TXR_OK = 2'd0, TXR_UNDERRUN = 2'd1, TXR_UERR = 2'd2;
+      |                                                              ^~~~~~~~
+%Error: Exiting due to 23 warning(s)

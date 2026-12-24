@@ -1,0 +1,25 @@
+
+15. Printing statistics.
+
+=== rx_unpack ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     9306 wires
+   161492 wire bits
+      161 public wires
+    43850 public wire bits
+       33 ports
+    35020 port bits
+   121552 cells
+    37281   $_AND_
+      417   $_DFF_PN0_
+     2048   $_DFF_P_
+    40916   $_MUX_
+     2971   $_NOT_
+    35859   $_OR_
+      280   $_SDFFCE_PP0P_
+     1264   $_SDFFE_PP0P_
+      156   $_SDFF_PP0_
+      360   $_XOR_
+

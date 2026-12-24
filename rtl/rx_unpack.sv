@@ -16,8 +16,8 @@
 // Built: handout rules 1-6 with the "next" form of rule 3; every RXDESC entry the port shows taken
 // (and dequeued) in its rx_slot cycle (E11 item 4); the RX data read from mac_core's word FIFO storage
 // directly (read correction): rx_unpack keeps each port's read pointer (rx_wf_rptr, flops, the words
-// passed since the port's clear, mod 2 x RX_WF_WORDS), reads in S1 the IN_W words from the slot's
-// port's pointer and moves it past the beat's words and those of dropped packets in front of them or
+// passed since the port's clear, mod 2 x RX_WF_WORDS), reads in S1 the 32 words from the slot's
+// port's pointer, one per word lane (uec_mac item 1; the beat uses at most IN_W), and moves it past the beat's words and those of dropped packets in front of them or
 // among them (the dropped-words decision); one beat per rx_slot, exactly UPK_DLY = 2 cycles after it
 // (REQ-UPK-008: 3 clk_txc after the slot's RXDESC write); the EOP entry's cause on the EOP segment
 // (REQ-UPK-003); one STAT-RX event per delivered packet, the cycle after the beat that carries its
@@ -50,21 +50,28 @@
 //
 // Word coordinates: per port, word number n (mod 2^RX_WF_PW, the pointers' count) counts the port's
 // frame words in FIFO order from its clear; aw_q is the next one to be announced, rp (in the leftover
-// state, = rx_wf_rptr) the next one to be read. A segment is at word n, SEG_W words; its place in a
-// read is n - rp. Loop A works relative to the slot's first announced word and S0 adds it (aw_q, or
-// S1's result for a port's consecutive slots) to the runs and the slot's end, into R1.
+// state, = rx_wf_rptr) the next one to be read. A segment is at word n, SEG_W words. The storage is
+// read as 32 independent one-word lanes (uec_mac item 1, Chuck's authorization in HANDOFF_pilotB.md
+// "Start here" item 1): word lane b holds a port's words n with n mod 32 = b (the pool address's low 5
+// bits, since every region starts on a 32-word row), decodes its own row and reads at most one word a
+// cycle; a read of the IN_W <= 32 words from rp so takes each word n in rp .. rp + 31 from lane
+// n mod 32, with no rotation, and S2 picks a segment's word j from lane (n + j) mod 32. Loop A works
+// relative to the slot's first announced word and S0 adds it (aw_q, or S1's result for a port's
+// consecutive slots) to the runs and the slot's end, into R1.
 //
 // Pipeline (one clock, A3: clk_txc):
 //   S0, cycle t (rx_slot): take and dequeue the port's visible RXDESC entries (0, 1 or 2, in write
 //       order); loop A: the open-packet state and the slot's runs X (first entry's packet) and Y
 //       (second entry's packet) of ready segments (rules 2-4), their word numbers.
 //   S1, t + 1: loop B: the beat (rules 5, 6): the leftover first, then a prefix of X ++ Y; the lane
-//       fields into R2 (the IF-RXC control outputs are R2 flops); the storage read: the IN_W words from
-//       rp into R2 (two 32-word block selects and a rotation); rp moves to the first segment the beat
-//       does not take, or, when it takes them all, to the open good packet's H_p (dropped packets'
-//       words are passed with them).
-//   S2, t + 2: the beat on IF-RXC: rxc_data = per lane SEG_W words at the lane's place in the R2
-//       window, bytes after an EOP masked; the STAT-RX events' lanes and header flags into R3.
+//       fields into R2 (the IF-RXC control outputs are R2 flops); the storage read: each of the 32
+//       word lanes reads its word of rp .. rp + 31 (its row: rp's, or the region's next row for lanes
+//       below rp mod 32) into R2, no rotation; rp moves to the first segment the beat does not take,
+//       or, when it takes them all, to the open good packet's H_p (dropped packets' words are passed
+//       with them).
+//   S2, t + 2: the beat on IF-RXC: rxc_data = per IF-RXC lane SEG_W words, word j from word lane
+//       (n + j) mod 32 of R2 (n: the segment's word number), bytes after an EOP masked; the STAT-RX
+//       events' lanes and header flags into R3.
 //   R3, t + 3: STAT-RX / ERR-RX out (the header select only).
 module rx_unpack
   import mac_top_pkg::*;
@@ -130,13 +137,12 @@ module rx_unpack
   // 32 when an entry is taken, beh/tools/rx_word_walk.py, plus a cycle's 16), so differences are exact.
   localparam int unsigned WIX_W      = RX_WF_PW;
   localparam int unsigned WF_S       = RX_WF_S;                      // words of one 200G slot of the map (32, 64)
-  localparam int unsigned WF_B       = 32;                           // words of a read block (>= IN_W)
-  localparam int unsigned WF_BB      = $clog2(WF_B);
-  localparam int unsigned WF_NB      = RX_WF_WORDS / WF_B;           // blocks of the pool (8, 16)
-  localparam int unsigned WF_NBB     = $clog2(WF_NB);
-  localparam int unsigned WF_SBB     = $clog2(WF_S / WF_B);          // blocks of a slot, log2 (0, 1)
+  localparam int unsigned WL_N       = 32;                           // word lanes of the storage (>= IN_W)
+  localparam int unsigned WL_W       = $clog2(WL_N);                 // a word's lane: word number mod 32
+  localparam int unsigned WF_NR      = RX_WF_WORDS / WL_N;           // rows of the pool (8, 16)
+  localparam int unsigned WF_NRB     = $clog2(WF_NR);
+  localparam int unsigned WF_SRB     = $clog2(WF_S / WL_N);          // rows of a slot, log2 (0, 1)
   localparam int unsigned POS_W      = WIX_W;                        // a segment's word number
-  localparam int unsigned ROFF_W     = $clog2(IN_W);                 // a word's place in a read
   localparam int unsigned CAUSE_W    = 8;                            // D14 cause vector
   localparam int unsigned ERR_W      = 11;                           // ERR-RX code bits
   localparam int unsigned LEN_BITS   = LEN_W;
@@ -156,9 +162,9 @@ module rx_unpack
   localparam logic [LT_BITS-1:0] LT_OOR_HI = LT_BITS'(1535);
   localparam int unsigned DA_BITS    = 6 * BYTE_BITS;
 
-  if (2 * NX_MAX < 2 * N_SEGS || SEG_BYTES > CYC_BYTES || SEG_WORDS < 2 || IN_W > (1 << ROFF_W) ||
-      IN_W > WF_B || WF_S < WF_B || (WF_S & (WF_S - 1)) != 0 || RX_WF_WORDS != N_PORTS * WF_S) begin : g_chk_sizes
-    $error("rx_unpack: thermometers need 2 x NX_MAX >= 2 x NUM_SEG; a segment fits a cycle; a read fits two pool blocks");
+  if (2 * NX_MAX < 2 * N_SEGS || SEG_BYTES > CYC_BYTES || SEG_WORDS < 2 ||
+      IN_W > WL_N || WF_S < WL_N || (WF_S & (WF_S - 1)) != 0 || RX_WF_WORDS != N_PORTS * WF_S) begin : g_chk_sizes
+    $error("rx_unpack: thermometers need 2 x NX_MAX >= 2 x NUM_SEG; a segment fits a cycle; a read fits the 32 word lanes, regions start on a row");
   end
 
   // ======================================================================
@@ -225,7 +231,7 @@ module rx_unpack
     logic [CAUSE_W-1:0]  cause;
     logic                ctl;
     logic [LEN_BITS-1:0] len;
-    logic [ROFF_W-1:0]   pos;     // place of its first word in the beat's read
+    logic [WL_W-1:0]     pos;     // word lane of its first word (its word number mod 32)
   } lane_t;
 
 
@@ -578,20 +584,15 @@ module rx_unpack
     end
   end
 
-  // Owns: s1_it, s1_itoff. Item n of X ++ Y: in X when n < nX (word X.start + n x SEG_W), else Y's
+  // Owns: s1_it. Item n of X ++ Y: in X when n < nX (word X.start + n x SEG_W), else Y's
   // segment n - nX (Y.start + (n - nX) x SEG_W, selected by the one-hot nX: no adder on a count);
-  // sop on a run's first segment, eop on its last (nX + nY - 1 for Y). Its place in the read, in
-  // parallel: (X.start - rp) or (Y.start - rp), in ROFF_W + 1 bits (a place is at most IN_W), plus the
-  // same constant.
-  logic [ROFF_W-1:0]  s1_itoff [N_ITEMS];
+  // sop on a run's first segment, eop on its last (nX + nY - 1 for Y). Its word lane is its word
+  // number mod 32 (no subtraction of rp: the lanes hold words by word number).
   always_comb begin : s1_items
     logic [TN_W-1:0]    tx;
     logic [N_ITEMS:0]   onex, onen;
     logic [POS_W-1:0]   yp;
-    logic [ROFF_W-1:0]  dx, dy, yo;
     logic               inx;
-    dx = ROFF_W'(s1_x_q.start - lo_in_q.rp);
-    dy = ROFF_W'(s1_y_q.start - lo_in_q.rp);
     tx = TN_W'(s1_x_q.nth);
     for (int m = 0; m <= N_ITEMS; m++) begin
       onex[m] = ((m == 0) ? 1'b1 : tx[(m == 0) ? 0 : m-1]) && !tx[(m < TN_W) ? m : 0];
@@ -600,14 +601,11 @@ module rx_unpack
     for (int n = 0; n < N_ITEMS; n++) begin
       inx = tx[n];
       yp  = '0;
-      yo  = '0;
       for (int m = 0; m <= n; m++) begin
         yp = yp | ({POS_W{onex[m]}} & (s1_y_q.start + POS_W'((n - m) << SEGW_SH)));
-        yo = yo | ({ROFF_W{onex[m]}} & (dy + ROFF_W'((n - m) << SEGW_SH)));
       end
       s1_it[n].inx = inx;
       s1_it[n].pos = inx ? s1_x_q.start + POS_W'(n << SEGW_SH) : yp;
-      s1_itoff[n]  = inx ? dx + ROFF_W'(n << SEGW_SH) : yo;
       s1_it[n].sop = inx ? (s1_x_q.sop && n == 0) : (s1_y_q.sop && onex[n]);
       s1_it[n].eop = inx ? (s1_x_q.eop && onex[n+1]) : (s1_y_q.eop && onen[n+1]);
     end
@@ -713,75 +711,54 @@ module rx_unpack
   end
 
   // ---------------------------------------------------------------- the storage read (S1)
-  logic [WORD_BITS-1:0] s1_win [IN_W];      // the port's IN_W words from rp, in FIFO order
+  logic [WORD_BITS-1:0] s1_wl [WL_N];       // word lane b: the port's word n of rp .. rp + 31, n mod 32 = b
 
-  // Owns: s1_win. Port p of speed k x 200G owns pool words p x S .. (p + k) x S - 1 (S = RX_WF_S, p
-  // aligned to k); its word n is at p x S + (n mod k x S) (E11 read correction 2). The pool is read in
-  // WF_B = 32-word blocks (8 at RX_DF_SLOT_DEPTH 2, 16 at 4): block bit j of word n comes from n
-  // where the port's region (k x S / 32 blocks) covers it, else from p, and the IN_W <= 32 words from
-  // rp lie in rp's block b0 and the next block of the region b1 (b0 again when the region is one block):
-  // two block selects, then a rotation of {b0, b1} by rp's low 5 bits. Inputs: flops (rp, the S1
-  // port), the static cfg_port_speed and the pool (a slot's words, written in the cycle before its
-  // rx_slot, are read at rx_slot + 1). R2 holds the window as read (rulings 1).
+  // Owns: s1_wl. Port p of speed k x 200G owns pool words p x S .. (p + k) x S - 1 (S = RX_WF_S, p
+  // aligned to k); its word n is at p x S + (n mod k x S) (E11 read correction 2). The pool is 32 word
+  // lanes of WF_NR rows (8 at RX_DF_SLOT_DEPTH 2, 16 at 4; uec_mac item 1): pool word a is row a / 32
+  // of lane a mod 32, and since every region starts on a row, port word n is in lane n mod 32. The
+  // read takes the 32 words rp .. rp + 31 (the IN_W <= 32 the beat can use among them, rulings 1):
+  // lane b holds the one with n mod 32 = b, in rp's row r0 when b >= rp mod 32, else in the region's
+  // next row r1 (r0 again when the region is one row). A row's bits below the region's size,
+  // 2^(sp + WF_SRB) rows, come from n (r1: n + 1, wrapping in the region), the rest from p. Each lane
+  // decodes its own row and reads one word; no rotation. Inputs: flops (rp, the S1 port), the static
+  // cfg_port_speed (s1_sp_q) and the pool (a slot's words, written in the cycle before its rx_slot, are
+  // read at rx_slot + 1). R2 holds the 32 lane words as read.
   always_comb begin : s1_storage_read
-    logic [1:0]                 sp;
-    logic [WF_NBB-1:0]          b0, n0;
-    logic [WF_NB-1:0]           oh0, oh1;
-    logic [WF_NB-1:0]           rot [4];
-    logic [WORD_BITS-1:0]       blk0 [WF_B];
-    logic [WORD_BITS-1:0]       blk1 [WF_B];
-    logic [WORD_BITS-1:0]       cat [2 * WF_B];
-    logic [WF_BB-1:0]           sh;
-    logic [WF_BB:0]             ix;
+    logic [1:0]          sp;
+    logic [WF_NRB-1:0]   n0, n1, r0, r1, rb;
+    logic [WL_W-1:0]     sh;
     sp = s1_sp_q;
-    n0 = lo_in_q.rp[WF_BB +: WF_NBB];
-    for (int j = 0; j < int'(WF_NBB); j++) begin
-      // the region holds 2^(sp + WF_SBB) blocks: bits below that from n, the rest from p
-      if (int'(sp) + int'(WF_SBB) > j) begin
-        b0[j] = n0[j];
+    sh = lo_in_q.rp[WL_W-1:0];
+    n0 = lo_in_q.rp[WL_W +: WF_NRB];
+    n1 = n0 + 1'b1;
+    for (int j = 0; j < int'(WF_NRB); j++) begin
+      // the region holds 2^(sp + WF_SRB) rows: bits below that from n, the rest from p
+      if (int'(sp) + int'(WF_SRB) > j) begin
+        r0[j] = n0[j];
+        r1[j] = n1[j];
       end else begin
-        b0[j] = s1_pt_q[j - int'(WF_SBB)];
+        r0[j] = s1_pt_q[j - int'(WF_SRB)];
+        r1[j] = s1_pt_q[j - int'(WF_SRB)];
       end
     end
-    for (int k = 0; k < WF_NB; k++) begin
-      oh0[k] = (b0 == WF_NBB'(k));
-    end
-    // b1: the next block of the region, b0 + 1 within aligned groups of 2^(sp + WF_SBB) blocks: oh0
-    // rotated by one inside each group (one rotation per speed, the speed picks).
-    for (int c = 0; c < 4; c++) begin
-      for (int k = 0; k < WF_NB; k++) begin
-        int g, base;
-        g    = 1 << ((c + int'(WF_SBB) < int'(WF_NBB)) ? c + int'(WF_SBB) : int'(WF_NBB));
-        base = (k / g) * g;
-        rot[c][k] = oh0[base + ((k - base + g - 1) % g)];
+    for (int b = 0; b < WL_N; b++) begin
+      rb       = (WL_W'(b) >= sh) ? r0 : r1;      // lane b's own row
+      s1_wl[b] = '0;
+      for (int k = 0; k < WF_NR; k++) begin
+        s1_wl[b] = s1_wl[b] | ({WORD_BITS{rb == WF_NRB'(k)}} & rx_wf_mem[k * WL_N + b]);
       end
-    end
-    oh1 = rot[sp];
-    for (int w = 0; w < WF_B; w++) begin
-      blk0[w] = '0;
-      blk1[w] = '0;
-      for (int k = 0; k < WF_NB; k++) begin
-        blk0[w] = blk0[w] | ({WORD_BITS{oh0[k]}} & rx_wf_mem[k * WF_B + w]);
-        blk1[w] = blk1[w] | ({WORD_BITS{oh1[k]}} & rx_wf_mem[k * WF_B + w]);
-      end
-      cat[w]        = blk0[w];
-      cat[WF_B + w] = blk1[w];
-    end
-    sh = lo_in_q.rp[WF_BB-1:0];
-    for (int x = 0; x < IN_W; x++) begin
-      ix        = {1'b0, sh} + (WF_BB+1)'(x);
-      s1_win[x] = cat[ix];
     end
   end
 
-  // R2: the beat's words as read (the window from rp; rulings 1: it may hold words the beat does not
-  // use). Not per port: rx_unpack holds no frame byte per port, only the beat it is building.
-  logic [WORD_BITS-1:0] s2_win_q [IN_W];
+  // R2: the 32 lane words as read (rulings 1: it may hold words the beat does not use). Not per port:
+  // rx_unpack holds no frame byte per port, only the beat it is building.
+  logic [WORD_BITS-1:0] s2_wl_q [WL_N];
 
-  // Owns: s2_win_q. No reset: a word is used only by lanes of the beat that read it.
-  always_ff @(posedge clk_txc) begin : r2_window
-    for (int x = 0; x < IN_W; x++) begin
-      s2_win_q[x] <= s1_win[x];
+  // Owns: s2_wl_q. No reset: a word is used only by lanes of the beat that read it.
+  always_ff @(posedge clk_txc) begin : r2_lane_words
+    for (int b = 0; b < WL_N; b++) begin
+      s2_wl_q[b] <= s1_wl[b];
     end
   end
 
@@ -790,13 +767,13 @@ module rx_unpack
 
   // Owns: s1_lane. Lane i of the beat (wire order) is item i of L ++ X ++ Y: L's items are the
   // previous slot's items k' + i (lo_in_q); the rest are items i - nL of X ++ Y. Valid when
-  // i < nL + k. One-hot selects only; a lane's place in the read is its word number - rp.
+  // i < nL + k. One-hot selects only; a lane's pos is the word lane of its first word (word number
+  // mod 32).
   always_comb begin : s1_lanes
     logic [N_SEGS:0]   nloh, kpoh;          // one-hot of nL and of the previous k
     item_t             ip, ic;
     tail_t             tp, tc;
     logic              prev, kk;
-    logic [ROFF_W-1:0] oc;
     for (int m = 0; m <= N_SEGS; m++) begin
       nloh[m] = ((m == 0) ? 1'b1 : lo_in_q.nl_th[(m == 0) ? 0 : m-1]) &&
                 ((m == N_SEGS) ? 1'b1 : !lo_in_q.nl_th[(m == N_SEGS) ? 0 : m]);
@@ -807,13 +784,11 @@ module rx_unpack
       prev = lo_in_q.nl_th[i];
       ip = '0;
       ic = '0;
-      oc = '0;
       kk = 1'b0;
       for (int m = 0; m <= N_SEGS; m++) begin
         ip = ip | ({$bits(item_t){kpoh[m]}} & lo_in_q.it[m + i]);
         if (m <= i) begin
           ic = ic | ({$bits(item_t){nloh[m]}} & s1_it[i - m]);
-          oc = oc | ({ROFF_W{nloh[m]}} & s1_itoff[i - m]);
           kk = kk | (nloh[m] && s1_kth[i - m]);
         end else begin
           ic = ic;
@@ -829,7 +804,7 @@ module rx_unpack
       s1_lane[i].cause = prev ? tp.cause : tc.cause;
       s1_lane[i].ctl   = prev ? tp.ctl : tc.ctl;
       s1_lane[i].len   = prev ? tp.len : tc.len;
-      s1_lane[i].pos   = prev ? ROFF_W'(ip.pos - lo_in_q.rp) : oc;
+      s1_lane[i].pos   = prev ? ip.pos[WL_W-1:0] : ic.pos[WL_W-1:0];
     end
   end
 
@@ -858,41 +833,42 @@ module rx_unpack
   // ======================================================================
   // S2, cycle t + 2: the beat on IF-RXC, from the beat's words read in S1
   // ======================================================================
-  logic [WORD_BITS-1:0] rd_word [IN_W];     // the read's words, oldest first
-  hdr_t                 rd_hdr [IN_W];      // header flags of a packet starting at read word x
+  logic [WORD_BITS-1:0] rd_word [WL_N];     // the read's words by word lane
+  hdr_t                 rd_hdr [WL_N];      // header flags of a packet starting at lane b's word
 
-  // Owns: rd_word, rd_hdr. The beat's words, place 0 at the beat's rp, and a packet's header flags
-  // (STAT-RX) for every place it could start at: DA in word x, bytes 12, 13 in word x + 1 (a packet
-  // starts on a word); a SOP lane selects its own by its place. DA class (spec
+  // Owns: rd_word, rd_hdr. The read's words by word lane, and a packet's header flags (STAT-RX) for
+  // every lane it could start at: DA in lane b's word n, bytes 12, 13 in word n + 1, lane (b + 1) mod
+  // 32 (a packet starts on a word, and its first segment, at least 4 words, is in the read); a SOP
+  // lane selects its own by its word lane. DA class (spec
   // <sig-stat-rx-mc-stat-rx-bc-stat-rx-ctl>): broadcast = all ones; multicast = group bit (bit 0 of
   // byte 0) and not broadcast. oor: 1501 <= bytes 12..13 <= 1535 (spec <sig-stat-rx-oor>).
   always_comb begin : s2_read_words
     logic [LT_BITS-1:0] lt;
-    for (int x = 0; x < IN_W; x++) begin
-      rd_word[x] = s2_win_q[x];
+    for (int b = 0; b < WL_N; b++) begin
+      rd_word[b] = s2_wl_q[b];
     end
-    for (int x = 0; x < IN_W; x++) begin
-      rd_hdr[x].bc     = (rd_word[x][WORD_BITS-1 -: DA_BITS] == '1);
-      rd_hdr[x].mc     = rd_word[x][WORD_BITS-BYTE_BITS] && !rd_hdr[x].bc;
-      lt               = (x + 1 < IN_W) ? rd_word[(x + 1 < IN_W) ? x + 1 : x][WORD_BITS-1-4*BYTE_BITS -: LT_BITS] : '0;
-      rd_hdr[x].lt_oor = (lt >= LT_OOR_LO) && (lt <= LT_OOR_HI);
+    for (int b = 0; b < WL_N; b++) begin
+      rd_hdr[b].bc     = (rd_word[b][WORD_BITS-1 -: DA_BITS] == '1);
+      rd_hdr[b].mc     = rd_word[b][WORD_BITS-BYTE_BITS] && !rd_hdr[b].bc;
+      lt               = rd_word[(b + 1) % WL_N][WORD_BITS-1-4*BYTE_BITS -: LT_BITS];
+      rd_hdr[b].lt_oor = (lt >= LT_OOR_LO) && (lt <= LT_OOR_HI);
     end
   end
 
   // Owns: rxc_vld, rxc_port, rxc_seg_vld, rxc_sop, rxc_eop, rxc_eop_bytes, rxc_eop_err,
   // rxc_err_cause, rxc_data. Lane i is segment NUM_SEG-1-i (the first on the wire,
-  // spec <d1> client order); its wire word j is word pos + j of the read, in internal order (word
-  // SEG_W-1-j of the segment). Bytes after an EOP segment's last byte and invalid lanes are 0.
+  // spec <d1> client order); its wire word j is the read's word in word lane (pos + j) mod 32, in
+  // internal order (word SEG_W-1-j of the segment). Bytes after an EOP segment's last byte and invalid lanes are 0.
   // rxc_port is the slot's port every cycle (D16, spec <sig-rxc-port>).
   always_comb begin : s2_beat
-    logic [ROFF_W:0]         ix;
+    logic [WL_W-1:0]         ix;
     logic [WORD_BITS-1:0]    w;
     logic [EOPB_W-1:0]       bi;
     logic                    keep;
     logic                    lv, le;
     logic [EOPB_W-1:0]       lb;
     logic [CAUSE_W-1:0]      lc;
-    logic [ROFF_W-1:0]       lp;
+    logic [WL_W-1:0]         lp;
     rxc_vld       = s2_vld_q;
     rxc_port      = s2_pt_q;
     rxc_data      = '0;
@@ -921,12 +897,8 @@ module rx_unpack
         rxc_err_cause[(N_SEGS-1-i)*CAUSE_W +: CAUSE_W] = '0;
       end
       for (int j = 0; j < SEG_WORDS; j++) begin
-        ix = {1'b0, lp} + (ROFF_W+1)'(j);
-        if (ix < (ROFF_W+1)'(IN_W)) begin
-          w = rd_word[ix[ROFF_W-1:0]];
-        end else begin
-          w = '0;
-        end
+        ix = lp + WL_W'(j);                 // mod 32
+        w  = rd_word[ix];
         for (int b = 0; b < WORD_BYTES; b++) begin
           bi   = EOPB_W'((j << WB_SH) + b);
           keep = lv && (!le || bi <= lb);

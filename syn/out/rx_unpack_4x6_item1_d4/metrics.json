@@ -1,0 +1,21 @@
+{
+ "out": "/home/chuck/uec_mac/mac_top_pack_unpack_pilot/syn/out/rx_unpack_4x6_item1_d4",
+ "versions": "module=rx_unpack build=4x6 SEG_W=4 mode=fast corner=TT vt=R period=640ps\nrtl: rtl/rx_unpack.sv sha256 95bf4587a46bf80b (git e3f63a5-dirty)\npkg: beh/mac_top_pkg.sv sha256 dd3c4490bd9bec77\nadder_map: 0\nabc_script: ORFS abc_speed.script\ngate_inputs: rx_wf_mem*\ndefines: MAC_RX_DF_SLOT_DEPTH=4\nyosys: Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /opt/rh/gcc-toolset-14/root/usr/bin/c++ 14.2.1) [github.com/The-OpenROAD-Project/yosys at HEAD]\norfs: /mnt/hw/tools/default-eda-toolchain/payloads/orfs/26Q4-529-gf5504444e/flow\ndate: 2026-12-24T17:15:01+00:00\n",
+ "stages": {},
+ "yosys_area_um2": 12989.51154,
+ "yosys_cells": 124551,
+ "scan": {
+  "chains_sdf": null,
+  "n_async": null,
+  "chains_async": null
+ },
+ "floorplan": {
+  "io_pins": null,
+  "pin_limited": null,
+  "die_side_util_um": null,
+  "die_side_pins_um": null
+ },
+ "yosys_time": "185.43 s, 627828 KB",
+ "levels_time": "23.36 s, 1161988 KB",
+ "openroad_time": ""
+}
