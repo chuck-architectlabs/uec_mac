@@ -1,0 +1,7 @@
+levels.py: layout warning: wst_q: layout memory 8 x 58 does not match the elaborated mem 47 x 8, ignored
+levels.py: layout warning: rec_q: layout 1 x 55 = 55 bits does not match the elaborated wire 59, ignored
+levels.py: layout warning: rpos_q: layout memory 8 x 36 does not match the elaborated mem 21 x 8, ignored
+levels.py: tx_pack mapped: max {'reg2reg': 11, 'gin2reg': 11, 'in2reg': 11, 'reg2out': 10, 'gin2out': None, 'in2out': 10}, pairs >= 15: reg2reg 0, gin2reg 0
+levels.py: tx_pack mapped_noinv: max {'reg2reg': 11, 'gin2reg': 11, 'in2reg': 11, 'reg2out': 10, 'gin2out': None, 'in2out': 10}, pairs >= 15: reg2reg 0, gin2reg 0
+levels.py: GATE PASS: reg2reg max 11, gin2reg max 11
+levels.py: /home/chuck/uec_mac/mac_top_pack_unpack_pilot/syn/levels_tx_pack_16x2_base.json

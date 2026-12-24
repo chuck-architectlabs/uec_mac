@@ -1,0 +1,41 @@
+
+8. Printing statistics.
+
+=== tx_pack ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    38265 wires
+   708453 wire bits
+      367 public wires
+    26093 public wire bits
+       51 ports
+     8599 port bits
+        9 memories
+     3000 memory bits
+    31098 cells
+      202   $add
+      147   $aldff
+     1028   $and
+       38   $bmux
+       49   $buf
+     4028   $eq
+       83   $ge
+       16   $gt
+     1025   $le
+     5214   $logic_and
+     1316   $logic_not
+     1061   $logic_or
+       67   $lt
+     8393   $memrd_v2
+       84   $memwr_v2
+     2945   $mux
+        4   $ne
+     1047   $not
+     2111   $or
+     1057   $reduce_bool
+        3   $reduce_or
+        1   $reduce_xor
+     1024   $shr
+      155   $sub
+

@@ -1,0 +1,10 @@
+module=rx_unpack build=8x4 SEG_W=8 mode=fast corner=TT vt=R period=640ps
+rtl: rtl/rx_unpack.sv sha256 7dc79229378f80fb (git e3f63a5)
+pkg: beh/mac_top_pkg.sv sha256 dd3c4490bd9bec77
+adder_map: 0
+abc_script: ORFS abc_speed.script
+gate_inputs: rx_wf_mem*
+defines: MAC_RX_DF_SLOT_DEPTH=4
+yosys: Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /opt/rh/gcc-toolset-14/root/usr/bin/c++ 14.2.1) [github.com/The-OpenROAD-Project/yosys at HEAD]
+orfs: /mnt/hw/tools/default-eda-toolchain/payloads/orfs/26Q4-529-gf5504444e/flow
+date: 2026-12-24T17:00:47+00:00

@@ -1,0 +1,4 @@
+levels.py: rx_unpack mapped: max {'reg2reg': 14, 'gin2reg': 14, 'in2reg': 14, 'reg2out': 12, 'gin2out': None, 'in2out': 8}, pairs >= 15: reg2reg 0, gin2reg 0
+levels.py: rx_unpack mapped_noinv: max {'reg2reg': 14, 'gin2reg': 14, 'in2reg': 14, 'reg2out': 12, 'gin2out': None, 'in2out': 8}, pairs >= 15: reg2reg 0, gin2reg 0
+levels.py: GATE PASS: reg2reg max 14, gin2reg max 14
+levels.py: /home/chuck/uec_mac/mac_top_pack_unpack_pilot/syn/levels_rx_unpack_16x2_base_d4.json

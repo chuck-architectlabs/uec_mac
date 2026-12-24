@@ -28,7 +28,9 @@
 #   syn/out/NAME/                 src/ (the RTL snapshot synthesized), logs/, reports/,
 #                                 netlists, metrics.json
 #   syn/levels_NAME.json          every start/end pair, the gate verdict
-#   syn/report_NAME.md            the report
+#   syn/report_NAME.md            the report (with the ten widest fanouts before buffering,
+#                                 syn/scripts/fanout.py; uec_mac)
+#   syn/fanout_NAME.json          those fanouts
 # Runs of different modules, builds or tags use separate directories and can run at once; a
 # second run on the same NAME waits for nothing: it stops (lock file syn/out/NAME/.lock).
 set -euo pipefail
@@ -148,6 +150,9 @@ if [[ $MODE != full || $STAGE == synth ]]; then
     python3 "$SYN_DIR/scripts/levels.py" "$OUT" "$MODULE" "$SEG_W" "$SYN_DIR/levels_$NAME.json" \
       "${LEVELS_ARGS[@]}" --mapped-only > "$OUT/logs/levels.log" 2>&1
   python3 "$SYN_DIR/scripts/report.py" "$OUT" "$SYN_DIR/report_$NAME.md" "$SYN_DIR/levels_$NAME.json"
+  # uec_mac: the widest fanouts before buffering (mapped netlist), appended to the report
+  python3 "$SYN_DIR/scripts/fanout.py" "$OUT" "$MODULE" "$SYN_DIR/fanout_$NAME.json" --seg-w "$SEG_W" \
+    --report "$SYN_DIR/report_$NAME.md" > "$OUT/logs/fanout.log" 2>&1 || echo "run.sh: fanout.py failed (see $OUT/logs/fanout.log)"
   grep "GATE" "$OUT/logs/levels.log" || true
 fi
 
@@ -172,6 +177,9 @@ if [[ $MODE == full && $STAGE == netlist ]]; then
     python3 "$SYN_DIR/scripts/levels.py" "$OUT" "$MODULE" "$SEG_W" "$SYN_DIR/levels_$NAME.json" \
       "${LEVELS_ARGS[@]}" > "$OUT/logs/levels.log" 2>&1
   python3 "$SYN_DIR/scripts/report.py" "$OUT" "$SYN_DIR/report_$NAME.md" "$SYN_DIR/levels_$NAME.json"
+  # uec_mac: the widest fanouts before buffering (mapped netlist), appended to the report
+  python3 "$SYN_DIR/scripts/fanout.py" "$OUT" "$MODULE" "$SYN_DIR/fanout_$NAME.json" --seg-w "$SEG_W" \
+    --report "$SYN_DIR/report_$NAME.md" > "$OUT/logs/fanout.log" 2>&1 || echo "run.sh: fanout.py failed (see $OUT/logs/fanout.log)"
   grep "GATE" "$OUT/logs/levels.log" || true
 fi
 
@@ -195,6 +203,9 @@ if [[ $MODE == full && ( $STAGE == pnr || $STAGE == all ) ]]; then
     python3 "$SYN_DIR/scripts/levels.py" "$OUT" "$MODULE" "$SEG_W" "$SYN_DIR/levels_$NAME.json" \
       "${LEVELS_ARGS[@]}" > "$OUT/logs/levels.log" 2>&1
   python3 "$SYN_DIR/scripts/report.py" "$OUT" "$SYN_DIR/report_$NAME.md" "$SYN_DIR/levels_$NAME.json"
+  # uec_mac: the widest fanouts before buffering (mapped netlist), appended to the report
+  python3 "$SYN_DIR/scripts/fanout.py" "$OUT" "$MODULE" "$SYN_DIR/fanout_$NAME.json" --seg-w "$SEG_W" \
+    --report "$SYN_DIR/report_$NAME.md" > "$OUT/logs/fanout.log" 2>&1 || echo "run.sh: fanout.py failed (see $OUT/logs/fanout.log)"
   grep "GATE" "$OUT/logs/levels.log" || true
 fi
 echo "[run.sh] $NAME: done -> ${OUT#$REPO/}"

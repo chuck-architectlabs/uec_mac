@@ -1,0 +1,21 @@
+{
+ "out": "syn/out/rx_unpack_16x2_base",
+ "versions": "module=rx_unpack build=16x2 SEG_W=16 mode=fast corner=TT vt=R period=640ps\nrtl: rtl/rx_unpack.sv sha256 7dc79229378f80fb (git e3f63a5)\npkg: beh/mac_top_pkg.sv sha256 dd3c4490bd9bec77\nadder_map: 0\nabc_script: ORFS abc_speed.script\ngate_inputs: rx_wf_mem*\ndefines: none\nyosys: Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /opt/rh/gcc-toolset-14/root/usr/bin/c++ 14.2.1) [github.com/The-OpenROAD-Project/yosys at HEAD]\norfs: /mnt/hw/tools/default-eda-toolchain/payloads/orfs/26Q4-529-gf5504444e/flow\ndate: 2026-12-24T17:00:47+00:00\n",
+ "stages": {},
+ "yosys_area_um2": 13800.36366,
+ "yosys_cells": 135454,
+ "scan": {
+  "chains_sdf": null,
+  "n_async": null,
+  "chains_async": null
+ },
+ "floorplan": {
+  "io_pins": null,
+  "pin_limited": null,
+  "die_side_util_um": null,
+  "die_side_pins_um": null
+ },
+ "yosys_time": "329.96 s, 727772 KB",
+ "levels_time": "25.19 s, 1231044 KB",
+ "openroad_time": ""
+}

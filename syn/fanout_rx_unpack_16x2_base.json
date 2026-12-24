@@ -1,0 +1,107 @@
+{
+ "module": "rx_unpack",
+ "netlist": "rx_unpack_16x2_base/rx_unpack_syn.json (mapped, before buffering)",
+ "rule": "load pins of non-buffer, non-inverter cells reached through buffers and inverters; clock and reset excluded",
+ "root_nets": 131122,
+ "histogram": {
+  ">128": 151,
+  "65-128": 101,
+  "33-64": 65,
+  "17-32": 55,
+  "9-16": 177,
+  "<=8": 130573
+ },
+ "top": [
+  {
+   "bit": 19949,
+   "net": "lo_in_q.rp bit 0",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 8953,
+   "ports": 0
+  },
+  {
+   "bit": 20048,
+   "net": "_058260_",
+   "driver": "cell _131640_ (AO21x1_ASAP7_75t_R)",
+   "fanout": 5938,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 1,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 1
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 19941,
+   "net": "lo_in_q.rp bit 1",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 5639,
+   "ports": 0
+  },
+  {
+   "bit": 56638,
+   "net": "s2_lane_q.pos[1] bit 1",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4265,
+   "ports": 0
+  },
+  {
+   "bit": 24525,
+   "net": "s2_lane_q.pos[0] bit 0",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4253,
+   "ports": 0
+  },
+  {
+   "bit": 56632,
+   "net": "s2_lane_q.pos[1] bit 0",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4146,
+   "ports": 0
+  },
+  {
+   "bit": 24498,
+   "net": "s2_lane_q.pos[0] bit 1",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 4145,
+   "ports": 0
+  },
+  {
+   "bit": 19983,
+   "net": "_058197_",
+   "driver": "cell _131575_ (OA21x2_ASAP7_75t_R)",
+   "fanout": 3854,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 1,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 1
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 19969,
+   "net": "_058187_",
+   "driver": "cell _131565_ (AO21x2_ASAP7_75t_R)",
+   "fanout": 3849,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 1,
+    "s1_sp_q": 1,
+    "lo_in_q.rp": 1
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 19934,
+   "net": "lo_in_q.rp bit 3",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 3790,
+   "ports": 0
+  }
+ ]
+}

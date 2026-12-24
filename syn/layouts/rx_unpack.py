@@ -24,8 +24,35 @@ RXDESC_REV641 = [("port", PW), ("sop", 1), ("eop", 1), ("carry", NB_W), ("off", 
                  ("nb", NB_W), ("drop", 1), ("cause", 8), ("ctl", 1)]
 
 
+LEN_W = 14
+CAUSE_W = 8
+
+
+def _rx_state(seg_w: int) -> dict:
+    """rtl/rx_unpack.sv's lo_t (lo_in_q, the S1 port's leftover with its read pointer rp in the
+    bottom bits), run_t (s1_x_q, s1_y_q) and lane_t (s2_lane_q), so the level and fanout tables
+    name their fields (uec_mac item 1). The word number width POS_W = RX_WF_PW is 9 or 10
+    (RX_DF_SLOT_DEPTH 2 or 4): one candidate each, told apart by the elaborated width."""
+    n_seg = {16: 2, 8: 4, 4: 6}[seg_w]
+    eopb = {16: 7, 8: 6, 4: 5}[seg_w]
+    nx = 256 // (8 * seg_w)
+    tail = [("eopb", eopb), ("cause", CAUSE_W), ("ctl", 1), ("len", LEN_W)]
+    lo, run = [], []
+    for pw in (9, 10):
+        lo.append(dict(kind="packed", n=1, fields=[
+            ("nl_th", n_seg), ("sxl", 1), ("syl", 1), ("exl", 1), ("eyl", 1), ("kth", n_seg),
+            ("it", 2 * n_seg * (pw + 3))] + [("tx." + f, w) for f, w in tail]
+            + [("ty." + f, w) for f, w in tail] + [("rp", pw)]))
+        run.append(dict(kind="packed", n=1, fields=[("nth", nx), ("start", pw), ("sop", 1),
+                                                     ("eop", 1)] + tail))
+    lane = dict(kind="auto", n=n_seg, fields=[("vld", 1), ("sop", 1), ("eop", 1)] + tail
+                + [("pos", 5)])
+    return {"lo_in_q": lo, "s1_x_q": run, "s1_y_q": run, "s2_lane_q": lane}
+
+
 def layouts(seg_w: int) -> dict:
     return {
+        **_rx_state(seg_w),
         "rxdata": dict(kind="array", n=8 * 4, fields=[
             ("port", PW), ("data", OUT_N * 64), ("n_ctrl", 2)]),
         "rxdesc": [dict(kind="array", n=8 * 2, fields=RXDESC_E11),

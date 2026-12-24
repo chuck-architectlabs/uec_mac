@@ -1,0 +1,75 @@
+beh/run/ref_regen.sh: line 4: /etc/profile.d/modules.sh: No such file or directory
+S16x2 stim: 229 stimuli
+S16x2 stim_cov: 10 stimuli
+S16x2 stim_reset: 2 stimuli
+S4x6 stim: 227 stimuli
+S4x6 stim_cov: 8 stimuli
+S4x6 stim_reset: 2 stimuli
+S8x4 stim: 227 stimuli
+S8x4 stim_cov: 8 stimuli
+S8x4 stim_reset: 2 stimuli
+S16x2 runs.json: 229 runs
+S8x4 runs.json: 227 runs
+S4x6 runs.json: 227 runs
+check: identical (beh/results/stim restored vs /home/chuck/pilotB_ref/mac_top_pack_unpack_pilot/beh/run)
+build beh S16x2: ok (24 s)
+build beh S8x4: ok (20 s)
+build beh S4x6: ok (21 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+this invocation: 715 runs, 715 without a failure; summary totals {'runs': 715, 'sim_pass': 715, 'lean_judged': 0, 'lean_accepted': 0, 'lean_fresh': 0, 'lean_reused': 0, 'drained_empty': 715, 'asm_clean': 715, 'ast_clean': 715, 'ast_known': 715, 'item7_all': 0}; timing {'build': 24, 'stim': 0, 'sim': 3, 'lean_gen': 11, 'judge': 0, 'total': 51}; beh/run/summary_ref_beh.md
+build beh_d4 S16x2: ok (23 s)
+build beh_d4 S8x4: ok (21 s)
+build beh_d4 S4x6: ok (19 s)
+715 runs selected
+seed None S16x2: 241 runs, 241 sim pass, 241 dumps identical, 0 differ, 0 without a judged dump
+seed None S8x4: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+seed None S4x6: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+sim compare beh_d4: 715 runs over 1 seeds, 0 differ, 0 sim fail, 0 without a judged dump; beh/run/sim_compare_beh_d4_card_random_sweep_cov_reset.md (6 s)
+{"16x2": {"allowed-only": 121, "identical": 120}, "8x4": {"allowed-only": 113, "identical": 124}, "4x6": {"allowed-only": 114, "identical": 123}} -> beh/run/compare_ref_beh.md
+build txbeh_rxrtl S16x2: ok (37 s)
+build txbeh_rxrtl S8x4: ok (42 s)
+build txbeh_rxrtl S4x6: ok (49 s)
+715 runs selected
+simulated 715 runs in 4 s: 715 sim pass
+this invocation: 715 runs, 715 without a failure; summary totals {'runs': 715, 'sim_pass': 715, 'lean_judged': 0, 'lean_accepted': 0, 'lean_fresh': 0, 'lean_reused': 0, 'drained_empty': 715, 'asm_clean': 715, 'ast_clean': 715, 'ast_known': 715, 'item7_all': 0}; timing {'build': 49, 'stim': 0, 'sim': 4, 'lean_gen': 11, 'judge': 0, 'total': 79}; beh/run/summary_ref_txbeh_rxrtl.md
+build txbeh_rxrtl_d4 S16x2: ok (33 s)
+build txbeh_rxrtl_d4 S8x4: ok (43 s)
+build txbeh_rxrtl_d4 S4x6: ok (48 s)
+715 runs selected
+seed None S16x2: 241 runs, 241 sim pass, 241 dumps identical, 0 differ, 0 without a judged dump
+seed None S8x4: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+seed None S4x6: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+sim compare txbeh_rxrtl_d4: 715 runs over 1 seeds, 0 differ, 0 sim fail, 0 without a judged dump; beh/run/sim_compare_txbeh_rxrtl_d4_card_random_sweep_cov_reset.md (6 s)
+{"16x2": {"allowed-only": 121, "identical": 120}, "8x4": {"allowed-only": 113, "identical": 124}, "4x6": {"allowed-only": 114, "identical": 123}} -> beh/run/compare_ref_txbeh_rxrtl.md
+build txrtl_rxbeh S16x2: ok (52 s)
+build txrtl_rxbeh S8x4: ok (59 s)
+build txrtl_rxbeh S4x6: ok (47 s)
+715 runs selected
+simulated 715 runs in 3 s: 715 sim pass
+this invocation: 715 runs, 715 without a failure; summary totals {'runs': 715, 'sim_pass': 715, 'lean_judged': 0, 'lean_accepted': 0, 'lean_fresh': 0, 'lean_reused': 0, 'drained_empty': 715, 'asm_clean': 715, 'ast_clean': 715, 'ast_known': 715, 'item7_all': 0}; timing {'build': 59, 'stim': 0, 'sim': 3, 'lean_gen': 11, 'judge': 0, 'total': 88}; beh/run/summary_ref_txrtl_rxbeh.md
+build txrtl_rxbeh_d4 S16x2: ok (54 s)
+build txrtl_rxbeh_d4 S8x4: ok (58 s)
+build txrtl_rxbeh_d4 S4x6: ok (46 s)
+715 runs selected
+seed None S16x2: 241 runs, 241 sim pass, 241 dumps identical, 0 differ, 0 without a judged dump
+seed None S8x4: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+seed None S4x6: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+sim compare txrtl_rxbeh_d4: 715 runs over 1 seeds, 0 differ, 0 sim fail, 0 without a judged dump; beh/run/sim_compare_txrtl_rxbeh_d4_card_random_sweep_cov_reset.md (6 s)
+{"16x2": {"allowed-only": 121, "identical": 120}, "8x4": {"allowed-only": 113, "identical": 124}, "4x6": {"allowed-only": 114, "identical": 123}} -> beh/run/compare_ref_txrtl_rxbeh.md
+build txrtl_rxrtl S16x2: ok (62 s)
+build txrtl_rxrtl S8x4: ok (69 s)
+build txrtl_rxrtl S4x6: ok (55 s)
+715 runs selected
+simulated 715 runs in 4 s: 715 sim pass
+this invocation: 715 runs, 715 without a failure; summary totals {'runs': 715, 'sim_pass': 715, 'lean_judged': 0, 'lean_accepted': 0, 'lean_fresh': 0, 'lean_reused': 0, 'drained_empty': 715, 'asm_clean': 715, 'ast_clean': 715, 'ast_known': 715, 'item7_all': 0}; timing {'build': 69, 'stim': 0, 'sim': 4, 'lean_gen': 11, 'judge': 0, 'total': 100}; beh/run/summary_ref_txrtl_rxrtl.md
+build txrtl_rxrtl_d4 S16x2: ok (79 s)
+build txrtl_rxrtl_d4 S8x4: ok (76 s)
+build txrtl_rxrtl_d4 S4x6: ok (69 s)
+715 runs selected
+seed None S16x2: 241 runs, 241 sim pass, 241 dumps identical, 0 differ, 0 without a judged dump
+seed None S8x4: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+seed None S4x6: 237 runs, 237 sim pass, 237 dumps identical, 0 differ, 0 without a judged dump
+sim compare txrtl_rxrtl_d4: 715 runs over 1 seeds, 0 differ, 0 sim fail, 0 without a judged dump; beh/run/sim_compare_txrtl_rxrtl_d4_card_random_sweep_cov_reset.md (8 s)
+{"16x2": {"allowed-only": 121, "identical": 120}, "8x4": {"allowed-only": 113, "identical": 124}, "4x6": {"allowed-only": 114, "identical": 123}} -> beh/run/compare_ref_txrtl_rxrtl.md
+REF_REGEN_DONE

@@ -1,0 +1,20 @@
+
+## Widest fanout before buffering
+
+Mapped netlist `tx_pack_8x4_base/tx_pack_syn.v` (Yosys/ABC, before OpenROAD buffering), by syn/scripts/fanout.py: for every net except clock and reset, the input pins of non-buffer, non-inverter cells it reaches through buffers and inverters (83224 root nets). The 10 largest:
+
+| # | Fanout | Net or driving register | Driver | Input cone (registers: bits) |
+| --- | --- | --- | --- | --- |
+| 1 | 4430 | `s2r_bank_q bit 1` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 2 | 4230 | `s2r_bank_q bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 3 | 2829 | `_098485_` | cell _197512_ (TIEHIx1_ASAP7_75t_R) |  |
+| 4 | 1199 | `_047731_` | cell _129749_ (OR3x1_ASAP7_75t_R) | s1_q_q: 2, s1_eop_q: 1 |
+| 5 | 1131 | `_047613_` | cell _129631_ (OR3x1_ASAP7_75t_R) | s1_q_q: 3, s1_eop_q: 1 |
+| 6 | 1093 | `_047848_` | cell _129866_ (OR2x2_ASAP7_75t_R) | s1_q_q: 2, s1_eop_q: 1 |
+| 7 | 1058 | `_047854_` | cell _129872_ (OR3x1_ASAP7_75t_R) | s1_q_q: 3, s1_eop_q: 1 |
+| 8 | 1008 | `_047671_` | cell _129689_ (OR3x1_ASAP7_75t_R) | s1_q_q: 2, s1_eop_q: 1 |
+| 9 | 1003 | `_047601_` | cell _129619_ (AO21x1_ASAP7_75t_R) | s1_q_q: 3, s1_eop_q: 1 |
+| 10 | 1003 | `_047635_` | cell _129653_ (OR2x2_ASAP7_75t_R) | s1_q_q: 2, s1_eop_q: 1 |
+
+Root nets by fanout: <=8: 79124, 9-16: 589, 17-32: 2507, 33-64: 659, 65-128: 150, >128: 195
+

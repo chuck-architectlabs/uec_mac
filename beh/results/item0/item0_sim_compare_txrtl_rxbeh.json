@@ -1,0 +1,44 @@
+{
+ "variant": "txrtl_rxbeh",
+ "when": "2026-12-24 17:03",
+ "seeds": [
+  null
+ ],
+ "kinds": "card,random,sweep,cov,reset",
+ "build_flag": "regression build",
+ "plusargs": "none",
+ "reference": "../../pilotB_ref/mac_top_pack_unpack_pilot/beh/run/dump_txrtl_rxbeh",
+ "per": [
+  {
+   "seed": null,
+   "build": "16x2",
+   "runs": 241,
+   "sim_pass": 241,
+   "identical": 241,
+   "differ": 0,
+   "no_ref": 0
+  },
+  {
+   "seed": null,
+   "build": "8x4",
+   "runs": 237,
+   "sim_pass": 237,
+   "identical": 237,
+   "differ": 0,
+   "no_ref": 0
+  },
+  {
+   "seed": null,
+   "build": "4x6",
+   "runs": 237,
+   "sim_pass": 237,
+   "identical": 237,
+   "differ": 0,
+   "no_ref": 0
+  }
+ ],
+ "differ": [],
+ "missing_ref": [],
+ "sim_fail": [],
+ "seconds": 8
+}

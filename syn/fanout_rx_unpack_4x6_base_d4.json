@@ -1,0 +1,128 @@
+{
+ "module": "rx_unpack",
+ "netlist": "rx_unpack_4x6_base_d4/rx_unpack_syn.json (mapped, before buffering)",
+ "rule": "load pins of non-buffer, non-inverter cells reached through buffers and inverters; clock and reset excluded",
+ "root_nets": 169371,
+ "histogram": {
+  ">128": 142,
+  "65-128": 89,
+  "33-64": 134,
+  "17-32": 806,
+  "9-16": 1306,
+  "<=8": 166894
+ },
+ "top": [
+  {
+   "bit": 36368,
+   "net": "lo_in_q.rp bit 5",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 13176,
+   "ports": 0
+  },
+  {
+   "bit": 36359,
+   "net": "_103747_",
+   "driver": "cell _161299_ (AO21x1_ASAP7_75t_R)",
+   "fanout": 9334,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 2,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 2
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36411,
+   "net": "_103796_",
+   "driver": "cell _161350_ (AO21x1_ASAP7_75t_R)",
+   "fanout": 9120,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 2,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 2
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36366,
+   "net": "_103753_",
+   "driver": "cell _161306_ (AO21x2_ASAP7_75t_R)",
+   "fanout": 8933,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 2,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 2
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36346,
+   "net": "_103738_",
+   "driver": "cell _161290_ (AO21x1_ASAP7_75t_R)",
+   "fanout": 8720,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 1,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 1
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36395,
+   "net": "_103780_",
+   "driver": "cell _161334_ (AO21x1_ASAP7_75t_R)",
+   "fanout": 8640,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 2,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 2
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36292,
+   "net": "lo_in_q.rp bit 0",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 7847,
+   "ports": 0
+  },
+  {
+   "bit": 36434,
+   "net": "_103819_",
+   "driver": "cell _161373_ (OA21x2_ASAP7_75t_R)",
+   "fanout": 7726,
+   "ports": 0,
+   "cone_registers": {
+    "s1_pt_q": 1,
+    "s1_sp_q": 2,
+    "lo_in_q.rp": 1
+   },
+   "cone_ports": {},
+   "cone_truncated": false
+  },
+  {
+   "bit": 36287,
+   "net": "lo_in_q.rp bit 1",
+   "driver": "register (DFFHQNx1_ASAP7_75t_R)",
+   "fanout": 5118,
+   "ports": 0
+  },
+  {
+   "bit": 92877,
+   "net": "s2_lane_q.pos[0] bit 0",
+   "driver": "register (DFFASRHQNx1_ASAP7_75t_R)",
+   "fanout": 3894,
+   "ports": 0
+  }
+ ]
+}

@@ -1,0 +1,7750 @@
+{
+ "module": "rx_unpack",
+ "seg_w": 16,
+ "limit": 15,
+ "gate_inputs": [
+  "rx_wf_mem*"
+ ],
+ "run": "module=rx_unpack build=16x2 SEG_W=16 mode=fast corner=TT vt=R period=640ps\nrtl: rtl/rx_unpack.sv sha256 7dc79229378f80fb (git e3f63a5)\npkg: beh/mac_top_pkg.sv sha256 dd3c4490bd9bec77\nadder_map: 0\nabc_script: ORFS abc_speed.script\ngate_inputs: rx_wf_mem*\ndefines: none\nyosys: Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /opt/rh/gcc-toolset-14/root/usr/bin/c++ 14.2.1) [github.com/The-OpenROAD-Project/yosys at HEAD]\norfs: /mnt/hw/tools/default-eda-toolchain/payloads/orfs/26Q4-529-gf5504444e/flow\ndate: 2026-12-24T17:00:47+00:00\n",
+ "layouts_used": [
+  "rx_wf_mem",
+  "rx_wf_rptr",
+  "rxdesc"
+ ],
+ "layouts_unused": [
+  "rxdata"
+ ],
+ "layout_warnings": [],
+ "metrics": {
+  "mapped": {
+   "netlist": "rx_unpack_syn.json",
+   "max": {
+    "reg2reg": 13,
+    "gin2reg": 13,
+    "in2reg": 13,
+    "reg2out": 10,
+    "gin2out": null,
+    "in2out": 8
+   },
+   "n_pairs_ge": {
+    "reg2reg": 0,
+    "gin2reg": 0,
+    "in2reg": 0,
+    "reg2out": 0,
+    "gin2out": 0,
+    "in2out": 0
+   },
+   "endpoint_hist_reg": {
+    "1": 6,
+    "2": 2,
+    "3": 10,
+    "4": 90,
+    "5": 155,
+    "6": 607,
+    "7": 109,
+    "8": 39,
+    "9": 29,
+    "10": 111,
+    "11": 73,
+    "12": 213,
+    "13": 1986
+   },
+   "pairs": [
+    {
+     "start": "aw_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211414_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211416_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_211417_",
+       "AO32x1_ASAP7_75t_R"
+      ],
+      [
+       "_211511_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212508_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212509_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212638_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212639_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212652_",
+       "AO21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "aw_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211396_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211398_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_211402_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211410_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211411_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211428_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211429_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211449_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211450_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211451_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211480_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211481_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211482_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "aw_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211414_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211416_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_211417_",
+       "AO32x1_ASAP7_75t_R"
+      ],
+      [
+       "_211511_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131559_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132116_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_132117_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_132118_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132587_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132588_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_149634_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_166771_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_166772_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166773_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_166778_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166786_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166803_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_218367_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248752_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248753_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248754_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248755_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "nextj_q",
+     "end": "pkt_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131050_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131051_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131052_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_131053_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_131071_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131089_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131090_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131215_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_131216_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253459_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "pkt_q",
+     "end": "pkt_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131192_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131198_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131203_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131211_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131382_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131398_",
+       "NOR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211232_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255378_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_255379_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255380_",
+       "AO32x1_ASAP7_75t_R"
+      ],
+      [
+       "_255381_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255382_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_255409_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "pkt_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_212100_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212101_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212105_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212113_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212114_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_212115_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212188_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_212193_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212194_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_212195_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_212275_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212276_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212277_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212280_",
+       "OAI22x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_wf_mem",
+     "end": "s2_win_q",
+     "cls": "gin2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_155329_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_155330_",
+       "AO211x2_ASAP7_75t_R"
+      ],
+      [
+       "_155331_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_155334_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_155335_",
+       "AO31x2_ASAP7_75t_R"
+      ],
+      [
+       "_155336_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_155337_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_155338_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_155339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_155424_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_155425_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_239330_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_239331_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_hbw_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_251531_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_251533_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_251534_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251535_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251536_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251537_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251538_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_253889_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253906_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253917_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253918_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_261810_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_261811_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_hbw_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_251531_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_251533_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_251534_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251535_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251536_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251537_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251538_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_253889_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253890_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211295_",
+       "AND4x1_ASAP7_75t_R"
+      ],
+      [
+       "_211296_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211374_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211375_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211376_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211377_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_212590_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212591_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212615_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212616_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_212617_",
+       "NAND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212621_",
+       "AO32x1_ASAP7_75t_R"
+      ],
+      [
+       "_212622_",
+       "XNOR2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211426_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_211427_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211428_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211429_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211449_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211450_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211451_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211480_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211481_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211482_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131586_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_211290_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211295_",
+       "AND4x1_ASAP7_75t_R"
+      ],
+      [
+       "_211296_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211374_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211375_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211376_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211377_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_212590_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212591_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212615_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212616_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_212617_",
+       "NAND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212621_",
+       "AO32x1_ASAP7_75t_R"
+      ],
+      [
+       "_212622_",
+       "XNOR2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131586_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_211290_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211426_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_211427_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211428_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211429_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211449_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211450_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211451_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211480_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211481_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211482_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131563_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131714_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_132117_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_132118_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132587_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132588_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_149634_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_166771_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_166772_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166773_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_166778_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166786_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166803_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_218367_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248752_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248753_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248754_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248755_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_sp_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131560_",
+       "BUFx6f_ASAP7_75t_R"
+      ],
+      [
+       "_131561_",
+       "BUFx12f_ASAP7_75t_R"
+      ],
+      [
+       "_131714_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_132117_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_132118_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132587_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_132588_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_149634_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_166771_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_166772_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166773_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_166778_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166786_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_166803_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_218367_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248752_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248753_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_248754_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_248755_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_win_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_197436_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_197437_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197438_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197442_",
+       "OR5x1_ASAP7_75t_R"
+      ],
+      [
+       "_197443_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_197444_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197462_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197463_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197465_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_197466_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_253351_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253352_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253354_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "lo_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250400_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250428_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_251605_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_251606_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251611_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_251616_",
+       "AO22x1_ASAP7_75t_R"
+      ],
+      [
+       "_251629_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251630_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "lo_in_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250400_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250421_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250429_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250430_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251540_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212458_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212508_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212509_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212638_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212639_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212652_",
+       "AO21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_hbw_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131050_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131051_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131052_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_131053_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_131071_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131089_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131090_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131215_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_131216_",
+       "BUFx2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131050_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131456_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212083_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212250_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212251_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212252_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212261_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212262_",
+       "AO221x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212450_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_212451_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212452_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211395_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251533_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_251534_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251535_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251536_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251537_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251538_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_253889_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253906_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253917_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253918_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_261810_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_261811_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211395_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251533_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_251534_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251535_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251536_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251537_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_251538_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_253889_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253890_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131563_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131579_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_250381_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250382_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250385_",
+       "AOI211x1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250428_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_251605_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_251606_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251611_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_251616_",
+       "AO22x1_ASAP7_75t_R"
+      ],
+      [
+       "_251629_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251630_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131563_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131579_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_250381_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250382_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250385_",
+       "AOI211x1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250421_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250429_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250430_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251540_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131586_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_211290_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211426_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_211427_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211428_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211429_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211449_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211450_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211451_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211480_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211481_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211482_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_x_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250402_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250428_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_251605_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_251606_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251611_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_251616_",
+       "AO22x1_ASAP7_75t_R"
+      ],
+      [
+       "_251629_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251630_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_x_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250402_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250421_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250429_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250430_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251540_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_y_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250396_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_250406_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_250410_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250428_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_251605_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_251606_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251611_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_251616_",
+       "AO22x1_ASAP7_75t_R"
+      ],
+      [
+       "_251629_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251630_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_y_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250396_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_250406_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_250410_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250421_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250429_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250430_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251540_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131550_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_131794_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_132930_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_247358_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_247359_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_247360_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260528_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260529_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260532_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260534_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260535_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260536_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260537_",
+       "AOI21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211443_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211444_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211447_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212588_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212597_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212599_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212613_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_212625_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_212629_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212630_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212631_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211426_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_211427_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211428_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211429_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211449_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_211450_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211451_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_211480_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_211481_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_211482_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212508_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212509_",
+       "XOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212638_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212639_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212652_",
+       "AO21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211293_",
+       "AND5x1_ASAP7_75t_R"
+      ],
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_win_q",
+     "end": "r3_lh_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_197436_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_197437_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197438_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197442_",
+       "OR5x1_ASAP7_75t_R"
+      ],
+      [
+       "_197443_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_197444_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197462_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197463_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197465_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_197466_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_197605_",
+       "NOR2x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "nextj_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131031_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131033_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_131037_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131045_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131050_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131051_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131052_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_131053_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212618_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_261795_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_261796_",
+       "AND3x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211425_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_211512_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212453_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212461_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_212473_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_212476_",
+       "OA31x2_ASAP7_75t_R"
+      ],
+      [
+       "_212499_",
+       "AOI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_212500_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_212501_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_212502_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250379_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250428_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_251605_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_251606_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251611_",
+       "AO222x2_ASAP7_75t_R"
+      ],
+      [
+       "_251616_",
+       "AO22x1_ASAP7_75t_R"
+      ],
+      [
+       "_251629_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251630_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250379_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250415_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250421_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250429_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250430_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251540_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253900_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_253901_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_x_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_247341_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_247343_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_247344_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260525_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260526_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260533_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260534_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260535_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260536_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260537_",
+       "AOI21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_y_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_247357_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_247358_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_247359_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_247360_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260528_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_260529_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260532_",
+       "XNOR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_260534_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260535_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260536_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_260537_",
+       "AOI21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_136113_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_197314_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_197391_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_197443_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_197444_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197462_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197463_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197465_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_197466_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_253351_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253352_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253354_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "pkt_q",
+     "end": "s1_hbw_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131169_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_131170_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_131174_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_131182_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_131183_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131186_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_131191_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_131214_",
+       "AO33x2_ASAP7_75t_R"
+      ],
+      [
+       "_131215_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_131216_",
+       "BUFx2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_win_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "rxdesc_deq",
+     "cls": "reg2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_lh_q",
+     "cls": "reg2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_136113_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_197314_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_197391_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_197443_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_197444_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197462_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_197463_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_197465_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_197466_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_197605_",
+       "NOR2x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250400_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253641_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260604_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "lo_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_130854_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_251706_",
+       "OA211x2_ASAP7_75t_R"
+      ],
+      [
+       "_251709_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_251715_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_251716_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251717_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.cause",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.ctl",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253168_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253278_",
+       "AND3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253279_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253296_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253297_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_live_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253173_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253197_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253198_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253632_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253902_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253903_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253904_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_x_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250402_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250403_",
+       "MAJx2_ASAP7_75t_R"
+      ],
+      [
+       "_250405_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253641_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260604_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_y_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_250396_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_250406_",
+       "OA21x2_ASAP7_75t_R"
+      ],
+      [
+       "_250410_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250413_",
+       "AO221x1_ASAP7_75t_R"
+      ],
+      [
+       "_250414_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253641_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_260604_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_rst_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s2_lane_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s2_vld_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_speed",
+     "end": "s1_sp_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_rst_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_sp_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.cause",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.ctl",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131586_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131587_",
+       "INVx2_ASAP7_75t_R"
+      ],
+      [
+       "_253141_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253142_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253143_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253165_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253166_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131563_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131579_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_250381_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250382_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250385_",
+       "AOI211x1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250548_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250660_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_260569_",
+       "NOR2x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131563_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131579_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_250381_",
+       "NOR2x1_ASAP7_75t_R"
+      ],
+      [
+       "_250382_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_250385_",
+       "AOI211x1_ASAP7_75t_R"
+      ],
+      [
+       "_250392_",
+       "NOR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_251603_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253924_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_260604_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_ev_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_221226_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_221227_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_221228_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_221232_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_221361_",
+       "AO21x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_hs_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_221222_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_221223_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_238231_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_238232_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_238233_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_259191_",
+       "AND3x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_195299_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253343_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253345_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253353_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253354_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_130821_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_239803_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253343_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253345_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253353_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253354_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "r3_hs_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_130821_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_221222_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_221223_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_238231_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_238232_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_238233_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_259191_",
+       "AND3x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "hdr_q",
+     "end": "r3_st_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_239768_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_239769_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_239773_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_239781_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "lo_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_130834_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_255338_",
+       "AND2x2_ASAP7_75t_R"
+      ],
+      [
+       "_255339_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_255340_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211288_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_211289_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_211295_",
+       "AND4x1_ASAP7_75t_R"
+      ],
+      [
+       "_250377_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251466_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_251716_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_251717_",
+       "AND2x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250379_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253142_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_253143_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253165_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253166_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "r3_st_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_180575_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_180576_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_239769_",
+       "OAI21x1_ASAP7_75t_R"
+      ],
+      [
+       "_239773_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_239781_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "r3_ev_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_130821_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_221222_",
+       "OR2x2_ASAP7_75t_R"
+      ],
+      [
+       "_221223_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_238231_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_238232_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_252760_",
+       "NOR2x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "aw_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211418_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253244_",
+       "AO21x1_ASAP7_75t_R"
+      ],
+      [
+       "_253246_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "aw_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "hdr_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "err_rx_vld",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "aw_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "hdr_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "lo_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_253164_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_253221_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_253224_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250379_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250398_",
+       "OR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_250548_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250660_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_260569_",
+       "NOR2x1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_211287_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_250379_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_250392_",
+       "NOR3x1_ASAP7_75t_R"
+      ],
+      [
+       "_251603_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_253924_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_260604_",
+       "OA21x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop_bytes",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop_err",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_err_cause",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop_bytes",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "hdr_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_253353_",
+       "NAND2x1_ASAP7_75t_R"
+      ],
+      [
+       "_253354_",
+       "OA211x2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_sop",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop_err",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_err_cause",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_sop",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_q",
+     "end": "rx_wf_rptr",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "err_rx_code",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_cause",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_ctl",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_len",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_vld",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_pt_q",
+     "end": "err_rx_port",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_pt_q",
+     "end": "stat_rx_port",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_pt_q",
+     "cls": "reg2reg",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_131568_",
+       "BUFx3_ASAP7_75t_R"
+      ],
+      [
+       "_131626_",
+       "INVx1_ASAP7_75t_R"
+      ],
+      [
+       "_131653_",
+       "BUFx2_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_seg_vld",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "r3_pt_q",
+     "cls": "reg2reg",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": "",
+     "worst_path": [
+      [
+       "_180575_",
+       "BUFx2_ASAP7_75t_R"
+      ],
+      [
+       "_180576_",
+       "INVx1_ASAP7_75t_R"
+      ]
+     ]
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "rxc_port",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_seg_vld",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_vld",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_pt_q",
+     "cls": "in2reg",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    }
+   ]
+  },
+  "mapped_noinv": {
+   "netlist": "rx_unpack_syn.json",
+   "max": {
+    "reg2reg": 13,
+    "gin2reg": 12,
+    "in2reg": 13,
+    "reg2out": 10,
+    "gin2out": null,
+    "in2out": 8
+   },
+   "n_pairs_ge": {
+    "reg2reg": 0,
+    "gin2reg": 0,
+    "in2reg": 0,
+    "reg2out": 0,
+    "gin2out": 0,
+    "in2out": 0
+   },
+   "endpoint_hist_reg": {
+    "0": 6,
+    "2": 13,
+    "3": 59,
+    "4": 60,
+    "5": 185,
+    "6": 552,
+    "7": 130,
+    "8": 22,
+    "9": 23,
+    "10": 127,
+    "11": 64,
+    "12": 245,
+    "13": 1944
+   },
+   "pairs": [
+    {
+     "start": "aw_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "aw_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "aw_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "pkt_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "pkt_q",
+     "end": "pkt_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "pkt_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_sp_q",
+     "end": "s2_win_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_win_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 13,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_hbw_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_wf_mem",
+     "end": "s2_win_q",
+     "cls": "gin2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_hbw_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_hbw_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_x_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_y_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 12,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "lo_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.nb",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_x_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_x_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_y_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_win_q",
+     "end": "r3_lh_q",
+     "cls": "reg2reg",
+     "max": 11,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "nextj_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_awn_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "s1_y_q",
+     "cls": "reg2reg",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 10,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "pkt_q",
+     "end": "s1_hbw_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.sop",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_x_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_y_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_win_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 9,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "nextj_q",
+     "end": "rxdesc_deq",
+     "cls": "reg2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.drop",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.eop",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 8,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_hbw_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc_vld",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_lh_q",
+     "cls": "reg2reg",
+     "max": 7,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_awn_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.cause",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.ctl",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 6,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s2_lane_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s2_vld_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_speed",
+     "end": "s1_sp_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_in_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_sp_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.cause",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rxdesc.ctl",
+     "end": "s1_x_q",
+     "cls": "in2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_x_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_y_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 5,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "s1_rst_q",
+     "cls": "in2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "hdr_q",
+     "end": "r3_st_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_rst_q",
+     "cls": "in2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "rxdesc_deq",
+     "cls": "in2out",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_live_q",
+     "end": "lo_in_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "r3_st_q",
+     "cls": "reg2reg",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_data",
+     "cls": "reg2out",
+     "max": 4,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_q",
+     "end": "lo_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "lo_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_vld",
+     "end": "s1_y_q",
+     "cls": "in2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_ev_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "r3_hs_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop_err",
+     "cls": "reg2out",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "r3_ev_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "r3_hs_q",
+     "cls": "reg2reg",
+     "max": 3,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "aw_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "aw_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "cfg_port_rst",
+     "end": "hdr_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "hdr_q",
+     "end": "hdr_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "err_rx_vld",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "aw_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "hdr_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "lo_in_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "nextj_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rst_txc_n",
+     "end": "pkt_q",
+     "cls": "in2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_awn_q",
+     "end": "aw_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s2_lane_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_rst_q",
+     "end": "s2_vld_q",
+     "cls": "reg2reg",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop_bytes",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_err_cause",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop_bytes",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop_err",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_err_cause",
+     "cls": "reg2out",
+     "max": 2,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_oor",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_hs_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_lh_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_bc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_st_q",
+     "end": "stat_rx_mc",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_eop",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_sop",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_eop",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_sop",
+     "cls": "reg2out",
+     "max": 1,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "lo_q",
+     "end": "rx_wf_rptr",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "err_rx_code",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_cause",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_ctl",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_len",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_ev_q",
+     "end": "stat_rx_vld",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_pt_q",
+     "end": "err_rx_port",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "r3_pt_q",
+     "end": "stat_rx_port",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "rx_slot_port",
+     "end": "s1_pt_q",
+     "cls": "in2reg",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s1_pt_q",
+     "end": "s2_pt_q",
+     "cls": "reg2reg",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_lane_q",
+     "end": "rxc_seg_vld",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "r3_pt_q",
+     "cls": "reg2reg",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_pt_q",
+     "end": "rxc_port",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_seg_vld",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    },
+    {
+     "start": "s2_vld_q",
+     "end": "rxc_vld",
+     "cls": "reg2out",
+     "max": 0,
+     "n_end_bits_ge": 0,
+     "n_start_bits_ge": 0,
+     "end_elems_ge": "",
+     "end_bits_ge": "",
+     "start_elems_ge": "",
+     "start_bits_ge": ""
+    }
+   ]
+  }
+ },
+ "flops": {
+  "total": 3437,
+  "by_register": {
+   "s2_win_q": 2048,
+   "lo_q": 768,
+   "pkt_q": 176,
+   "lo_in_q": 95,
+   "s2_lane_q": 75,
+   "aw_q": 72,
+   "r3_ev_q": 48,
+   "s1_x_q": 43,
+   "s1_y_q": 36,
+   "hdr_q": 24,
+   "s1_awn_q": 9,
+   "nextj_q": 8,
+   "r3_hs_q": 6,
+   "r3_lh_q": 6,
+   "s1_hbw_q": 6,
+   "r3_pt_q": 3,
+   "r3_st_q": 3,
+   "s1_pt_q": 3,
+   "s2_pt_q": 3,
+   "s1_sp_q": 2,
+   "s1_live_q": 1,
+   "s1_rst_q": 1,
+   "s2_vld_q": 1
+  },
+  "by_cell": {
+   "DFFHQNx1_ASAP7_75t_R": 3191,
+   "DFFASRHQNx1_ASAP7_75t_R": 246
+  }
+ },
+ "cells": 135454,
+ "gated_input_ports": [
+  "rx_wf_mem"
+ ],
+ "gate": {
+  "limit": 15,
+  "classes": {
+   "reg2reg": {
+    "max": 13,
+    "pass_": true
+   },
+   "gin2reg": {
+    "max": 13,
+    "pass_": true
+   }
+  },
+  "pass_": true
+ }
+}

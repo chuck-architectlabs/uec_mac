@@ -1,0 +1,20 @@
+
+## Widest fanout before buffering
+
+Mapped netlist `rx_unpack_4x6_base/rx_unpack_syn.v` (Yosys/ABC, before OpenROAD buffering), by syn/scripts/fanout.py: for every net except clock and reset, the input pins of non-buffer, non-inverter cells it reaches through buffers and inverters (137724 root nets). The 10 largest:
+
+| # | Fanout | Net or driving register | Driver | Input cone (registers: bits) |
+| --- | --- | --- | --- | --- |
+| 1 | 8219 | `lo_in_q.rp bit 0` | register (DFFHQNx1_ASAP7_75t_R) | - |
+| 2 | 6917 | `_068485_` | cell _141883_ (AO21x1_ASAP7_75t_R) | s1_sp_q: 2, s1_pt_q: 1, lo_in_q.rp: 1 |
+| 3 | 5641 | `_068504_` | cell _141902_ (OA21x2_ASAP7_75t_R) | s1_sp_q: 2, s1_pt_q: 1, lo_in_q.rp: 1 |
+| 4 | 4191 | `_068488_` | cell _141886_ (AO21x1_ASAP7_75t_R) | s1_pt_q: 1, s1_sp_q: 1, lo_in_q.rp: 1 |
+| 5 | 3977 | `lo_in_q.rp bit 1` | register (DFFHQNx1_ASAP7_75t_R) | - |
+| 6 | 3832 | `s2_lane_q.pos[1] bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 7 | 3791 | `s2_lane_q.pos[5] bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 8 | 3775 | `s2_lane_q.pos[3] bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 9 | 3769 | `s2_lane_q.pos[4] bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+| 10 | 3758 | `s2_lane_q.pos[0] bit 0` | register (DFFASRHQNx1_ASAP7_75t_R) | - |
+
+Root nets by fanout: <=8: 135345, 9-16: 1266, 17-32: 757, 33-64: 117, 65-128: 87, >128: 152
+
