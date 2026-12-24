@@ -533,12 +533,18 @@ still cite the replaced RXDATA text.
   Grass for each iteration.
 - At each gate, judge every run once with Lean (`run_all.py`, 575 + 108 + cov group + reset runs per
   variant: 715 at pilotB-step1-e11-e12; `--kinds card,random,sweep,cov,reset`, since `--kinds all`
-  leaves out reset). The reference is the release's dumps, `beh/run/dump_rel_<variant>`
-  (pilotB-step1-release-checks): a dump byte-identical to it keeps the release verdict
-  (`--release-dumps DIR --release-summaries ...`); every other dump is judged.
+  leaves out reset). In uec_mac the reference is pilotB-final's dumps (the RTL of tag pilotB-final,
+  9df6b19), regenerated in a separate clone at that tag,
+  `/home/chuck/pilotB_ref/mac_top_pack_unpack_pilot/beh/run/dump[_<variant>]/` (depth 2; depth 4 is
+  byte-identical to depth 2), and compared with `--sim-compare --ref-dumps <that dir>` and
+  `compare_dumps.py --ref <that dir>`. Not `beh/run/dump_rel_<variant>` (pilotB-step1-release-checks),
+  which comes from the earlier release and differs at the run end. A change meant to keep the pins gives
+  0 differing dumps against it. Every dump with no stored verdict is judged.
   Verdicts of byte-identical dumps are reused only on an exact key (dump, Lean section, spec/formal tree,
   replay.py, Grass version; `beh/tools/verdicts.py`), each reused verdict names its source run and commit,
   and `--recheck 5 --recheck-seed <s>` rejudges a seeded 5 % sample of them; report any mismatch.
 - Only a real verdict is reused: a stored entry whose testbench status is not `passed` or `failed`
   (e.g. `ineligible` after Lean's "Too many open files") is skipped and the run judged again
   (`REAL_TB_STATUS` in `verdicts.py`); `python3 beh/tools/verdicts.py purge` drops such entries.
+- Gates in this repo are tagged `uec_mac-*`, never `pilotB-*` (the `pilotB-*` tags name the old repo's
+  gates, github.com/architect-chips/mac_top_pack_unpack_pilot).
