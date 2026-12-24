@@ -1,0 +1,76 @@
+{
+ "source": "card18SlotsClustered_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/card18SlotsClustered_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 18 (spec <card-18>) on PM-4 with clustered slots (0 0 2 2 4 4 6 6): four packets per port on IF-TXC and three frames per port on IF-PRX, the same in both placements, each with the self-checking header. Each port's frame and packet sequences equal those of the other placement (P2; metamorphic check card18Slots in Examples/gen/metamorphic.py). Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-18-expected>): Identical frame sequences per port (P2). Items and their checks: #1 Identical frame sequences per port (P2): paired run card18 (card18SlotsInterleaved vs card18SlotsClustered).",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [
+   {
+    "port": 0,
+    "start": 9,
+    "L": 65,
+    "why": "ERR_CHAR+FCS"
+   },
+   {
+    "port": 2,
+    "start": 10,
+    "L": 65,
+    "why": "ERR_CHAR+FCS"
+   },
+   {
+    "port": 4,
+    "start": 4,
+    "L": 65,
+    "why": "ERR_CHAR+FCS"
+   }
+  ],
+  "notes": [],
+  "beats_in": 17,
+  "beats_out": 17,
+  "packets_in": 16,
+  "packets_out": 16,
+  "frames_in": 12
+ },
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "trace_length": 41,
+ "cards": [
+  18
+ ],
+ "name": "s1_card18SlotsClustered_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 41,
+ "nrx": 41,
+ "beats": 17
+}

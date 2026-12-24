@@ -1,0 +1,109 @@
+{
+ "pacing": {
+  "0": "line"
+ },
+ "source": "gen_random.py, matrix row mx1x16TInterleaved",
+ "map": "mx1x16TInterleaved",
+ "map_desc": "1 port: 1.6T at id 0",
+ "seed": 3,
+ "bench": "main",
+ "ports": {
+  "0": 3
+ },
+ "calendar": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 3,
+   "base": 0,
+   "size": 5,
+   "thres": 4,
+   "xoff": 77,
+   "xon": 72,
+   "maxLen": 1536,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  151,
+  172,
+  1525,
+  653,
+  141,
+  193,
+  412,
+  111,
+  869,
+  1529,
+  132,
+  1152,
+  118,
+  1528,
+  77,
+  190,
+  248,
+  895,
+  65
+ ],
+ "rx_lengths": [
+  386,
+  354,
+  127,
+  608,
+  493,
+  144,
+  132,
+  119,
+  190,
+  250,
+  88,
+  248,
+  423,
+  645,
+  501,
+  111,
+  742,
+  1524,
+  231,
+  140,
+  1206,
+  147,
+  234,
+  256,
+  203,
+  1248,
+  963,
+  1461,
+  177,
+  1234
+ ],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x16TInterleaved (1 port: 1.6T at id 0), seed 3, main bench, R 0",
+ "map_ports": [
+  0
+ ],
+ "name": "rnd_mx1x16TInterleaved_s3_main",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 212,
+ "beats": 47
+}

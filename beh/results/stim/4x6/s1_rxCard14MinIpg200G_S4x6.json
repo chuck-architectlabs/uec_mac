@@ -1,0 +1,54 @@
+{
+ "source": "rxCard14MinIpg200G_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/rxCard14MinIpg200G_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 14 (spec <card-14>) on one 200G port at id 5 (slot 2): RX at the shortest gaps A5 allows (spec <a5>). Ten 64 B frames back to back, each /S/ in the column right after the column with the frame before's /T/ (lane 0), the shortest gap D12 accepts; then 24 frames of 71 B, /T/ in lane 7, as close: back to back while A5's rate rule allows (each frame counts 8 + L + 12 bytes against its slots' 128, with G slots of slack), then with the fewest idle columns that keep it. Every frame is delivered with no cause and no INT_DROP, two packets per IF-RXC beat when two are ready. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-14-expected>): Every frame delivered, 2 packets per client beat, no INT_DROP. Items and their checks: #1 Every frame delivered: clause rxPacketsMatchFrames; clause rxPacketsComplete | #2 2 packets per client beat: card check card14TwoPerBeat (rxCard14MinIpg) | #3 no INT_DROP: clause rxNoIntDrop.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 0,
+  "beats_out": 0,
+  "packets_in": 0,
+  "packets_out": 0,
+  "frames_in": 34
+ },
+ "map_ports": [
+  5
+ ],
+ "trace_length": 183,
+ "cards": [
+  14
+ ],
+ "name": "s1_rxCard14MinIpg200G_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 179,
+ "nrx": 183,
+ "beats": 0
+}

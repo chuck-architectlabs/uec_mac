@@ -1,0 +1,2953 @@
+{
+ "build": "16x2",
+ "runs": [
+  {
+   "name": "s1_card18SlotsClustered",
+   "kind": "card",
+   "cards": [
+    18
+   ],
+   "source": "card18SlotsClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card18SlotsClustered.stim",
+   "bench": "main",
+   "left_out": "3 IF-PRX frames replaced by idles (ERR_CHAR+FCS: 3)",
+   "cycles_stim": 41
+  },
+  {
+   "name": "s1_card18SlotsInterleaved",
+   "kind": "card",
+   "cards": [
+    18
+   ],
+   "source": "card18SlotsInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card18SlotsInterleaved.stim",
+   "bench": "main",
+   "left_out": "3 IF-PRX frames replaced by idles (ERR_CHAR+FCS: 3)",
+   "cycles_stim": 41
+  },
+  {
+   "name": "s1_card29Bp_thres0_R0",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres0_R0",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres0_R0.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 439
+  },
+  {
+   "name": "s1_card29Bp_thres0_R0Ref",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres0_R0Ref",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres0_R0Ref.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 160
+  },
+  {
+   "name": "s1_card29Bp_thres0_R17",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres0_R17",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres0_R17.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 435
+  },
+  {
+   "name": "s1_card29Bp_thres0_R17Ref",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres0_R17Ref",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres0_R17Ref.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 128
+  },
+  {
+   "name": "s1_card29Bp_thres4_R0",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres4_R0",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres4_R0.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 431
+  },
+  {
+   "name": "s1_card29Bp_thres4_R0Ref",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres4_R0Ref",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres4_R0Ref.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 129
+  },
+  {
+   "name": "s1_card29Bp_thres4_R17",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres4_R17",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres4_R17.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 447
+  },
+  {
+   "name": "s1_card29Bp_thres4_R17Ref",
+   "kind": "card",
+   "cards": [
+    29
+   ],
+   "source": "card29Bp_thres4_R17Ref",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card29Bp_thres4_R17Ref.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 162
+  },
+  {
+   "name": "s1_card30Rx_PM1Next",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PM1Next",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PM1Next.stim",
+   "bench": "main",
+   "left_out": "1 IF-PRX frames replaced by idles (runt: 1)",
+   "cycles_stim": 326
+  },
+  {
+   "name": "s1_card30Rx_PM1ViewNext",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PM1ViewNext",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PM1ViewNext.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 182
+  },
+  {
+   "name": "s1_card30Rx_PM4cNext",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PM4cNext",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PM4cNext.stim",
+   "bench": "main",
+   "left_out": "4 IF-PRX frames replaced by idles (runt: 4)",
+   "cycles_stim": 1302
+  },
+  {
+   "name": "s1_card30Rx_PM4iNext",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PM4iNext",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PM4iNext.stim",
+   "bench": "main",
+   "left_out": "4 IF-PRX frames replaced by idles (runt: 4)",
+   "cycles_stim": 1297
+  },
+  {
+   "name": "s1_card30Rx_PM8Next",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PM8Next",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PM8Next.stim",
+   "bench": "main",
+   "left_out": "8 IF-PRX frames replaced by idles (runt: 8)",
+   "cycles_stim": 2581
+  },
+  {
+   "name": "s1_card30Rx_PMMIXNext",
+   "kind": "card",
+   "cards": [
+    30
+   ],
+   "source": "card30Rx_PMMIXNext",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card30Rx_PMMIXNext.stim",
+   "bench": "main",
+   "left_out": "4 IF-PRX frames replaced by idles (runt: 4)",
+   "cycles_stim": 2535
+  },
+  {
+   "name": "s1_card31Txdesc_PM4i",
+   "kind": "card",
+   "cards": [
+    31
+   ],
+   "source": "card31Txdesc_PM4i",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card31Txdesc_PM4i.stim",
+   "bench": "main",
+   "left_out": "9 client packets left out (OVERSIZE: 2, RUNT: 4, SOP_IN_PKT: 3); 12 client segments outside any packet left out (BEAT_RULE: 1, SEG_OUTSIDE: 5, disabled port: 6)",
+   "cycles_stim": 318
+  },
+  {
+   "name": "s1_card31Txdesc_PMMIX",
+   "kind": "card",
+   "cards": [
+    31
+   ],
+   "source": "card31Txdesc_PMMIX",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card31Txdesc_PMMIX.stim",
+   "bench": "main",
+   "left_out": "12 client packets left out (OVERSIZE: 2, RUNT: 6, SOP_IN_PKT: 4); 10 client segments outside any packet left out (BEAT_RULE: 1, SEG_OUTSIDE: 3, disabled port: 6)",
+   "cycles_stim": 162
+  },
+  {
+   "name": "s1_card32Rx_PM1",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PM1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PM1.stim",
+   "bench": "main",
+   "left_out": "3 IF-PRX frames replaced by idles (TOO_LONG: 1, runt: 2)",
+   "cycles_stim": 359
+  },
+  {
+   "name": "s1_card32Rx_PM1View",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PM1View",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PM1View.stim",
+   "bench": "main",
+   "left_out": "3 IF-PRX frames replaced by idles (TOO_LONG: 1, runt: 2)",
+   "cycles_stim": 180
+  },
+  {
+   "name": "s1_card32Rx_PM4c",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PM4c",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PM4c.stim",
+   "bench": "main",
+   "left_out": "12 IF-PRX frames replaced by idles (TOO_LONG: 4, runt: 8)",
+   "cycles_stim": 1579
+  },
+  {
+   "name": "s1_card32Rx_PM4i",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PM4i",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PM4i.stim",
+   "bench": "main",
+   "left_out": "12 IF-PRX frames replaced by idles (TOO_LONG: 4, runt: 8)",
+   "cycles_stim": 1417
+  },
+  {
+   "name": "s1_card32Rx_PM8",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PM8",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PM8.stim",
+   "bench": "main",
+   "left_out": "24 IF-PRX frames replaced by idles (TOO_LONG: 8, runt: 16)",
+   "cycles_stim": 3180
+  },
+  {
+   "name": "s1_card32Rx_PMMIX",
+   "kind": "card",
+   "cards": [
+    32
+   ],
+   "source": "card32Rx_PMMIX",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card32Rx_PMMIX.stim",
+   "bench": "main",
+   "left_out": "12 IF-PRX frames replaced by idles (TOO_LONG: 4, runt: 8)",
+   "cycles_stim": 2889
+  },
+  {
+   "name": "s1_card33Wrap_PM8",
+   "kind": "card",
+   "cards": [
+    33
+   ],
+   "source": "card33Wrap_PM8",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card33Wrap_PM8.stim",
+   "bench": "main",
+   "left_out": "4 client packets left out (after port 3's cfg change at cycle 211 (region move): 2, cut by the Step 0 MAC (D8 underrun, client pause): 2); cfg frozen at cycle 0; cfg changes left out: port 3 at cycles [211, 219, 227]",
+   "cycles_stim": 357
+  },
+  {
+   "name": "s1_card33Wrap_PMMIX",
+   "kind": "card",
+   "cards": [
+    33
+   ],
+   "source": "card33Wrap_PMMIX",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card33Wrap_PMMIX.stim",
+   "bench": "main",
+   "left_out": "5 client packets left out (after port 6's cfg change at cycle 138 (region move): 2, cut by the Step 0 MAC (D8 underrun, client pause): 3); cfg frozen at cycle 0; cfg changes left out: port 6 at cycles [138, 146, 154]",
+   "cycles_stim": 260
+  },
+  {
+   "name": "s1_card8AmGapsPm4",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "card8AmGapsPm4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_card8AmGapsPm4.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 200
+  },
+  {
+   "name": "s1_rxCard14MinIpg",
+   "kind": "card",
+   "cards": [
+    14
+   ],
+   "source": "rxCard14MinIpg",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxCard14MinIpg.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 30
+  },
+  {
+   "name": "s1_rxCard14MinIpg200G",
+   "kind": "card",
+   "cards": [
+    14
+   ],
+   "source": "rxCard14MinIpg200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxCard14MinIpg200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 183
+  },
+  {
+   "name": "s1_rxCard14MinIpg400G",
+   "kind": "card",
+   "cards": [
+    14
+   ],
+   "source": "rxCard14MinIpg400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxCard14MinIpg400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 89
+  },
+  {
+   "name": "s1_rxCard14MinIpg800G",
+   "kind": "card",
+   "cards": [
+    14
+   ],
+   "source": "rxCard14MinIpg800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxCard14MinIpg800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 47
+  },
+  {
+   "name": "s1_rxInvalidCycles",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCycles",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCycles.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 16
+  },
+  {
+   "name": "s1_rxInvalidCycles200G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCycles200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCycles200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 87
+  },
+  {
+   "name": "s1_rxInvalidCycles400G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCycles400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCycles400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 45
+  },
+  {
+   "name": "s1_rxInvalidCycles800G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCycles800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCycles800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 25
+  },
+  {
+   "name": "s1_rxInvalidCyclesRef",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCyclesRef",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCyclesRef.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 16
+  },
+  {
+   "name": "s1_rxInvalidCyclesRef200G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCyclesRef200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCyclesRef200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 55
+  },
+  {
+   "name": "s1_rxInvalidCyclesRef400G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCyclesRef400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCyclesRef400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 29
+  },
+  {
+   "name": "s1_rxInvalidCyclesRef800G",
+   "kind": "card",
+   "cards": [
+    15
+   ],
+   "source": "rxInvalidCyclesRef800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_rxInvalidCyclesRef800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 17
+  },
+  {
+   "name": "s1_txAmGaps",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGaps",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGaps.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 26
+  },
+  {
+   "name": "s1_txAmGaps200G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGaps200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGaps200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 76
+  },
+  {
+   "name": "s1_txAmGaps400G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGaps400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGaps400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 42
+  },
+  {
+   "name": "s1_txAmGaps800G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGaps800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGaps800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 26
+  },
+  {
+   "name": "s1_txAmGapsRef",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGapsRef",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGapsRef.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 26
+  },
+  {
+   "name": "s1_txAmGapsRef200G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGapsRef200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGapsRef200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 44
+  },
+  {
+   "name": "s1_txAmGapsRef400G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGapsRef400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGapsRef400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 26
+  },
+  {
+   "name": "s1_txAmGapsRef800G",
+   "kind": "card",
+   "cards": [
+    8
+   ],
+   "source": "txAmGapsRef800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txAmGapsRef800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 18
+  },
+  {
+   "name": "s1_txBackToBack",
+   "kind": "card",
+   "cards": [
+    4,
+    7
+   ],
+   "source": "txBackToBack",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txBackToBack.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 20
+  },
+  {
+   "name": "s1_txBackToBack200G",
+   "kind": "card",
+   "cards": [
+    4,
+    7
+   ],
+   "source": "txBackToBack200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txBackToBack200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 52
+  },
+  {
+   "name": "s1_txBackToBack400G",
+   "kind": "card",
+   "cards": [
+    4,
+    7
+   ],
+   "source": "txBackToBack400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txBackToBack400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 30
+  },
+  {
+   "name": "s1_txBackToBack800G",
+   "kind": "card",
+   "cards": [
+    4,
+    7
+   ],
+   "source": "txBackToBack800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txBackToBack800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 20
+  },
+  {
+   "name": "s1_txCard1",
+   "kind": "card",
+   "cards": [
+    1
+   ],
+   "source": "txCard1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard1.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 14
+  },
+  {
+   "name": "s1_txCard1200G",
+   "kind": "card",
+   "cards": [
+    1
+   ],
+   "source": "txCard1200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard1200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 12
+  },
+  {
+   "name": "s1_txCard1400G",
+   "kind": "card",
+   "cards": [
+    1
+   ],
+   "source": "txCard1400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard1400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 10
+  },
+  {
+   "name": "s1_txCard1800G",
+   "kind": "card",
+   "cards": [
+    1
+   ],
+   "source": "txCard1800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard1800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 10
+  },
+  {
+   "name": "s1_txCard2Pass",
+   "kind": "card",
+   "cards": [
+    2
+   ],
+   "source": "txCard2Pass",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard2Pass.stim",
+   "bench": "main",
+   "left_out": "1 IF-PRX frames replaced by idles (FCS: 1)",
+   "cycles_stim": 20
+  },
+  {
+   "name": "s1_txCard2Pass200G",
+   "kind": "card",
+   "cards": [
+    2
+   ],
+   "source": "txCard2Pass200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard2Pass200G.stim",
+   "bench": "main",
+   "left_out": "1 IF-PRX frames replaced by idles (FCS: 1)",
+   "cycles_stim": 15
+  },
+  {
+   "name": "s1_txCard2Pass400G",
+   "kind": "card",
+   "cards": [
+    2
+   ],
+   "source": "txCard2Pass400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard2Pass400G.stim",
+   "bench": "main",
+   "left_out": "1 IF-PRX frames replaced by idles (FCS: 1)",
+   "cycles_stim": 13
+  },
+  {
+   "name": "s1_txCard2Pass800G",
+   "kind": "card",
+   "cards": [
+    2
+   ],
+   "source": "txCard2Pass800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard2Pass800G.stim",
+   "bench": "main",
+   "left_out": "1 IF-PRX frames replaced by idles (FCS: 1)",
+   "cycles_stim": 13
+  },
+  {
+   "name": "s1_txCard3Corrupt",
+   "kind": "card",
+   "cards": [
+    3
+   ],
+   "source": "txCard3Corrupt",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard3Corrupt.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 14
+  },
+  {
+   "name": "s1_txCard3Corrupt200G",
+   "kind": "card",
+   "cards": [
+    3
+   ],
+   "source": "txCard3Corrupt200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard3Corrupt200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 12
+  },
+  {
+   "name": "s1_txCard3Corrupt400G",
+   "kind": "card",
+   "cards": [
+    3
+   ],
+   "source": "txCard3Corrupt400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard3Corrupt400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 10
+  },
+  {
+   "name": "s1_txCard3Corrupt800G",
+   "kind": "card",
+   "cards": [
+    3
+   ],
+   "source": "txCard3Corrupt800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard3Corrupt800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 10
+  },
+  {
+   "name": "s1_txCard4",
+   "kind": "card",
+   "cards": [
+    4
+   ],
+   "source": "txCard4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard4.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 20
+  },
+  {
+   "name": "s1_txCard4200G",
+   "kind": "card",
+   "cards": [
+    4
+   ],
+   "source": "txCard4200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard4200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 92
+  },
+  {
+   "name": "s1_txCard4400G",
+   "kind": "card",
+   "cards": [
+    4
+   ],
+   "source": "txCard4400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard4400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 50
+  },
+  {
+   "name": "s1_txCard4800G",
+   "kind": "card",
+   "cards": [
+    4
+   ],
+   "source": "txCard4800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard4800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 30
+  },
+  {
+   "name": "s1_txCard5Sizes",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5Sizes",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5Sizes.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 21
+  },
+  {
+   "name": "s1_txCard5Sizes200G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5Sizes200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5Sizes200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 100
+  },
+  {
+   "name": "s1_txCard5Sizes400G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5Sizes400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5Sizes400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 54
+  },
+  {
+   "name": "s1_txCard5Sizes800G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5Sizes800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5Sizes800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 32
+  },
+  {
+   "name": "s1_txCard5_129B",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5_129B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5_129B.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 22
+  },
+  {
+   "name": "s1_txCard5_129B200G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5_129B200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5_129B200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 84
+  },
+  {
+   "name": "s1_txCard5_129B400G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5_129B400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5_129B400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 46
+  },
+  {
+   "name": "s1_txCard5_129B800G",
+   "kind": "card",
+   "cards": [
+    5
+   ],
+   "source": "txCard5_129B800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard5_129B800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 28
+  },
+  {
+   "name": "s1_txCard6TwoEnds",
+   "kind": "card",
+   "cards": [
+    6
+   ],
+   "source": "txCard6TwoEnds",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard6TwoEnds.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 16
+  },
+  {
+   "name": "s1_txCard6TwoEnds200G",
+   "kind": "card",
+   "cards": [
+    6
+   ],
+   "source": "txCard6TwoEnds200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard6TwoEnds200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 60
+  },
+  {
+   "name": "s1_txCard6TwoEnds400G",
+   "kind": "card",
+   "cards": [
+    6
+   ],
+   "source": "txCard6TwoEnds400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard6TwoEnds400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 34
+  },
+  {
+   "name": "s1_txCard6TwoEnds800G",
+   "kind": "card",
+   "cards": [
+    6
+   ],
+   "source": "txCard6TwoEnds800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard6TwoEnds800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 22
+  },
+  {
+   "name": "s1_txCard7",
+   "kind": "card",
+   "cards": [
+    7
+   ],
+   "source": "txCard7",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard7.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 28
+  },
+  {
+   "name": "s1_txCard7200G",
+   "kind": "card",
+   "cards": [
+    7
+   ],
+   "source": "txCard7200G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard7200G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 156
+  },
+  {
+   "name": "s1_txCard7400G",
+   "kind": "card",
+   "cards": [
+    7
+   ],
+   "source": "txCard7400G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard7400G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 82
+  },
+  {
+   "name": "s1_txCard7800G",
+   "kind": "card",
+   "cards": [
+    7
+   ],
+   "source": "txCard7800G",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/s1_txCard7800G.stim",
+   "bench": "main",
+   "left_out": "nothing left out",
+   "cycles_stim": 46
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x16TInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x16TInterleaved",
+   "seed": 1,
+   "R": 10,
+   "left_out": "",
+   "cycles_stim": 199
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s2_lb.stim",
+   "bench": "lb",
+   "map": "mx1x16TInterleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s2_main.stim",
+   "bench": "main",
+   "map": "mx1x16TInterleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 196
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s3_lb.stim",
+   "bench": "lb",
+   "map": "mx1x16TInterleaved",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x16TInterleaved_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x16TInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x16TInterleaved_s3_main.stim",
+   "bench": "main",
+   "map": "mx1x16TInterleaved",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 212
+  },
+  {
+   "name": "rnd_mx1x200GSlot0_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot0",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot0_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot0",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot0_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot0",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot0_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot0",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 194
+  },
+  {
+   "name": "rnd_mx1x200GSlot1_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot1_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot1",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot1_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot1_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot1",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 202
+  },
+  {
+   "name": "rnd_mx1x200GSlot2_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot2",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot2_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot2",
+   "seed": 1,
+   "R": 8,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot2_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot2",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot2_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot2",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 252
+  },
+  {
+   "name": "rnd_mx1x200GSlot3_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot3",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot3_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot3",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot3_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot3",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot3_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot3",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 270
+  },
+  {
+   "name": "rnd_mx1x200GSlot4_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot4_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot4",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot4_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot4_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot4",
+   "seed": 1,
+   "R": 8,
+   "left_out": "",
+   "cycles_stim": 230
+  },
+  {
+   "name": "rnd_mx1x200GSlot5_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot5",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot5_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot5",
+   "seed": 1,
+   "R": 8,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot5_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot5",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot5_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot5",
+   "seed": 1,
+   "R": 8,
+   "left_out": "",
+   "cycles_stim": 320
+  },
+  {
+   "name": "rnd_mx1x200GSlot6_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot6",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot6_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot6",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot6_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot6",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot6_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot6",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 236
+  },
+  {
+   "name": "rnd_mx1x200GSlot7_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot7",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot7_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x200GSlot7",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x200GSlot7_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x200GSlot7",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x200GSlot7_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x200GSlot7",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 222
+  },
+  {
+   "name": "rnd_mx1x400GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x400GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x400GClustered",
+   "seed": 1,
+   "R": 24,
+   "left_out": "",
+   "cycles_stim": 215
+  },
+  {
+   "name": "rnd_mx1x400GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x400GInterleaved",
+   "seed": 1,
+   "R": 24,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x400GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x400GInterleaved",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 299
+  },
+  {
+   "name": "rnd_mx1x400GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x400GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x400GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x400GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 169
+  },
+  {
+   "name": "rnd_mx1x800GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x800GClustered",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x800GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x800GClustered",
+   "seed": 1,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 261
+  },
+  {
+   "name": "rnd_mx1x800GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x800GInterleaved",
+   "seed": 1,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x800GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x800GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 214
+  },
+  {
+   "name": "rnd_mx1x800GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx1x800GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx1x800GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx1x800GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx1x800GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx1x800GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 241
+  },
+  {
+   "name": "rnd_mx2x200GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x200GClustered",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x200GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x200GClustered",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 260
+  },
+  {
+   "name": "rnd_mx2x200GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x200GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x200GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x200GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 291
+  },
+  {
+   "name": "rnd_mx2x200GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x200GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x200GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x200GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x200GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 245
+  },
+  {
+   "name": "rnd_mx2x400GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x400GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 235
+  },
+  {
+   "name": "rnd_mx2x400GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x400GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x400GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x400GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 262
+  },
+  {
+   "name": "rnd_mx2x400GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x400GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x400GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x400GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 204
+  },
+  {
+   "name": "rnd_mx2x800GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x800GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x800GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x800GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 280
+  },
+  {
+   "name": "rnd_mx2x800GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x800GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x800GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x800GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 184
+  },
+  {
+   "name": "rnd_mx2x800GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx2x800GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx2x800GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx2x800GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx2x800GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx2x800GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 245
+  },
+  {
+   "name": "rnd_mx3x200GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x200GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x200GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x200GClustered",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 326
+  },
+  {
+   "name": "rnd_mx3x200GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x200GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x200GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x200GInterleaved",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 274
+  },
+  {
+   "name": "rnd_mx3x200GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x200GRandom",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x200GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x200GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x200GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 252
+  },
+  {
+   "name": "rnd_mx3x400GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x400GClustered",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x400GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 256
+  },
+  {
+   "name": "rnd_mx3x400GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x400GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x400GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x400GInterleaved",
+   "seed": 1,
+   "R": 3,
+   "left_out": "",
+   "cycles_stim": 299
+  },
+  {
+   "name": "rnd_mx3x400GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx3x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx3x400GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx3x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx3x400GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx3x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 226
+  },
+  {
+   "name": "rnd_mx4x200GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x200GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x200GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x200GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 192
+  },
+  {
+   "name": "rnd_mx4x200GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x200GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x200GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x200GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 319
+  },
+  {
+   "name": "rnd_mx4x200GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x200GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x200GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x200GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x200GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x200GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 321
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x400GClustered",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 296
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s2_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GClustered",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s2_main.stim",
+   "bench": "main",
+   "map": "mx4x400GClustered",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 240
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s3_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GClustered",
+   "seed": 3,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GClustered_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GClustered",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GClustered_s3_main.stim",
+   "bench": "main",
+   "map": "mx4x400GClustered",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 250
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x400GInterleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 290
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s2_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GInterleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s2_main.stim",
+   "bench": "main",
+   "map": "mx4x400GInterleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 322
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s3_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GInterleaved",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GInterleaved_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GInterleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GInterleaved_s3_main.stim",
+   "bench": "main",
+   "map": "mx4x400GInterleaved",
+   "seed": 3,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 306
+  },
+  {
+   "name": "rnd_mx4x400GRandom_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GRandom_s1_lb.stim",
+   "bench": "lb",
+   "map": "mx4x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mx4x400GRandom_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mx4x400GRandom",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mx4x400GRandom_s1_main.stim",
+   "bench": "main",
+   "map": "mx4x400GRandom",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 294
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Interleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s1_main.stim",
+   "bench": "main",
+   "map": "mxPm8Interleaved",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 266
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s2_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Interleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s2_main.stim",
+   "bench": "main",
+   "map": "mxPm8Interleaved",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 294
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s3_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Interleaved",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Interleaved_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Interleaved",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Interleaved_s3_main.stim",
+   "bench": "main",
+   "map": "mxPm8Interleaved",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 305
+  },
+  {
+   "name": "rnd_mxPm8Random_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Random",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Random_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s1_main.stim",
+   "bench": "main",
+   "map": "mxPm8Random",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 294
+  },
+  {
+   "name": "rnd_mxPm8Random_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s2_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Random",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Random_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s2_main.stim",
+   "bench": "main",
+   "map": "mxPm8Random",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 292
+  },
+  {
+   "name": "rnd_mxPm8Random_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s3_lb.stim",
+   "bench": "lb",
+   "map": "mxPm8Random",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPm8Random_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPm8Random",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPm8Random_s3_main.stim",
+   "bench": "main",
+   "map": "mxPm8Random",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 297
+  },
+  {
+   "name": "rnd_mxPmMix_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxPmMix",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPmMix_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s1_main.stim",
+   "bench": "main",
+   "map": "mxPmMix",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 291
+  },
+  {
+   "name": "rnd_mxPmMix_s2_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s2_lb.stim",
+   "bench": "lb",
+   "map": "mxPmMix",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPmMix_s2_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s2_main.stim",
+   "bench": "main",
+   "map": "mxPmMix",
+   "seed": 2,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 264
+  },
+  {
+   "name": "rnd_mxPmMix_s3_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s3_lb.stim",
+   "bench": "lb",
+   "map": "mxPmMix",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxPmMix_s3_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxPmMix",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxPmMix_s3_main.stim",
+   "bench": "main",
+   "map": "mxPmMix",
+   "seed": 3,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 297
+  },
+  {
+   "name": "rnd_mxRandomMix1_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix1_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxRandomMix1",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxRandomMix1_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix1",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix1_s1_main.stim",
+   "bench": "main",
+   "map": "mxRandomMix1",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 264
+  },
+  {
+   "name": "rnd_mxRandomMix2_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix2",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix2_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxRandomMix2",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxRandomMix2_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix2",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix2_s1_main.stim",
+   "bench": "main",
+   "map": "mxRandomMix2",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 265
+  },
+  {
+   "name": "rnd_mxRandomMix3_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix3",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix3_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxRandomMix3",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxRandomMix3_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix3",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix3_s1_main.stim",
+   "bench": "main",
+   "map": "mxRandomMix3",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 289
+  },
+  {
+   "name": "rnd_mxRandomMix4_s1_lb",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix4_s1_lb.stim",
+   "bench": "lb",
+   "map": "mxRandomMix4",
+   "seed": 1,
+   "R": 0,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "rnd_mxRandomMix4_s1_main",
+   "kind": "random",
+   "cards": [],
+   "source": "gen_random.py, matrix row mxRandomMix4",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/rnd_mxRandomMix4_s1_main.stim",
+   "bench": "main",
+   "map": "mxRandomMix4",
+   "seed": 1,
+   "R": 1,
+   "left_out": "",
+   "cycles_stim": 317
+  },
+  {
+   "name": "sweep_PM1_129B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 129 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_129B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 129,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_1518B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 1518 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_1518B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 1518,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_64B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 64 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_64B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 64,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_65B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 65 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_65B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 65,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_66B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 66 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_66B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 66,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_67B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 67 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_67B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 67,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_68B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 68 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_68B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 68,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_69B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 69 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_69B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 69,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_70B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 70 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_70B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 70,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_71B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 71 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_71B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 71,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_72B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 72 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_72B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 72,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM1_9216B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM1, L 9216 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM1_9216B.stim",
+   "bench": "lb",
+   "map": "PM1",
+   "L": 9216,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_129B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 129 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_129B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 129,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_1518B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 1518 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_1518B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 1518,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_64B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 64 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_64B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 64,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_65B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 65 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_65B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 65,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_66B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 66 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_66B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 66,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_67B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 67 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_67B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 67,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_68B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 68 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_68B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 68,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_69B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 69 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_69B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 69,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_70B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 70 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_70B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 70,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_71B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 71 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_71B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 71,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_72B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 72 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_72B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 72,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PM4_9216B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PM4, L 9216 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PM4_9216B.stim",
+   "bench": "lb",
+   "map": "PM4",
+   "L": 9216,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_129B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 129 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_129B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 129,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_1518B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 1518 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_1518B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 1518,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_64B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 64 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_64B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 64,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_65B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 65 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_65B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 65,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_66B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 66 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_66B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 66,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_67B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 67 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_67B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 67,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_68B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 68 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_68B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 68,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_69B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 69 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_69B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 69,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_70B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 70 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_70B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 70,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_71B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 71 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_71B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 71,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_72B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 72 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_72B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 72,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  },
+  {
+   "name": "sweep_PMMIX_9216B",
+   "kind": "sweep",
+   "cards": [],
+   "source": "gen_sweep.py, port map PMMIX, L 9216 B",
+   "stim": "/home/chuck/mac_top_pack_unpack_pilot/beh/run/stim/16x2/sweep_PMMIX_9216B.stim",
+   "bench": "lb",
+   "map": "PMMIX",
+   "L": 9216,
+   "R": 2,
+   "left_out": "",
+   "cycles_stim": 0
+  }
+ ],
+ "left_out": [
+  {
+   "trace": "card32Rx_PM1drop",
+   "why": "card 32 early-drop run (cfg drops, D13 error handling)"
+  },
+  {
+   "trace": "card32Rx_PM4cdrop",
+   "why": "card 32 early-drop run (cfg drops, D13 error handling)"
+  },
+  {
+   "trace": "card32Rx_PM4idrop",
+   "why": "card 32 early-drop run (cfg drops, D13 error handling)"
+  },
+  {
+   "trace": "card32Rx_PM8drop",
+   "why": "card 32 early-drop run (cfg drops, D13 error handling)"
+  },
+  {
+   "trace": "card32Rx_PMMIXdrop",
+   "why": "card 32 early-drop run (cfg drops, D13 error handling)"
+  },
+  {
+   "trace": "card30Rx_PM1Own",
+   "why": "same stimulus as s1_card30Rx_PM1Next"
+  },
+  {
+   "trace": "card30Rx_PM1ViewOwn",
+   "why": "same stimulus as s1_card30Rx_PM1ViewNext"
+  },
+  {
+   "trace": "card30Rx_PM4cOwn",
+   "why": "same stimulus as s1_card30Rx_PM4cNext"
+  },
+  {
+   "trace": "card30Rx_PM4iOwn",
+   "why": "same stimulus as s1_card30Rx_PM4iNext"
+  },
+  {
+   "trace": "card30Rx_PM8Own",
+   "why": "same stimulus as s1_card30Rx_PM8Next"
+  },
+  {
+   "trace": "card30Rx_PMMIXOwn",
+   "why": "same stimulus as s1_card30Rx_PMMIXNext"
+  },
+  {
+   "trace": "card8AmGapsPm4Ref",
+   "why": "same stimulus as s1_card8AmGapsPm4"
+  }
+ ]
+}

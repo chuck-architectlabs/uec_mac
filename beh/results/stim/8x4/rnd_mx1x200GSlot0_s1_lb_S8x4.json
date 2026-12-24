@@ -1,0 +1,65 @@
+{
+ "pacing": {
+  "5": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx1x200GSlot0",
+ "map": "mx1x200GSlot0",
+ "map_desc": "1 port: 200G at id 5",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "5": 0
+ },
+ "calendar": [
+  5,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "R": 1,
+ "R_max": 2,
+ "cfg": {
+  "5": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 6,
+   "thres": 1,
+   "xoff": 69,
+   "xon": 64,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  896,
+  84,
+  213,
+  185,
+  241,
+  1184
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 1,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x200GSlot0 (1 port: 200G at id 5), seed 1, loopback bench (IF-PRX = IF-PTX), R 1",
+ "map_ports": [
+  5
+ ],
+ "name": "rnd_mx1x200GSlot0_s1_lb_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 12
+}

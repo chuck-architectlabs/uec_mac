@@ -1,0 +1,71 @@
+{
+ "pacing": {
+  "6": "line"
+ },
+ "source": "gen_random.py, matrix row mx1x400GRandom",
+ "map": "mx1x400GRandom",
+ "map_desc": "1 port: 400G at id 6",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "6": 1
+ },
+ "calendar": [
+  null,
+  6,
+  null,
+  null,
+  null,
+  null,
+  null,
+  6
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 4,
+   "thres": 2,
+   "xoff": 52,
+   "xon": 50,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  246,
+  217,
+  102,
+  159,
+  1123,
+  225,
+  192,
+  98,
+  66,
+  776,
+  246,
+  214
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x400GRandom (1 port: 400G at id 6), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  6
+ ],
+ "name": "rnd_mx1x400GRandom_s1_lb_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 16
+}

@@ -1,0 +1,461 @@
+{
+ "S4x6": {
+  "rtTxCard1_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard2Pass_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard3Corrupt_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxBackToBack_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 5",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5_129B_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard6TwoEnds_S4x6": {
+   "ok": true,
+   "frames": 5,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxUnderrun_S4x6": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUnderrunThres4_S4x6": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUerr_S4x6": {
+   "ok": true,
+   "frames": 7,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxAmGaps_S4x6": {
+   "ok": true,
+   "frames": 3,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard11Errors_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    },
+    {
+     "mutation": "FCS added beside TOO_LONG on port 0 packet 4",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxRegionFull_S4x6": {
+   "ok": true,
+   "frames": 11,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCutThrough_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard4_S4x6": {
+   "ok": true,
+   "frames": 16,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard7_S4x6": {
+   "ok": true,
+   "frames": 6,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 2",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5Sizes_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtCard34SeqErr_S4x6": {
+   "ok": true,
+   "frames": 15,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 2 packet 0",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "S8x4": {
+  "rtTxCard1_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard2Pass_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard3Corrupt_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxBackToBack_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 5",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5_129B_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard6TwoEnds_S8x4": {
+   "ok": true,
+   "frames": 5,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxUnderrun_S8x4": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUnderrunThres4_S8x4": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUerr_S8x4": {
+   "ok": true,
+   "frames": 7,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxAmGaps_S8x4": {
+   "ok": true,
+   "frames": 3,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard11Errors_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    },
+    {
+     "mutation": "FCS added beside TOO_LONG on port 0 packet 4",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxRegionFull_S8x4": {
+   "ok": true,
+   "frames": 11,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCutThrough_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard4_S8x4": {
+   "ok": true,
+   "frames": 16,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard7_S8x4": {
+   "ok": true,
+   "frames": 6,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 2",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5Sizes_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtCard34SeqErr_S8x4": {
+   "ok": true,
+   "frames": 14,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 2 packet 0",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "S16x2": {
+  "rtTxCard1": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard2Pass": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard3Corrupt": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxBackToBack": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 5",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5_129B": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard6TwoEnds": {
+   "ok": true,
+   "frames": 5,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxUnderrun": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUnderrunThres4": {
+   "ok": true,
+   "frames": 2,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxUerr": {
+   "ok": true,
+   "frames": 7,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxAmGaps": {
+   "ok": true,
+   "frames": 3,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard11Errors": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 0",
+     "fired": true
+    },
+    {
+     "mutation": "FCS added beside TOO_LONG on port 0 packet 4",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxRegionFull": {
+   "ok": true,
+   "frames": 11,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCutThrough": {
+   "ok": true,
+   "frames": 1,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard4": {
+   "ok": true,
+   "frames": 16,
+   "problems": [],
+   "negatives": []
+  },
+  "rtTxCard7": {
+   "ok": true,
+   "frames": 6,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 0 packet 2",
+     "fired": true
+    }
+   ]
+  },
+  "rtTxCard5Sizes": {
+   "ok": true,
+   "frames": 8,
+   "problems": [],
+   "negatives": []
+  },
+  "rtCard34SeqErr": {
+   "ok": true,
+   "frames": 12,
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "FCS cleared on port 2 packet 0",
+     "fired": true
+    }
+   ]
+  }
+ }
+}

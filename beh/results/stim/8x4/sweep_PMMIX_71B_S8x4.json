@@ -1,0 +1,102 @@
+{
+ "source": "gen_sweep.py, port map PMMIX, L 71 B",
+ "sweep": {
+  "map": "PMMIX",
+  "L": 71,
+  "frames": {
+   "0": 211,
+   "4": 106,
+   "6": 53,
+   "7": 53
+  }
+ },
+ "map": "PMMIX",
+ "bench": "lb",
+ "R": 2,
+ "ports": {
+  "0": 2,
+  "4": 1,
+  "6": 0,
+  "7": 0
+ },
+ "calendar": [
+  0,
+  4,
+  6,
+  0,
+  7,
+  0,
+  0,
+  4
+ ],
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 128,
+   "thres": 0,
+   "xoff": 3961,
+   "xon": 1980,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 128,
+   "size": 64,
+   "thres": 0,
+   "xoff": 1913,
+   "xon": 956,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 192,
+   "size": 32,
+   "thres": 0,
+   "xoff": 889,
+   "xon": 444,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "7": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 224,
+   "size": 32,
+   "thres": 0,
+   "xoff": 889,
+   "xon": 444,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 2,
+  "D_BP": 2
+ },
+ "description": "Fixed-size line-rate sweep (REQ-TOP-004): 71 B GENERATE packets back to back on PMMIX, every port loaded 100 % by a greedy client obeying txc_bp with R = 2, loopback bench",
+ "map_ports": [
+  0,
+  4,
+  6,
+  7
+ ],
+ "name": "sweep_PMMIX_71B_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 213
+}

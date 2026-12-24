@@ -1,0 +1,53 @@
+{
+ "card8": {
+  "S16x2": {
+   "ok": true,
+   "problems": [],
+   "compared": 12
+  },
+  "S4x6": {
+   "ok": true,
+   "problems": [],
+   "compared": 12
+  },
+  "S8x4": {
+   "ok": true,
+   "problems": [],
+   "compared": 12
+  }
+ },
+ "card17": {
+  "S16x2": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S4x6": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S8x4": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  }
+ },
+ "card18": {
+  "S16x2": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S4x6": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S8x4": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  }
+ }
+}

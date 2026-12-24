@@ -1,0 +1,72 @@
+{
+ "pacing": {
+  "5": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx1x200GSlot6",
+ "map": "mx1x200GSlot6",
+ "map_desc": "1 port: 200G at id 5",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "5": 0
+ },
+ "calendar": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  5,
+  null
+ ],
+ "R": 24,
+ "R_max": 24,
+ "cfg": {
+  "5": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 36,
+   "thres": 0,
+   "xoff": 107,
+   "xon": 84,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  98,
+  720,
+  120,
+  138,
+  83,
+  234,
+  553
+ ],
+ "rx_lengths": [
+  900,
+  256,
+  273,
+  243,
+  1048
+ ],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 24,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x200GSlot6 (1 port: 200G at id 5), seed 1, main bench, R 24",
+ "map_ports": [
+  5
+ ],
+ "name": "rnd_mx1x200GSlot6_s1_main_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 284,
+ "beats": 11
+}

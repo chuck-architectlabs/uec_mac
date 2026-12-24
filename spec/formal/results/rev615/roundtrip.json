@@ -1,0 +1,233 @@
+{
+ "S4x6": {
+  "rtTxCard1_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard2Pass_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard3Corrupt_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxBackToBack_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard5_129B_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard6TwoEnds_S4x6": {
+   "ok": true,
+   "frames": 5,
+   "problems": []
+  },
+  "rtTxUnderrun_S4x6": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUnderrunThres4_S4x6": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUerr_S4x6": {
+   "ok": true,
+   "frames": 7,
+   "problems": []
+  },
+  "rtTxAmGaps_S4x6": {
+   "ok": true,
+   "frames": 3,
+   "problems": []
+  },
+  "rtTxCard11Errors_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxRegionFull_S4x6": {
+   "ok": true,
+   "frames": 11,
+   "problems": []
+  },
+  "rtTxCutThrough_S4x6": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard5Sizes_S4x6": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtCard34SeqErr_S4x6": {
+   "ok": true,
+   "frames": 15,
+   "problems": []
+  }
+ },
+ "S8x4": {
+  "rtTxCard1_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard2Pass_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard3Corrupt_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxBackToBack_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard5_129B_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard6TwoEnds_S8x4": {
+   "ok": true,
+   "frames": 5,
+   "problems": []
+  },
+  "rtTxUnderrun_S8x4": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUnderrunThres4_S8x4": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUerr_S8x4": {
+   "ok": true,
+   "frames": 7,
+   "problems": []
+  },
+  "rtTxAmGaps_S8x4": {
+   "ok": true,
+   "frames": 3,
+   "problems": []
+  },
+  "rtTxCard11Errors_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxRegionFull_S8x4": {
+   "ok": true,
+   "frames": 11,
+   "problems": []
+  },
+  "rtTxCutThrough_S8x4": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard5Sizes_S8x4": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtCard34SeqErr_S8x4": {
+   "ok": true,
+   "frames": 14,
+   "problems": []
+  }
+ },
+ "S16x2": {
+  "rtTxCard1": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard2Pass": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard3Corrupt": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxBackToBack": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard5_129B": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxCard6TwoEnds": {
+   "ok": true,
+   "frames": 5,
+   "problems": []
+  },
+  "rtTxUnderrun": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUnderrunThres4": {
+   "ok": true,
+   "frames": 2,
+   "problems": []
+  },
+  "rtTxUerr": {
+   "ok": true,
+   "frames": 7,
+   "problems": []
+  },
+  "rtTxAmGaps": {
+   "ok": true,
+   "frames": 3,
+   "problems": []
+  },
+  "rtTxCard11Errors": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtTxRegionFull": {
+   "ok": true,
+   "frames": 11,
+   "problems": []
+  },
+  "rtTxCutThrough": {
+   "ok": true,
+   "frames": 1,
+   "problems": []
+  },
+  "rtTxCard5Sizes": {
+   "ok": true,
+   "frames": 8,
+   "problems": []
+  },
+  "rtCard34SeqErr": {
+   "ok": true,
+   "frames": 12,
+   "problems": []
+  }
+ }
+}

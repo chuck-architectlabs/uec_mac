@@ -1,0 +1,2413 @@
+{
+ "card1Latency": {
+  "txCard1": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "bound": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 9 cycles later: latency 16",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 8 cycles later: latency 15",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard1_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "bound": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 9 cycles later: latency 16",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 8 cycles later: latency 15",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard1200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "latency": 9,
+    "request_period": 8,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 4,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 2,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "bound": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 9 cycles later: latency 16",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 8 cycles later: latency 15",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard1200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "latency": 9,
+    "request_period": 8,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 4,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 2,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "latency": 9,
+    "request_period": 8,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 4,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  },
+  "txCard1800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "latency": 7,
+    "request_period": 2,
+    "judged": false
+   },
+   "problems": [],
+   "negatives": []
+  }
+ },
+ "card6LineRate": {
+  "txCard6TwoEnds": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 792,
+    "line": 792,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 728,
+    "line": 728,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 728,
+    "line": 728,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 728,
+    "line": 728,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 728,
+    "line": 728,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 856,
+    "line": 856,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 856,
+    "line": 856,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 856,
+    "line": 856,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 856,
+    "line": 856,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 792,
+    "line": 792,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 792,
+    "line": 792,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard6TwoEnds800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 5,
+    "window": 792,
+    "line": 792,
+    "frames_per_window": 5.0
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card14TwoPerBeat": {
+  "rxCard14MinIpg": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "0": {
+      "max": 3,
+      "min": 2,
+      "slot_period": 1,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 7
+    },
+    "rx_latency": {
+     "0": {
+      "max": 3,
+      "min": 2,
+      "slot_period": 1,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 7
+    },
+    "rx_latency": {
+     "5": {
+      "max": 10,
+      "min": 2,
+      "slot_period": 8,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "6": {
+      "max": 6,
+      "min": 2,
+      "slot_period": 4,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "4": {
+      "max": 4,
+      "min": 2,
+      "slot_period": 2,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 7
+    },
+    "rx_latency": {
+     "0": {
+      "max": 3,
+      "min": 2,
+      "slot_period": 1,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 7
+    },
+    "rx_latency": {
+     "5": {
+      "max": 10,
+      "min": 2,
+      "slot_period": 8,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "6": {
+      "max": 6,
+      "min": 2,
+      "slot_period": 4,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "4": {
+      "max": 4,
+      "min": 2,
+      "slot_period": 2,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 7
+    },
+    "rx_latency": {
+     "5": {
+      "max": 10,
+      "min": 2,
+      "slot_period": 8,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "6": {
+      "max": 6,
+      "min": 2,
+      "slot_period": 4,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "rxCard14MinIpg800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats_with_two": {
+     "64": 3,
+     "71": 8
+    },
+    "rx_latency": {
+     "4": {
+      "max": 4,
+      "min": 2,
+      "slot_period": 2,
+      "pilot_bound": 13,
+      "bound": 15,
+      "judged": false
+     }
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "every IF-RXC beat with two packets left with one",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card5NoExtraIdle": {
+  "txCard5Sizes": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5Sizes200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card4Gaps": {
+  "txCard4": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": [
+     8,
+     16,
+     8,
+     16,
+     8,
+     16,
+     8,
+     16
+    ],
+    "frames": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card4NoExtraIdle": {
+  "txCard4": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 0's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 5's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 6's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard4800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "gaps": 15
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "one idle column inserted before port 4's frame 3",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card7FcsAfterEop": {
+  "txCard7": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 8 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 7 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 7
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 7 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 6 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 16
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 16 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 15 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 10
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 10 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 9 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 8 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 7 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 8 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 7 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 24
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 24 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 23 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 14
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 14 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 13 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 10
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 10 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 9 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 24
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 24 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 23 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 14
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 14 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 13 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  },
+  "txCard7800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "frames": 6,
+    "min_margin": 10
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "IF-PTX answers 10 cycles earlier: the first FCS-field byte in its EOP beat's cycle",
+     "expect": "fail",
+     "fired": true
+    },
+    {
+     "mutation": "twin: IF-PTX answers 9 cycles earlier: the FCS byte one cycle after the EOP beat",
+     "expect": "pass",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card12OverflowBeat": {
+  "card12Overflow": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 12,
+     "beat_cycle": 23,
+     "write_cycle": 24,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 23) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "mutOvfDropFits": {
+   "build": "S16x2",
+   "ok": false,
+   "value": {
+    "2": {
+     "beat_in_packet": 11,
+     "beat_cycle": 22,
+     "write_cycle": 23,
+     "occupancy": 208,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [
+    "port 2: the beat at cycle 22 is dropped though it fits: 208 + 32 + 16 <= 256 entering cycle 23"
+   ],
+   "expect": "fail",
+   "fired": true
+  },
+  "card12Overflow_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 16,
+     "beat_cycle": 27,
+     "write_cycle": 28,
+     "occupancy": 168,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 27) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "mutOvfDropFits_S4x6": {
+   "build": "S4x6",
+   "ok": false,
+   "value": {
+    "2": {
+     "beat_in_packet": 15,
+     "beat_cycle": 26,
+     "write_cycle": 27,
+     "occupancy": 160,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [
+    "port 2: the beat at cycle 26 is dropped though it fits: 160 + 24 + 4 <= 192 entering cycle 27"
+   ],
+   "expect": "fail",
+   "fired": true
+  },
+  "card12Overflow_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 12,
+     "beat_cycle": 23,
+     "write_cycle": 24,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 23) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "mutOvfDropFits_S8x4": {
+   "build": "S8x4",
+   "ok": false,
+   "value": {
+    "2": {
+     "beat_in_packet": 11,
+     "beat_cycle": 22,
+     "write_cycle": 23,
+     "occupancy": 208,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [
+    "port 2: the beat at cycle 22 is dropped though it fits: 208 + 32 + 8 <= 256 entering cycle 23"
+   ],
+   "expect": "fail",
+   "fired": true
+  }
+ },
+ "card22OverflowBeat": {
+  "card22OvfP0_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "0": {
+     "beat_in_packet": 20,
+     "beat_cycle": 19,
+     "write_cycle": 20,
+     "occupancy": 168,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 0: the overflow beat (cycle 19) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP2_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 20,
+     "beat_cycle": 19,
+     "write_cycle": 20,
+     "occupancy": 168,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 19) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP4_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "4": {
+     "beat_in_packet": 20,
+     "beat_cycle": 19,
+     "write_cycle": 20,
+     "occupancy": 168,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 4: the overflow beat (cycle 19) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP6_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "6": {
+     "beat_in_packet": 20,
+     "beat_cycle": 19,
+     "write_cycle": 20,
+     "occupancy": 168,
+     "beat_words": 24,
+     "region_words": 192,
+     "headroom": 4
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 6: the overflow beat (cycle 19) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP0_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "0": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 0: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP2_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP4_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "4": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 4: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP6_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "6": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 8
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 6: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP4": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "4": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 4: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP6": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "6": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 6: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP0": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "0": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 0: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "card22OvfP2": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "2": {
+     "beat_in_packet": 14,
+     "beat_cycle": 13,
+     "write_cycle": 14,
+     "occupancy": 224,
+     "beat_words": 32,
+     "region_words": 256,
+     "headroom": 16
+    }
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "port 2: the overflow beat (cycle 13) written whole though it does not fit",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ },
+ "card5OnePacketPerBeat": {
+  "txCard5_129B_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G_S4x6": {
+   "build": "S4x6",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G_S8x4": {
+   "build": "S8x4",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B200G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B400G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  },
+  "txCard5_129B800G": {
+   "build": "S16x2",
+   "ok": true,
+   "value": {
+    "beats": 8
+   },
+   "problems": [],
+   "negatives": [
+    {
+     "mutation": "the beat at cycle 0 also starts a packet in its EOP segment (two packet starts)",
+     "expect": "fail",
+     "fired": true
+    }
+   ]
+  }
+ }
+}

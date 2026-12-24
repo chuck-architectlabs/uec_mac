@@ -1,0 +1,21 @@
+# Large or transient generated files of syn/run.sh (logs, reports, src/ snapshots, metrics,
+# levels and report files are kept). Applies to syn/out/ and syn/baseline_txpack/out/.
+**/out/*/*.v
+**/out/*/*_syn.json
+**/out/*/*_scan.json
+**/out/*/seq_scan.lib
+**/out/*/abc.constr
+**/out/*/elab_wires.il
+**/out/*/.lock
+# Slack-ordered dumps of the 300 worst endpoint paths per clock (4 MB each; regenerated)
+**/out/*/reports/*_top_paths.txt
+# Test runs (stub module, baseline reruns)
+out/*_stub*/
+out/*_baseline*/
+report_*_stub*.md
+levels_*_stub*.json
+report_*_baseline*.md
+levels_*_baseline*.json
+# Stage-1 netlist JSON (levels.py) and the netlist-stage rerun's slack-ordered dumps
+**/out/*/*_netlist.json
+**/out/*/reports_netlist/*_top_paths.txt

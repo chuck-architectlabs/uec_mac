@@ -1,0 +1,113 @@
+{
+ "pacing": {
+  "0": "line",
+  "2": "line",
+  "6": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx3x400GClustered",
+ "map": "mx3x400GClustered",
+ "map_desc": "3 ports, same speed: 400G at ids 0, 2, 6",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "0": 1,
+  "2": 1,
+  "6": 1
+ },
+ "calendar": [
+  0,
+  0,
+  2,
+  2,
+  6,
+  6,
+  null,
+  null
+ ],
+ "R": 7,
+ "R_max": 7,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 36,
+   "thres": 0,
+   "xoff": 158,
+   "xon": 150,
+   "maxLen": 1536,
+   "inMap": true
+  },
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 36,
+   "size": 36,
+   "thres": 0,
+   "xoff": 408,
+   "xon": 142,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 72,
+   "size": 12,
+   "thres": 1,
+   "xoff": 84,
+   "xon": 81,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  206,
+  99,
+  592,
+  92,
+  1278,
+  1526,
+  86,
+  107,
+  225,
+  1118,
+  183,
+  245,
+  1084,
+  88,
+  891,
+  162,
+  211,
+  1175,
+  1407,
+  222,
+  758,
+  116,
+  1112,
+  99
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 7,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx3x400GClustered (3 ports, same speed: 400G at ids 0, 2, 6), seed 1, loopback bench (IF-PRX = IF-PTX), R 7",
+ "map_ports": [
+  0,
+  2,
+  6
+ ],
+ "name": "rnd_mx3x400GClustered_s1_lb_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 56
+}

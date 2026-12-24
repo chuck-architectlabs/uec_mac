@@ -1,0 +1,95 @@
+{
+ "pacing": {
+  "1": "bursty",
+  "6": "line"
+ },
+ "source": "gen_random.py, matrix row mx2x200GClustered",
+ "map": "mx2x200GClustered",
+ "map_desc": "2 ports, same speed: 200G at ids 1, 6",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "1": 0,
+  "6": 0
+ },
+ "calendar": [
+  1,
+  6,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "1": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 4,
+   "thres": 0,
+   "xoff": 44,
+   "xon": 32,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 4,
+   "size": 4,
+   "thres": 4,
+   "xoff": 34,
+   "xon": 33,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  114,
+  1252,
+  992,
+  185,
+  893,
+  697,
+  865
+ ],
+ "rx_lengths": [
+  235,
+  219,
+  187,
+  179,
+  787,
+  81,
+  74,
+  178,
+  252,
+  254,
+  157,
+  71,
+  868
+ ],
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x200GClustered (2 ports, same speed: 200G at ids 1, 6), seed 1, main bench, R 0",
+ "map_ports": [
+  1,
+  6
+ ],
+ "name": "rnd_mx2x200GClustered_s1_main_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 226,
+ "beats": 27
+}

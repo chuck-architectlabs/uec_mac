@@ -1,0 +1,969 @@
+{
+ "mutParams4x5": [
+  "paramsWellFormed"
+ ],
+ "mutParams4x5Twin": [],
+ "mutFcsCtrlReserved": [
+  "clientBeatsLegal"
+ ],
+ "mutFcsCtrlReservedTwin": [],
+ "mutRegionOverfill": [
+  "clientBeatsFitRegion"
+ ],
+ "mutReqRate": [
+  "ptxRequestsLegal"
+ ],
+ "mutReqRateTwin": [],
+ "mutRdataFlip": [
+  "ramReturnsWritten"
+ ],
+ "mutRdataFlipTwin": [],
+ "mutThresWhileEnabled": [
+  "configQuasiStatic"
+ ],
+ "mutThresWhileEnabledTwin": [],
+ "mutPortOverlap": [
+  "portMapLegal"
+ ],
+ "mutPortOverlapTwin": [],
+ "mutDisableBusy": [
+  "txEnableChangesWhenDrained",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "statTxEventsComplete"
+ ],
+ "mutDisableBusyTwin": [],
+ "mutAnswerMissing": [
+  "ptxAnswersRequests"
+ ],
+ "mutAnswerMissingTwin": [],
+ "mutBpDisabledPort": [],
+ "mutWdataByte": [
+  "ramWritesMatchBeats",
+  "ramReturnsWritten"
+ ],
+ "mutWdataByteTwin": [],
+ "mutBeatUnwritten": [
+  "txOverflowOnlyBeyondA2",
+  "ramReturnsWritten",
+  "ramReadsInOrder"
+ ],
+ "mutReadUnwritten": [
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutIdleLaneReserved": [
+  "ptxColumnsEncoded"
+ ],
+ "mutIdleLaneReservedTwin": [],
+ "mutFcsByteFlip": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutPayloadByteFlip": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutTerminateEarly": [
+  "ptxFrameLengthLegal",
+  "ptxGapsFollowDic",
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxwKind7": [
+  "statTxEventsLegal"
+ ],
+ "mutTxwKind7Twin": [],
+ "mutGapShort": [
+  "ptxGapsFollowDic"
+ ],
+ "mutStartBeforeSendable": [
+  "ptxFramesStartSendable"
+ ],
+ "mutCutNoPause": [
+  "ptxUnderrunLegal"
+ ],
+ "mutFrameMissing": [
+  "txFramesComplete",
+  "statTxEventsComplete"
+ ],
+ "mutExtraIdle": [],
+ "mutTxwLen": [
+  "statTxEventsMatch"
+ ],
+ "mutTxwLenTwin": [],
+ "mutTxrExtraOk": [
+  "statTxEventsComplete"
+ ],
+ "mutTxrMovedTwin": [],
+ "mutSeqAsFraming": [
+  "statTxEventsMatch"
+ ],
+ "mutSeqAsFramingTwin": [],
+ "mutStatRxLen": [
+  "statRxEventsMatch"
+ ],
+ "mutStatRxLenTwin": [],
+ "mutStatRxMissing": [
+  "statRxEventsComplete"
+ ],
+ "mutUerrAddr": [
+  "errTxEventsMatch"
+ ],
+ "mutUerrAddrTwin": [],
+ "mutCutDuringBackpressure": [
+  "ptxUnderrunLegal"
+ ],
+ "txUnderrunAfterBackpressure": [],
+ "mutCutWithinReaction": [
+  "ptxUnderrunLegal"
+ ],
+ "mutReenableMidFrame": [
+  "txEnableChangesWhenDrained",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "ptxFrameLengthLegal",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutRxDisableMidFrame": [
+  "rxEnableChangesWhenDrained",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "statRxEventsComplete",
+  "errRxEventsMatch",
+  "errRxEventsComplete"
+ ],
+ "mutMaxLenRxEnabled": [
+  "configQuasiStatic"
+ ],
+ "mutMaxLenRxEnabledTwin": [],
+ "mutPtxPortIdle": [
+  "ptxAnswersRequests"
+ ],
+ "mutPtxPortIdleTwin": [],
+ "mutReqUnusedId": [
+  "ptxReqPortLegal"
+ ],
+ "mutReqUnusedIdTwin": [],
+ "mutRxcPortIdle": [
+  "rxcPortFollowsPrx"
+ ],
+ "mutTxcPortBeat": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxcPortIdleTwin": [],
+ "mutUerrTwice": [
+  "errTxEventsLegal",
+  "errTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutUerrTwiceTwin": [],
+ "mutPrxRate": [
+  "prxCyclesLegal"
+ ],
+ "mutPrxRateTwin": [],
+ "mutPrxGap": [
+  "prxNoGapInFrame",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "errRxEventsMatch"
+ ],
+ "mutEopErrNoCause": [
+  "rxcBeatsWellFormed"
+ ],
+ "mutEopErrNoCauseTwin": [],
+ "mutRxcWrongPort": [
+  "rxcPortFollowsPrx",
+  "rxcBeatsWellFormed",
+  "rxPacketsComplete"
+ ],
+ "mutRxcWrongPortTwin": [],
+ "mutRxcEarly": [
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "rxPacketsComplete"
+ ],
+ "mutRxcCauseBit": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcDataFlip": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcTailMissing": [
+  "rxcSegmentsInTime",
+  "rxPacketsComplete"
+ ],
+ "mutStatIntDrop": [
+  "rxNoIntDrop",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCount": [
+  "statRxEventsLegal",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCountTwin": [],
+ "mutRxcEmptyBeat": [
+  "rxcVldOnlySegments"
+ ],
+ "mutRxcEmptyBeatTwin": [],
+ "mutRxcLate": [
+  "rxcSegmentsInTime"
+ ],
+ "mutRxcLateTwin": [],
+ "mutPrxRateOver": [
+  "prxFramesWithinRate"
+ ],
+ "mutPrxRateAtLimit": [],
+ "mutWriteDropped": [
+  "ptxFramesMatchPackets",
+  "txOverflowOnlyBeyondA2",
+  "ramReadsInOrder"
+ ],
+ "mutWriteWrongRow": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxPacketOnOtherPort": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "txFramesComplete",
+  "statTxEventsMatch",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxPacketsSwapped": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxFrameDisabledPort": [
+  "ptxFramesMatchPackets",
+  "ptxFramesStartSendable"
+ ],
+ "mutRxPacketOnOtherPort": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketsSwapped": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketDisabledPort": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar"
+ ],
+ "mutTxcLastEopByte": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxcPastEopByte": [],
+ "mutRxcLastEopByte": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcPastEopByte": [],
+ "mutCard30Hold": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30HoldTwin": [],
+ "mutCard30DeqLate": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30DeqLateTwin": [],
+ "mutReadsTwoPorts": [
+  "ramReadsOnePort",
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutReadsTwoPortsTwin": [],
+ "mutPrxUnowned": [
+  "prxSlotPortLegal"
+ ],
+ "mutPrxUnownedTwin": [],
+ "mutErrRxLane": [
+  "errRxEventsLegal",
+  "errRxEventsMatch"
+ ],
+ "mutErrRxLaneTwin": [],
+ "mutErrRxCode": [
+  "errRxEventsMatch"
+ ],
+ "mutErrRxCodeTwin": [],
+ "mutErrRxMissing": [
+  "errRxEventsComplete"
+ ],
+ "mutRxTraceCut": [
+  "rxPacketsComplete"
+ ],
+ "mutRxTraceCutTwin": [],
+ "mutUnderrunErrMissing": [
+  "errTxEventsComplete"
+ ],
+ "mutUnderrunErrTwin": [],
+ "mutPrxRate_S8x4": [
+  "prxCyclesLegal"
+ ],
+ "mutPrxRateTwin_S8x4": [],
+ "mutPrxGap_S8x4": [
+  "prxNoGapInFrame",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "errRxEventsMatch"
+ ],
+ "mutEopErrNoCause_S8x4": [
+  "rxcBeatsWellFormed"
+ ],
+ "mutEopErrNoCauseTwin_S8x4": [],
+ "mutRxcWrongPort_S8x4": [
+  "rxcPortFollowsPrx",
+  "rxcBeatsWellFormed",
+  "rxPacketsComplete"
+ ],
+ "mutRxcWrongPortTwin_S8x4": [],
+ "mutRxcEarly_S8x4": [
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "rxPacketsComplete"
+ ],
+ "mutRxcCauseBit_S8x4": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcDataFlip_S8x4": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcTailMissing_S8x4": [
+  "rxcSegmentsInTime",
+  "rxPacketsComplete"
+ ],
+ "mutStatIntDrop_S8x4": [
+  "rxNoIntDrop",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCount_S8x4": [
+  "statRxEventsLegal",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCountTwin_S8x4": [],
+ "mutRxcEmptyBeat_S8x4": [
+  "rxcVldOnlySegments"
+ ],
+ "mutRxcEmptyBeatTwin_S8x4": [],
+ "mutRxcLate_S8x4": [
+  "rxcSegmentsInTime"
+ ],
+ "mutRxcLateTwin_S8x4": [],
+ "mutPrxRateOver_S8x4": [
+  "prxFramesWithinRate"
+ ],
+ "mutPrxRateAtLimit_S8x4": [],
+ "mutWriteDropped_S8x4": [
+  "ptxFramesMatchPackets",
+  "txOverflowOnlyBeyondA2",
+  "ramReadsInOrder"
+ ],
+ "mutWriteWrongRow_S8x4": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxPacketOnOtherPort_S8x4": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "txFramesComplete",
+  "statTxEventsMatch",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxPacketsSwapped_S8x4": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxFrameDisabledPort_S8x4": [
+  "ptxFramesMatchPackets",
+  "ptxFramesStartSendable"
+ ],
+ "mutRxPacketOnOtherPort_S8x4": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketsSwapped_S8x4": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketDisabledPort_S8x4": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar"
+ ],
+ "mutTxcLastEopByte_S8x4": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxcPastEopByte_S8x4": [],
+ "mutRxcLastEopByte_S8x4": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcPastEopByte_S8x4": [],
+ "mutCard30Hold_S8x4": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30HoldTwin_S8x4": [],
+ "mutCard30DeqLate_S8x4": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30DeqLateTwin_S8x4": [],
+ "mutReadsTwoPorts_S8x4": [
+  "ramReadsOnePort",
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutReadsTwoPortsTwin_S8x4": [],
+ "mutPrxUnowned_S8x4": [
+  "prxSlotPortLegal"
+ ],
+ "mutPrxUnownedTwin_S8x4": [],
+ "mutErrRxLane_S8x4": [
+  "errRxEventsLegal",
+  "errRxEventsMatch"
+ ],
+ "mutErrRxLaneTwin_S8x4": [],
+ "mutErrRxCode_S8x4": [
+  "errRxEventsMatch"
+ ],
+ "mutErrRxCodeTwin_S8x4": [],
+ "mutErrRxMissing_S8x4": [
+  "errRxEventsComplete"
+ ],
+ "mutRxTraceCut_S8x4": [
+  "rxPacketsComplete"
+ ],
+ "mutRxTraceCutTwin_S8x4": [],
+ "mutUnderrunErrMissing_S8x4": [
+  "errTxEventsComplete"
+ ],
+ "mutUnderrunErrTwin_S8x4": [],
+ "mutParams4x5_S8x4": [
+  "paramsWellFormed"
+ ],
+ "mutParams4x5Twin_S8x4": [],
+ "mutFcsCtrlReserved_S8x4": [
+  "clientBeatsLegal"
+ ],
+ "mutFcsCtrlReservedTwin_S8x4": [],
+ "mutRegionOverfill_S8x4": [
+  "clientBeatsFitRegion"
+ ],
+ "mutReqRate_S8x4": [
+  "ptxRequestsLegal"
+ ],
+ "mutReqRateTwin_S8x4": [],
+ "mutRdataFlip_S8x4": [
+  "ramReturnsWritten"
+ ],
+ "mutRdataFlipTwin_S8x4": [],
+ "mutThresWhileEnabled_S8x4": [
+  "configQuasiStatic"
+ ],
+ "mutThresWhileEnabledTwin_S8x4": [],
+ "mutPortOverlap_S8x4": [
+  "portMapLegal"
+ ],
+ "mutPortOverlapTwin_S8x4": [],
+ "mutDisableBusy_S8x4": [
+  "txEnableChangesWhenDrained",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "statTxEventsComplete"
+ ],
+ "mutDisableBusyTwin_S8x4": [],
+ "mutAnswerMissing_S8x4": [
+  "ptxAnswersRequests"
+ ],
+ "mutAnswerMissingTwin_S8x4": [],
+ "mutBpDisabledPort_S8x4": [],
+ "mutWdataByte_S8x4": [
+  "ramWritesMatchBeats",
+  "ramReturnsWritten"
+ ],
+ "mutWdataByteTwin_S8x4": [],
+ "mutBeatUnwritten_S8x4": [
+  "txOverflowOnlyBeyondA2",
+  "ramReturnsWritten",
+  "ramReadsInOrder"
+ ],
+ "mutReadUnwritten_S8x4": [
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutIdleLaneReserved_S8x4": [
+  "ptxColumnsEncoded"
+ ],
+ "mutIdleLaneReservedTwin_S8x4": [],
+ "mutFcsByteFlip_S8x4": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutPayloadByteFlip_S8x4": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutTerminateEarly_S8x4": [
+  "ptxFrameLengthLegal",
+  "ptxGapsFollowDic",
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxwKind7_S8x4": [
+  "statTxEventsLegal"
+ ],
+ "mutTxwKind7Twin_S8x4": [],
+ "mutGapShort_S8x4": [
+  "ptxGapsFollowDic"
+ ],
+ "mutStartBeforeSendable_S8x4": [
+  "ptxFramesStartSendable"
+ ],
+ "mutCutNoPause_S8x4": [
+  "ptxUnderrunLegal"
+ ],
+ "mutFrameMissing_S8x4": [
+  "txFramesComplete",
+  "statTxEventsComplete"
+ ],
+ "mutExtraIdle_S8x4": [],
+ "mutTxwLen_S8x4": [
+  "statTxEventsMatch"
+ ],
+ "mutTxwLenTwin_S8x4": [],
+ "mutTxrExtraOk_S8x4": [
+  "statTxEventsComplete"
+ ],
+ "mutTxrMovedTwin_S8x4": [],
+ "mutSeqAsFraming_S8x4": [
+  "statTxEventsMatch"
+ ],
+ "mutSeqAsFramingTwin_S8x4": [],
+ "mutStatRxLen_S8x4": [
+  "statRxEventsMatch"
+ ],
+ "mutStatRxLenTwin_S8x4": [],
+ "mutStatRxMissing_S8x4": [
+  "statRxEventsComplete"
+ ],
+ "mutUerrAddr_S8x4": [
+  "errTxEventsMatch"
+ ],
+ "mutUerrAddrTwin_S8x4": [],
+ "mutCutDuringBackpressure_S8x4": [
+  "ptxUnderrunLegal"
+ ],
+ "txUnderrunAfterBackpressure_S8x4": [],
+ "mutCutWithinReaction_S8x4": [
+  "ptxUnderrunLegal"
+ ],
+ "mutReenableMidFrame_S8x4": [
+  "txEnableChangesWhenDrained",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "ptxFrameLengthLegal",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutRxDisableMidFrame_S8x4": [
+  "rxEnableChangesWhenDrained",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "statRxEventsComplete",
+  "errRxEventsMatch",
+  "errRxEventsComplete"
+ ],
+ "mutMaxLenRxEnabled_S8x4": [
+  "configQuasiStatic"
+ ],
+ "mutMaxLenRxEnabledTwin_S8x4": [],
+ "mutPtxPortIdle_S8x4": [
+  "ptxAnswersRequests"
+ ],
+ "mutPtxPortIdleTwin_S8x4": [],
+ "mutReqUnusedId_S8x4": [
+  "ptxReqPortLegal"
+ ],
+ "mutReqUnusedIdTwin_S8x4": [],
+ "mutRxcPortIdle_S8x4": [
+  "rxcPortFollowsPrx"
+ ],
+ "mutTxcPortBeat_S8x4": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxcPortIdleTwin_S8x4": [],
+ "mutUerrTwice_S8x4": [
+  "errTxEventsLegal",
+  "errTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutUerrTwiceTwin_S8x4": [],
+ "mutPrxRate_S4x6": [
+  "prxCyclesLegal"
+ ],
+ "mutPrxRateTwin_S4x6": [],
+ "mutPrxGap_S4x6": [
+  "prxNoGapInFrame",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "errRxEventsMatch"
+ ],
+ "mutEopErrNoCause_S4x6": [
+  "rxcBeatsWellFormed"
+ ],
+ "mutEopErrNoCauseTwin_S4x6": [],
+ "mutRxcWrongPort_S4x6": [
+  "rxcPortFollowsPrx",
+  "rxcBeatsWellFormed",
+  "rxPacketsComplete"
+ ],
+ "mutRxcWrongPortTwin_S4x6": [],
+ "mutRxcEarly_S4x6": [
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "rxPacketsComplete"
+ ],
+ "mutRxcCauseBit_S4x6": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcDataFlip_S4x6": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcTailMissing_S4x6": [
+  "rxcSegmentsInTime",
+  "rxPacketsComplete"
+ ],
+ "mutStatIntDrop_S4x6": [
+  "rxNoIntDrop",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCount_S4x6": [
+  "statRxEventsLegal",
+  "statRxEventsMatch"
+ ],
+ "mutRxdCountTwin_S4x6": [],
+ "mutRxcEmptyBeat_S4x6": [
+  "rxcVldOnlySegments"
+ ],
+ "mutRxcEmptyBeatTwin_S4x6": [],
+ "mutRxcLate_S4x6": [
+  "rxcSegmentsInTime"
+ ],
+ "mutRxcLateTwin_S4x6": [],
+ "mutPrxRateOver_S4x6": [
+  "prxFramesWithinRate"
+ ],
+ "mutPrxRateAtLimit_S4x6": [],
+ "mutWriteDropped_S4x6": [
+  "ptxFramesMatchPackets",
+  "txOverflowOnlyBeyondA2",
+  "ramReadsInOrder"
+ ],
+ "mutWriteWrongRow_S4x6": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxPacketOnOtherPort_S4x6": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "txFramesComplete",
+  "statTxEventsMatch",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxPacketsSwapped_S4x6": [
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxFrameDisabledPort_S4x6": [
+  "ptxFramesMatchPackets",
+  "ptxFramesStartSendable"
+ ],
+ "mutRxPacketOnOtherPort_S4x6": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketsSwapped_S4x6": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsComplete"
+ ],
+ "mutRxPacketDisabledPort_S4x6": [
+  "rxPacketsMatchFrames",
+  "rxcBeatsFollowCalendar"
+ ],
+ "mutTxcLastEopByte_S4x6": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats"
+ ],
+ "mutTxcPastEopByte_S4x6": [],
+ "mutRxcLastEopByte_S4x6": [
+  "rxPacketsMatchFrames"
+ ],
+ "mutRxcPastEopByte_S4x6": [],
+ "mutCard30Hold_S4x6": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30HoldTwin_S4x6": [],
+ "mutCard30DeqLate_S4x6": [
+  "rxcSegmentsInTime"
+ ],
+ "mutCard30DeqLateTwin_S4x6": [],
+ "mutReadsTwoPorts_S4x6": [
+  "ramReadsOnePort",
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutReadsTwoPortsTwin_S4x6": [],
+ "mutPrxUnowned_S4x6": [
+  "prxSlotPortLegal"
+ ],
+ "mutPrxUnownedTwin_S4x6": [],
+ "mutErrRxLane_S4x6": [
+  "errRxEventsLegal",
+  "errRxEventsMatch"
+ ],
+ "mutErrRxLaneTwin_S4x6": [],
+ "mutErrRxCode_S4x6": [
+  "errRxEventsMatch"
+ ],
+ "mutErrRxCodeTwin_S4x6": [],
+ "mutErrRxMissing_S4x6": [
+  "errRxEventsComplete"
+ ],
+ "mutRxTraceCut_S4x6": [
+  "rxPacketsComplete"
+ ],
+ "mutRxTraceCutTwin_S4x6": [],
+ "mutUnderrunErrMissing_S4x6": [
+  "errTxEventsComplete"
+ ],
+ "mutUnderrunErrTwin_S4x6": [],
+ "mutParams4x5_S4x6": [
+  "paramsWellFormed"
+ ],
+ "mutParams4x5Twin_S4x6": [],
+ "mutFcsCtrlReserved_S4x6": [
+  "clientBeatsLegal"
+ ],
+ "mutFcsCtrlReservedTwin_S4x6": [],
+ "mutRegionOverfill_S4x6": [
+  "clientBeatsFitRegion"
+ ],
+ "mutReqRate_S4x6": [
+  "ptxRequestsLegal"
+ ],
+ "mutReqRateTwin_S4x6": [],
+ "mutRdataFlip_S4x6": [
+  "ramReturnsWritten"
+ ],
+ "mutRdataFlipTwin_S4x6": [],
+ "mutThresWhileEnabled_S4x6": [
+  "configQuasiStatic"
+ ],
+ "mutThresWhileEnabledTwin_S4x6": [],
+ "mutPortOverlap_S4x6": [
+  "portMapLegal"
+ ],
+ "mutPortOverlapTwin_S4x6": [],
+ "mutDisableBusy_S4x6": [
+  "txEnableChangesWhenDrained",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "statTxEventsComplete"
+ ],
+ "mutDisableBusyTwin_S4x6": [],
+ "mutAnswerMissing_S4x6": [
+  "ptxAnswersRequests"
+ ],
+ "mutAnswerMissingTwin_S4x6": [],
+ "mutBpDisabledPort_S4x6": [],
+ "mutWdataByte_S4x6": [
+  "ramWritesMatchBeats",
+  "ramReturnsWritten"
+ ],
+ "mutWdataByteTwin_S4x6": [],
+ "mutBeatUnwritten_S4x6": [
+  "txOverflowOnlyBeyondA2",
+  "ramReturnsWritten",
+  "ramReadsInOrder"
+ ],
+ "mutReadUnwritten_S4x6": [
+  "ramReadsInOrder",
+  "ptxFramesMatchPackets"
+ ],
+ "mutIdleLaneReserved_S4x6": [
+  "ptxColumnsEncoded"
+ ],
+ "mutIdleLaneReservedTwin_S4x6": [],
+ "mutFcsByteFlip_S4x6": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutPayloadByteFlip_S4x6": [
+  "ptxFramesMatchPackets"
+ ],
+ "mutTerminateEarly_S4x6": [
+  "ptxFrameLengthLegal",
+  "ptxGapsFollowDic",
+  "ptxFramesMatchPackets",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutTxwKind7_S4x6": [
+  "statTxEventsLegal"
+ ],
+ "mutTxwKind7Twin_S4x6": [],
+ "mutGapShort_S4x6": [
+  "ptxGapsFollowDic"
+ ],
+ "mutStartBeforeSendable_S4x6": [
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets"
+ ],
+ "mutCutNoPause_S4x6": [
+  "ptxUnderrunLegal"
+ ],
+ "mutFrameMissing_S4x6": [
+  "txFramesComplete",
+  "statTxEventsComplete"
+ ],
+ "mutExtraIdle_S4x6": [],
+ "mutTxwLen_S4x6": [
+  "statTxEventsMatch"
+ ],
+ "mutTxwLenTwin_S4x6": [],
+ "mutTxrExtraOk_S4x6": [
+  "statTxEventsComplete"
+ ],
+ "mutTxrMovedTwin_S4x6": [],
+ "mutSeqAsFraming_S4x6": [
+  "statTxEventsMatch"
+ ],
+ "mutSeqAsFramingTwin_S4x6": [],
+ "mutStatRxLen_S4x6": [
+  "statRxEventsMatch"
+ ],
+ "mutStatRxLenTwin_S4x6": [],
+ "mutStatRxMissing_S4x6": [
+  "statRxEventsComplete"
+ ],
+ "mutUerrAddr_S4x6": [
+  "errTxEventsMatch"
+ ],
+ "mutUerrAddrTwin_S4x6": [],
+ "mutCutDuringBackpressure_S4x6": [
+  "ptxUnderrunLegal"
+ ],
+ "txUnderrunAfterBackpressure_S4x6": [],
+ "mutCutWithinReaction_S4x6": [
+  "ptxUnderrunLegal"
+ ],
+ "mutReenableMidFrame_S4x6": [
+  "txEnableChangesWhenDrained",
+  "ptxFramesStartSendable",
+  "ptxFramesMatchPackets",
+  "ptxFrameLengthLegal",
+  "ptxUnderrunLegal",
+  "statTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutRxDisableMidFrame_S4x6": [
+  "rxEnableChangesWhenDrained",
+  "rxcBeatsFollowCalendar",
+  "rxPacketsMatchFrames",
+  "statRxEventsMatch",
+  "statRxEventsComplete",
+  "errRxEventsMatch",
+  "errRxEventsComplete"
+ ],
+ "mutMaxLenRxEnabled_S4x6": [
+  "configQuasiStatic"
+ ],
+ "mutMaxLenRxEnabledTwin_S4x6": [],
+ "mutPtxPortIdle_S4x6": [
+  "ptxAnswersRequests"
+ ],
+ "mutPtxPortIdleTwin_S4x6": [],
+ "mutReqUnusedId_S4x6": [
+  "ptxReqPortLegal"
+ ],
+ "mutReqUnusedIdTwin_S4x6": [],
+ "mutRxcPortIdle_S4x6": [
+  "rxcPortFollowsPrx"
+ ],
+ "mutTxcPortBeat_S4x6": [
+  "ptxFramesMatchPackets",
+  "ramWritesMatchBeats",
+  "ramReadsInOrder",
+  "ptxFramesStartSendable",
+  "statTxEventsComplete",
+  "errTxEventsComplete"
+ ],
+ "mutTxcPortIdleTwin_S4x6": [],
+ "mutUerrTwice_S4x6": [
+  "errTxEventsLegal",
+  "errTxEventsMatch",
+  "errTxEventsComplete"
+ ],
+ "mutUerrTwiceTwin_S4x6": [],
+ "mutRegionFullNoWords": [],
+ "mutRegionFullNoWords_S8x4": [],
+ "mutRegionFullNoWords_S4x6": [],
+ "mutOvfDropFits": [
+  "txOverflowOnlyBeyondA2"
+ ],
+ "mutResetSkew": [
+  "resetsTogether"
+ ],
+ "mutResetSkewTwin": [],
+ "mutOvfDropFits_S8x4": [
+  "txOverflowOnlyBeyondA2"
+ ],
+ "mutResetSkew_S8x4": [
+  "resetsTogether"
+ ],
+ "mutResetSkewTwin_S8x4": [],
+ "mutOvfDropFits_S4x6": [
+  "txOverflowOnlyBeyondA2"
+ ],
+ "mutResetSkew_S4x6": [
+  "resetsTogether"
+ ],
+ "mutResetSkewTwin_S4x6": []
+}

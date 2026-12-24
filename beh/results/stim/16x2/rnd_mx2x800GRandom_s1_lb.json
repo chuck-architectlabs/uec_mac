@@ -1,0 +1,104 @@
+{
+ "pacing": {
+  "0": "line",
+  "4": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx2x800GRandom",
+ "map": "mx2x800GRandom",
+ "map_desc": "2 ports, same speed: 800G at ids 0, 4",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "0": 2,
+  "4": 2
+ },
+ "calendar": [
+  4,
+  4,
+  4,
+  0,
+  4,
+  0,
+  0,
+  0
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 37,
+   "thres": 2,
+   "xoff": 859,
+   "xon": 718,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 37,
+   "size": 5,
+   "thres": 4,
+   "xoff": 67,
+   "xon": 64,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  1048,
+  175,
+  89,
+  171,
+  229,
+  213,
+  518,
+  1703,
+  105,
+  1015,
+  1676,
+  125,
+  241,
+  128,
+  1891,
+  1150,
+  126,
+  568,
+  1312,
+  1182,
+  247,
+  219,
+  1128,
+  129,
+  97,
+  786,
+  668,
+  1825,
+  293,
+  4281
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x800GRandom (2 ports, same speed: 800G at ids 0, 4), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  0,
+  4
+ ],
+ "name": "rnd_mx2x800GRandom_s1_lb",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 98
+}

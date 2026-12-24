@@ -1,0 +1,54 @@
+{
+ "source": "txCard5_129B800G",
+ "source_path": "spec/formal/run/build/vera2/traces/txCard5_129B800G.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 2,
+  "SEG_W": 16,
+  "EOP_BYTES_W": 7,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 5 (spec <card-5>) on one 800G port at id 4 (slots 0, 2, 4, 6): 8 packets of 129 B back to back, one per beat (a 128 B segment and a 1 B EOP segment), unicast, multicast and broadcast DAs; txc_port names a random id on every cycle with txc_vld = 0, where it has no effect (spec <sig-txc-port>). s = 5 each time, so the gaps follow D6 as 7, 15, 7, 15, 15, 7, 15 bytes; no extra idle column. Expected (spec <card-5-expected>): One packet per beat, gaps per D6, no extra idle column (REQ-TOP-004). Items and their checks: #1 One packet per beat: card check card5OnePacketPerBeat (txCard5_129B) | #2 gaps per D6: clause ptxGapsFollowDic | #3 no extra idle column (REQ-TOP-004): card check card5NoExtraIdle (txCard5_129B, txCard5Sizes).",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 8,
+  "beats_out": 8,
+  "packets_in": 8,
+  "packets_out": 8,
+  "frames_in": 0
+ },
+ "map_ports": [
+  4
+ ],
+ "trace_length": 28,
+ "cards": [
+  5
+ ],
+ "name": "s1_txCard5_129B800G",
+ "build": "16x2",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 27,
+ "nrx": 28,
+ "beats": 8
+}

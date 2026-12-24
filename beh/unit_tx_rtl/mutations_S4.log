@@ -1,0 +1,42 @@
+# tx_pack assertion negative tests, build SEG_W=4 (rtl_mutations.py)
+# case | target assertion | fired | details
+len_plus1                    ast_PCK_001_d3                 FIRED  ast_PCK_001_d3 x138; also: ast_PCK_unbuilt_txrd_order, ast_RAM_003_unwritten
+da_class_on_continuation     ast_PCK_001_d3                 FIRED  ast_PCK_001_d3 x81; also: -
+sop_da_class_lost            ast_PCK_001_d3                 FIRED  ast_PCK_001_d3 x28; also: -
+one_piece_records_lost       ast_PCK_005_rec                FIRED  ast_PCK_005_rec x30; also: -
+eop_nw_off_by_one            ast_PCK_005_nw                 FIRED  ast_PCK_005_nw x276; also: ast_PCK_unbuilt_txrd_order
+extra_word_after_eop         ast_PCK_003_we                 FIRED  ast_PCK_003_we x193; also: ast_RAM_002_data, ast_RAM_003_overwrite, ast_RAM_003_unwritten
+row_not_advanced_on_wrap     ast_RAM_001_bank_row           FIRED  ast_RAM_001_bank_row x4246; also: ast_RAM_003_overwrite, ast_RAM_003_unwritten
+write_outside_region         ast_RAM_001_in_region          FIRED  ast_RAM_001_in_region x470; also: ast_RAM_001_bank_row, ast_RAM_003_overwrite, ast_RAM_003_unwritten
+full_word_inverted           ast_RAM_002_data               FIRED  ast_RAM_002_data x7140; also: -
+write_at_beat_plus_3         ast_PCK_003_we                 FIRED  ast_PCK_003_we x2224; also: ast_RAM_001_bank_row, ast_RAM_001_in_region, ast_RAM_002_data, ast_RAM_002_zero_tail
+write_at_beat_plus_1         ast_PCK_003_we                 FIRED  ast_PCK_003_we x2224; also: ast_RAM_001_bank_row, ast_RAM_001_in_region, ast_RAM_002_data, ast_RAM_002_zero_tail
+tail_not_zeroed              ast_RAM_002_zero_tail          FIRED  ast_RAM_002_zero_tail x136; also: -
+w_rows_stuck                 ast_RAM_003_overwrite          FIRED  ast_RAM_003_overwrite x235; also: ast_RAM_001_bank_row, ast_RAM_003_unwritten
+read_one_word_more           ast_RAM_003_unwritten          FIRED  ast_RAM_003_unwritten x5; also: ast_RAM_001_bank_row, ast_RAM_004_once
+r_bank_stuck                 ast_RAM_004_once               FIRED  ast_RAM_004_once x2682; also: ast_PCK_008_data, ast_RAM_001_bank_row, ast_RAM_003_overwrite, ast_RAM_003_unwritten
+read_one_word_less           ast_RAM_004_all_read           FIRED  ast_RAM_004_all_read xfinal; also: ast_PCK_008_data, ast_RAM_001_bank_row, ast_RAM_003_overwrite
+bp_on_disabled_ports         ast_PCK_006_off                FIRED  ast_PCK_006_off x11424; also: -
+bp_rises_late                ast_PCK_006_dbp                FIRED  ast_PCK_006_dbp x307; also: ast_PCK_006_dbp_exact, ast_PCK_unbuilt_overflow, ast_RAM_003_overwrite, ast_RAM_003_unwritten, ast_RAM_004_once
+bp_rises_early               ast_PCK_006_hyst               FIRED  ast_PCK_006_hyst x19; also: ast_PCK_006_dbp, ast_PCK_006_dbp_exact
+bp_dbp_1                     ast_PCK_006_dbp_exact          FIRED  ast_PCK_006_dbp_exact x304; also: -
+rt_one_cycle_early           ast_PCK_008_vld                FIRED  ast_PCK_008_vld x6; also: -
+rt_bottom_aligned            ast_PCK_008_data               FIRED  ast_PCK_008_data x7301; also: -
+rt_uerr_dropped              ast_PCK_008_uerr               FIRED  ast_PCK_008_uerr x978; also: ast_PCK_unbuilt_uerr
+ram_returns_wrong_word       ast_RAM_005_rdata              FIRED  ast_RAM_005_rdata x2933; also: ast_PCK_008_data
+corrupt_len_plus1            ast_PCK_009_txw                FIRED  ast_PCK_009_txw x51; also: -
+err_event_per_beat           ast_PCK_009_no_err             FIRED  ast_PCK_009_no_err x340; also: -
+read_in_record_cycle         asm_TXRD_after_txdesc          FIRED  asm_TXRD_after_txdesc xfinal; also: ast_PCK_unbuilt_txrd_order, ast_RAM_003_overwrite, ast_RAM_003_unwritten
+inj_runt                     ast_PCK_unbuilt_runt           FIRED  ast_PCK_unbuilt_runt x1; also: ast_RAM_003_overwrite, ast_RAM_003_unwritten
+inj_sop_in_pkt               ast_PCK_unbuilt_sop_in_pkt     FIRED  ast_PCK_unbuilt_sop_in_pkt x1; also: ast_RAM_003_overwrite, ast_RAM_003_unwritten
+inj_beat_rule                ast_PCK_unbuilt_beat_rule      FIRED  ast_PCK_unbuilt_beat_rule x1; also: -
+inj_seg_outside              ast_PCK_unbuilt_seg_outside    FIRED  ast_PCK_unbuilt_seg_outside x1; also: -
+inj_disabled                 ast_PCK_unbuilt_disabled       FIRED  ast_PCK_unbuilt_disabled x1; also: -
+inj_oversize                 ast_PCK_unbuilt_oversize       FIRED  ast_PCK_unbuilt_oversize x1; also: -
+inj_overflow                 ast_PCK_unbuilt_overflow       FIRED  ast_PCK_unbuilt_overflow x582; also: ast_RAM_003_overwrite, ast_RAM_003_unwritten, ast_RAM_004_once
+inj_skip                     ast_PCK_unbuilt_skip           FIRED  ast_PCK_unbuilt_skip x1; also: -
+inj_uerr                     ast_PCK_unbuilt_uerr           FIRED  ast_PCK_unbuilt_uerr x978; also: -
+inj_txrd_order               ast_PCK_unbuilt_txrd_order     FIRED  ast_PCK_unbuilt_txrd_order x1; also: -
+inj_port_ctl                 ast_PCK_unbuilt_port_ctl       FIRED  ast_PCK_unbuilt_port_ctl x1; also: ast_PCK_unbuilt_disabled, ast_PCK_unbuilt_txrd_order, ast_RAM_001_in_region
+inj_a1                       ast_PCK_unbuilt_a1             FIRED  ast_PCK_unbuilt_a1 x1; also: ast_PCK_unbuilt_runt, ast_RAM_003_overwrite, ast_RAM_003_unwritten
+# 39/39 targets fired

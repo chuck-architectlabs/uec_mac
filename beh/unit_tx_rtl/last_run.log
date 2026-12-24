@@ -1,0 +1,100 @@
+--- SEG_W=16 pm=1 seed=1
+port 0: 161 packets, 161 frames, 105 extra idle columns, max occupancy 653 / region 1280 words
+SEG_W=16 NUM_SEG=2 pm=1 seed=1 cycles=514 txc_bp rises=6
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=16 pm=1 seed=2
+port 0: 161 packets, 161 frames, 49 extra idle columns, max occupancy 638 / region 1280 words
+SEG_W=16 NUM_SEG=2 pm=1 seed=2 cycles=556 txc_bp rises=7
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=16 pm=1 seed=3
+port 0: 161 packets, 161 frames, 93 extra idle columns, max occupancy 648 / region 1280 words
+SEG_W=16 NUM_SEG=2 pm=1 seed=3 cycles=499 txc_bp rises=5
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=16 pm=2 seed=1
+port 0: 161 packets, 161 frames, 73 extra idle columns, max occupancy 275 / region 384 words
+port 4: 161 packets, 161 frames, 17 extra idle columns, max occupancy 169 / region 192 words
+SEG_W=16 NUM_SEG=2 pm=2 seed=1 cycles=1907 txc_bp rises=92
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=16 pm=2 seed=2
+port 0: 161 packets, 161 frames, 79 extra idle columns, max occupancy 279 / region 384 words
+port 4: 161 packets, 161 frames, 8 extra idle columns, max occupancy 173 / region 192 words
+SEG_W=16 NUM_SEG=2 pm=2 seed=2 cycles=2291 txc_bp rises=106
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=16 pm=2 seed=3
+port 0: 161 packets, 161 frames, 107 extra idle columns, max occupancy 275 / region 384 words
+port 4: 161 packets, 161 frames, 18 extra idle columns, max occupancy 163 / region 192 words
+SEG_W=16 NUM_SEG=2 pm=2 seed=3 cycles=1905 txc_bp rises=88
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=1 seed=1
+port 0: 161 packets, 161 frames, 82 extra idle columns, max occupancy 648 / region 1280 words
+SEG_W=8 NUM_SEG=4 pm=1 seed=1 cycles=513 txc_bp rises=6
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=1 seed=2
+port 0: 161 packets, 161 frames, 75 extra idle columns, max occupancy 651 / region 1280 words
+SEG_W=8 NUM_SEG=4 pm=1 seed=2 cycles=557 txc_bp rises=7
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=1 seed=3
+port 0: 161 packets, 161 frames, 49 extra idle columns, max occupancy 652 / region 1280 words
+SEG_W=8 NUM_SEG=4 pm=1 seed=3 cycles=496 txc_bp rises=5
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=2 seed=1
+port 0: 161 packets, 161 frames, 101 extra idle columns, max occupancy 279 / region 384 words
+port 4: 161 packets, 161 frames, 31 extra idle columns, max occupancy 173 / region 192 words
+SEG_W=8 NUM_SEG=4 pm=2 seed=1 cycles=1899 txc_bp rises=90
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=2 seed=2
+port 0: 161 packets, 161 frames, 116 extra idle columns, max occupancy 275 / region 384 words
+port 4: 161 packets, 161 frames, 11 extra idle columns, max occupancy 171 / region 192 words
+SEG_W=8 NUM_SEG=4 pm=2 seed=2 cycles=2315 txc_bp rises=105
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=8 pm=2 seed=3
+port 0: 161 packets, 161 frames, 120 extra idle columns, max occupancy 278 / region 384 words
+port 4: 161 packets, 161 frames, 36 extra idle columns, max occupancy 172 / region 192 words
+SEG_W=8 NUM_SEG=4 pm=2 seed=3 cycles=1915 txc_bp rises=90
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=1 seed=1
+port 0: 161 packets, 161 frames, 142 extra idle columns, max occupancy 623 / region 960 words
+SEG_W=4 NUM_SEG=6 pm=1 seed=1 cycles=516 txc_bp rises=4
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=1 seed=2
+port 0: 161 packets, 161 frames, 81 extra idle columns, max occupancy 625 / region 960 words
+SEG_W=4 NUM_SEG=6 pm=1 seed=2 cycles=558 txc_bp rises=5
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=1 seed=3
+port 0: 161 packets, 161 frames, 81 extra idle columns, max occupancy 622 / region 960 words
+SEG_W=4 NUM_SEG=6 pm=1 seed=3 cycles=498 txc_bp rises=4
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=2 seed=1
+port 0: 161 packets, 161 frames, 117 extra idle columns, max occupancy 254 / region 288 words
+port 4: 161 packets, 161 frames, 16 extra idle columns, max occupancy 128 / region 144 words
+SEG_W=4 NUM_SEG=6 pm=2 seed=1 cycles=1907 txc_bp rises=112
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=2 seed=2
+port 0: 161 packets, 161 frames, 121 extra idle columns, max occupancy 255 / region 288 words
+port 4: 161 packets, 161 frames, 24 extra idle columns, max occupancy 134 / region 144 words
+SEG_W=4 NUM_SEG=6 pm=2 seed=2 cycles=2313 txc_bp rises=131
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+--- SEG_W=4 pm=2 seed=3
+port 0: 161 packets, 161 frames, 124 extra idle columns, max occupancy 256 / region 288 words
+port 4: 161 packets, 161 frames, 34 extra idle columns, max occupancy 127 / region 144 words
+SEG_W=4 NUM_SEG=6 pm=2 seed=3 cycles=1883 txc_bp rises=113
+checks: tb 0, asm 0, core 0, ast 0
+RESULT: PASS
+overall: PASS

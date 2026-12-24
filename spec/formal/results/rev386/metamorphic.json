@@ -1,0 +1,86 @@
+{
+ "card17": {
+  "S16x2F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S16x2F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S4x5F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S4x5F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S8x3F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S8x3F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S8x4F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  },
+  "S8x4F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 40
+  }
+ },
+ "card18": {
+  "S16x2F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S16x2F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S4x5F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S4x5F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S8x3F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S8x3F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S8x4F3": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  },
+  "S8x4F4": {
+   "ok": true,
+   "problems": [],
+   "compared": 28
+  }
+ }
+}

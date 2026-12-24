@@ -1,0 +1,57 @@
+{
+ "source": "gen_sweep.py, port map PM1, L 66 B",
+ "sweep": {
+  "map": "PM1",
+  "L": 66,
+  "frames": {
+   "0": 400
+  }
+ },
+ "map": "PM1",
+ "bench": "lb",
+ "R": 2,
+ "ports": {
+  "0": 3
+ },
+ "calendar": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 3,
+   "base": 0,
+   "size": 256,
+   "thres": 0,
+   "xoff": 8057,
+   "xon": 4028,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 2,
+  "D_BP": 2
+ },
+ "description": "Fixed-size line-rate sweep (REQ-TOP-004): 66 B GENERATE packets back to back on PM1, every port loaded 100 % by a greedy client obeying txc_bp with R = 2, loopback bench",
+ "map_ports": [
+  0
+ ],
+ "name": "sweep_PM1_66B_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 200
+}

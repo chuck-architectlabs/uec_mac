@@ -1,0 +1,119 @@
+{
+ "pacing": {
+  "1": "line",
+  "2": "line",
+  "5": "line",
+  "6": "line"
+ },
+ "source": "gen_random.py, matrix row mx4x200GRandom",
+ "map": "mx4x200GRandom",
+ "map_desc": "4 ports, same speed: 200G at ids 1, 2, 5, 6",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "1": 0,
+  "2": 0,
+  "5": 0,
+  "6": 0
+ },
+ "calendar": [
+  null,
+  1,
+  6,
+  null,
+  5,
+  null,
+  null,
+  2
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "1": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 4,
+   "thres": 1,
+   "xoff": 34,
+   "xon": 33,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 4,
+   "size": 6,
+   "thres": 4,
+   "xoff": 52,
+   "xon": 40,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "5": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 10,
+   "size": 12,
+   "thres": 2,
+   "xoff": 232,
+   "xon": 189,
+   "maxLen": 1536,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 22,
+   "size": 4,
+   "thres": 4,
+   "xoff": 36,
+   "xon": 32,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  965,
+  613,
+  318,
+  928,
+  217,
+  187,
+  150,
+  71,
+  902,
+  724,
+  1201,
+  166,
+  934,
+  107,
+  193
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx4x200GRandom (4 ports, same speed: 200G at ids 1, 2, 5, 6), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  1,
+  2,
+  5,
+  6
+ ],
+ "name": "rnd_mx4x200GRandom_s1_lb_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 46
+}

@@ -1,0 +1,7356 @@
+{
+ "txBackToBack": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R0": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1ViewOwn": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM1View": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PMMIX": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PMMIX": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card12Overflow": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card17Reconfig": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card19BeatRulePm4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23StatsPm4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card27Addr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card22TxStatsView": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "rxCard28Runts": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropCauses": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card34SeqErr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPmMix": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Interleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Random": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutParams4x5": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "paramsWellFormed"
+  ]
+ },
+ "mutParams4x5Twin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsCtrlReserved": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsLegal"
+  ]
+ },
+ "mutFcsCtrlReservedTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRegionOverfill": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "mutRegionFullNoWords": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqRate": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxRequestsLegal"
+  ]
+ },
+ "mutReqRateTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRdataFlip": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten"
+  ]
+ },
+ "mutRdataFlipTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutThresWhileEnabled": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutThresWhileEnabledTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPortOverlap": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "portMapLegal"
+  ]
+ },
+ "mutPortOverlapTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutDisableBusy": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutDisableBusyTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutAnswerMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutAnswerMissingTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBpDisabledPort": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWdataByte": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "ramWritesMatchBeats"
+  ]
+ },
+ "mutWdataByteTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBeatUnwritten": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder"
+  ]
+ },
+ "mutReadUnwritten": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutIdleLaneReserved": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxColumnsEncoded"
+  ]
+ },
+ "mutIdleLaneReservedTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsByteFlip": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutPayloadByteFlip": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTerminateEarly": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxwKind7": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsLegal"
+  ]
+ },
+ "mutTxwKind7Twin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutGapShort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic"
+  ]
+ },
+ "mutStartBeforeSendable": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable"
+  ]
+ },
+ "mutCutNoPause": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutFrameMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txFramesComplete",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutExtraIdle": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxwLen": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutTxwLenTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxrExtraOk": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsComplete"
+  ]
+ },
+ "mutTxrMovedTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutSeqAsFraming": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutSeqAsFramingTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxLen": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsMatch"
+  ]
+ },
+ "mutStatRxLenTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsComplete"
+  ]
+ },
+ "mutUerrAddr": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsMatch"
+  ]
+ },
+ "mutUerrAddrTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutDuringBackpressure": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "txUnderrunAfterBackpressure": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutWithinReaction": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutReenableMidFrame": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutRxDisableMidFrame": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxEnableChangesWhenDrained",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "statRxEventsComplete",
+   "errRxEventsMatch",
+   "errRxEventsComplete"
+  ]
+ },
+ "mutMaxLenRxEnabled": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutMaxLenRxEnabledTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPtxPortIdle": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutPtxPortIdleTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqUnusedId": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxReqPortLegal"
+  ]
+ },
+ "mutReqUnusedIdTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcPortIdle": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcPortFollowsPrx"
+  ]
+ },
+ "mutTxcPortBeat": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxcPortIdleTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUerrTwice": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsLegal",
+   "errTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUerrTwiceTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRate": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxCyclesLegal"
+  ]
+ },
+ "mutPrxRateTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxGap": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxNoGapInFrame",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutEopErrNoCause": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed"
+  ]
+ },
+ "mutEopErrNoCauseTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcWrongPort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed",
+   "rxcPortFollowsPrx",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcWrongPortTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEarly": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcCauseBit": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcDataFlip": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcTailMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutStatIntDrop": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxNoIntDrop",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCount": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsLegal",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCountTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEmptyBeat": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcVldOnlySegments"
+  ]
+ },
+ "mutRxcEmptyBeatTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLate": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutRxcLateTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRateOver": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxFramesWithinRate"
+  ]
+ },
+ "mutPrxRateAtLimit": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWriteDropped": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutWriteWrongRow": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxPacketOnOtherPort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "txFramesComplete",
+   "statTxEventsMatch",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxPacketsSwapped": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxFrameDisabledPort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutRxPacketOnOtherPort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketsSwapped": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketDisabledPort": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutTxcLastEopByte": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxcPastEopByte": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLastEopByte": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcPastEopByte": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30Hold": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30HoldTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30DeqLate": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30DeqLateTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReadsTwoPorts": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReadsInOrder",
+   "ramReadsOnePort",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutReadsTwoPortsTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxUnowned": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxSlotPortLegal"
+  ]
+ },
+ "mutPrxUnownedTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxLane": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsLegal",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxLaneTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxCode": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxCodeTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsComplete"
+  ]
+ },
+ "mutRxTraceCut": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxTraceCutTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUnderrunErrMissing": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUnderrunErrTwin": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R0_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R13_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R0_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R13_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PM8_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PM4i_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PMMIX_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PMMIX_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card19BeatRulePm4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23Stats_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23StatsPm4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card27Addr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard28Runts_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropCauses_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropStatsPm4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card34SeqErr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4Ref_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card12Overflow_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card17Reconfig_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card17Reference_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep2_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep2_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txJumbo_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxJumbo_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN8_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN16_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN40_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN64_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopLastSegment_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunUerr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxRuntBurst_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxDisabledBurst_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txReactionR2_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txPcsCross_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxPcsCross_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxSopEopCross_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopEopCross_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "seqShort_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrderDrop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "twoPorts_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors200G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors400G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors800G_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix3_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot0_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot2_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot3_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot5_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot6_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot7_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x16TInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GInterleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GClustered_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GRandom_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPmMix_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Interleaved_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Random_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix2_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRate_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxCyclesLegal"
+  ]
+ },
+ "mutPrxRateTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxGap_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxNoGapInFrame",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutEopErrNoCause_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed"
+  ]
+ },
+ "mutEopErrNoCauseTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcWrongPort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed",
+   "rxcPortFollowsPrx",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcWrongPortTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEarly_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcCauseBit_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcDataFlip_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcTailMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutStatIntDrop_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxNoIntDrop",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCount_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsLegal",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCountTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEmptyBeat_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcVldOnlySegments"
+  ]
+ },
+ "mutRxcEmptyBeatTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLate_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutRxcLateTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRateOver_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxFramesWithinRate"
+  ]
+ },
+ "mutPrxRateAtLimit_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWriteDropped_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutWriteWrongRow_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxPacketOnOtherPort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "txFramesComplete",
+   "statTxEventsMatch",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxPacketsSwapped_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxFrameDisabledPort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutRxPacketOnOtherPort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketsSwapped_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketDisabledPort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutTxcLastEopByte_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxcPastEopByte_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLastEopByte_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcPastEopByte_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30Hold_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30HoldTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30DeqLate_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30DeqLateTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReadsTwoPorts_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "ramReadsInOrder",
+   "ramReadsOnePort"
+  ]
+ },
+ "mutReadsTwoPortsTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxUnowned_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxSlotPortLegal"
+  ]
+ },
+ "mutPrxUnownedTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxLane_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsLegal",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxLaneTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxCode_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxCodeTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsComplete"
+  ]
+ },
+ "mutRxTraceCut_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxTraceCutTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUnderrunErrMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUnderrunErrTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutParams4x5_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "paramsWellFormed"
+  ]
+ },
+ "mutParams4x5Twin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsCtrlReserved_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsLegal"
+  ]
+ },
+ "mutFcsCtrlReservedTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRegionOverfill_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "mutRegionFullNoWords_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqRate_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxRequestsLegal"
+  ]
+ },
+ "mutReqRateTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRdataFlip_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten"
+  ]
+ },
+ "mutRdataFlipTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutThresWhileEnabled_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutThresWhileEnabledTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPortOverlap_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "portMapLegal"
+  ]
+ },
+ "mutPortOverlapTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutDisableBusy_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutDisableBusyTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutAnswerMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutAnswerMissingTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBpDisabledPort_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWdataByte_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "ramWritesMatchBeats"
+  ]
+ },
+ "mutWdataByteTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBeatUnwritten_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder"
+  ]
+ },
+ "mutReadUnwritten_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutIdleLaneReserved_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxColumnsEncoded"
+  ]
+ },
+ "mutIdleLaneReservedTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsByteFlip_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutPayloadByteFlip_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTerminateEarly_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxwKind7_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsLegal"
+  ]
+ },
+ "mutTxwKind7Twin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutGapShort_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic"
+  ]
+ },
+ "mutStartBeforeSendable_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutCutNoPause_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutFrameMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txFramesComplete",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutExtraIdle_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxwLen_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutTxwLenTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxrExtraOk_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsComplete"
+  ]
+ },
+ "mutTxrMovedTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutSeqAsFraming_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutSeqAsFramingTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxLen_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsMatch"
+  ]
+ },
+ "mutStatRxLenTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxMissing_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsComplete"
+  ]
+ },
+ "mutUerrAddr_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsMatch"
+  ]
+ },
+ "mutUerrAddrTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutDuringBackpressure_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "txUnderrunAfterBackpressure_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutWithinReaction_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutReenableMidFrame_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutRxDisableMidFrame_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxEnableChangesWhenDrained",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "statRxEventsComplete",
+   "errRxEventsMatch",
+   "errRxEventsComplete"
+  ]
+ },
+ "mutMaxLenRxEnabled_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutMaxLenRxEnabledTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPtxPortIdle_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutPtxPortIdleTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqUnusedId_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxReqPortLegal"
+  ]
+ },
+ "mutReqUnusedIdTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcPortIdle_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcPortFollowsPrx"
+  ]
+ },
+ "mutTxcPortBeat_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxcPortIdleTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUerrTwice_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsLegal",
+   "errTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUerrTwiceTwin_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard2Pass_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard3Corrupt_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxBackToBack_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5_129B_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard6TwoEnds_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrun_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrunThres4_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUerr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxAmGaps_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard11Errors_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxRegionFull_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCutThrough_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5Sizes_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtCard34SeqErr_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R0_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R17_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R0_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R17_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PM8_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PM4i_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PMMIX_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PMMIX_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card19BeatRulePm4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23Stats_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23StatsPm4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card27Addr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard28Runts_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropCauses_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropStatsPm4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card34SeqErr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4Ref_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card12Overflow_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card17Reconfig_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card17Reference_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep2_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep2_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txJumbo_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxJumbo_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN8_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN16_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN40_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN64_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopLastSegment_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunUerr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxRuntBurst_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxDisabledBurst_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txReactionR2_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txPcsCross_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxPcsCross_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxSopEopCross_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopEopCross_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrderDrop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "twoPorts_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors200G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors400G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors800G_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot0_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot2_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot3_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot5_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot6_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot7_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x16TInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GInterleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GClustered_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GRandom_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPmMix_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Interleaved_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxPm8Random_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix2_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix3_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRate_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxCyclesLegal"
+  ]
+ },
+ "mutPrxRateTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxGap_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxNoGapInFrame",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutEopErrNoCause_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed"
+  ]
+ },
+ "mutEopErrNoCauseTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcWrongPort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsWellFormed",
+   "rxcPortFollowsPrx",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcWrongPortTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEarly_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxcCauseBit_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcDataFlip_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcTailMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutStatIntDrop_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxNoIntDrop",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCount_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsLegal",
+   "statRxEventsMatch"
+  ]
+ },
+ "mutRxdCountTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcEmptyBeat_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcVldOnlySegments"
+  ]
+ },
+ "mutRxcEmptyBeatTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLate_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutRxcLateTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxRateOver_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxFramesWithinRate"
+  ]
+ },
+ "mutPrxRateAtLimit_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWriteDropped_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutWriteWrongRow_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxPacketOnOtherPort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "txFramesComplete",
+   "statTxEventsMatch",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxPacketsSwapped_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxFrameDisabledPort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutRxPacketOnOtherPort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketsSwapped_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxPacketDisabledPort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutTxcLastEopByte_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTxcPastEopByte_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcLastEopByte_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsMatchFrames"
+  ]
+ },
+ "mutRxcPastEopByte_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30Hold_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30HoldTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCard30DeqLate_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcSegmentsInTime"
+  ]
+ },
+ "mutCard30DeqLateTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReadsTwoPorts_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReadsInOrder",
+   "ramReadsOnePort",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutReadsTwoPortsTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPrxUnowned_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "prxSlotPortLegal"
+  ]
+ },
+ "mutPrxUnownedTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxLane_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsLegal",
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxLaneTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxCode_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsMatch"
+  ]
+ },
+ "mutErrRxCodeTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutErrRxMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errRxEventsComplete"
+  ]
+ },
+ "mutRxTraceCut_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxPacketsComplete"
+  ]
+ },
+ "mutRxTraceCutTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUnderrunErrMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUnderrunErrTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutParams4x5_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "paramsWellFormed"
+  ]
+ },
+ "mutParams4x5Twin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsCtrlReserved_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsLegal"
+  ]
+ },
+ "mutFcsCtrlReservedTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRegionOverfill_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "mutRegionFullNoWords_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqRate_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxRequestsLegal"
+  ]
+ },
+ "mutReqRateTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRdataFlip_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten"
+  ]
+ },
+ "mutRdataFlipTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutThresWhileEnabled_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutThresWhileEnabledTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPortOverlap_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "portMapLegal"
+  ]
+ },
+ "mutPortOverlapTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutDisableBusy_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutDisableBusyTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutAnswerMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutAnswerMissingTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBpDisabledPort_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutWdataByte_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "ramWritesMatchBeats"
+  ]
+ },
+ "mutWdataByteTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutBeatUnwritten_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReturnsWritten",
+   "txOverflowOnlyBeyondA2",
+   "ramReadsInOrder"
+  ]
+ },
+ "mutReadUnwritten_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramReadsInOrder",
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutIdleLaneReserved_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxColumnsEncoded"
+  ]
+ },
+ "mutIdleLaneReservedTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutFcsByteFlip_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutPayloadByteFlip_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesMatchPackets"
+  ]
+ },
+ "mutTerminateEarly_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxwKind7_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsLegal"
+  ]
+ },
+ "mutTxwKind7Twin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutGapShort_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxGapsFollowDic"
+  ]
+ },
+ "mutStartBeforeSendable_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxFramesStartSendable"
+  ]
+ },
+ "mutCutNoPause_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutFrameMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txFramesComplete",
+   "statTxEventsComplete"
+  ]
+ },
+ "mutExtraIdle_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxwLen_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutTxwLenTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutTxrExtraOk_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsComplete"
+  ]
+ },
+ "mutTxrMovedTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutSeqAsFraming_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statTxEventsMatch"
+  ]
+ },
+ "mutSeqAsFramingTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxLen_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsMatch"
+  ]
+ },
+ "mutStatRxLenTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutStatRxMissing_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "statRxEventsComplete"
+  ]
+ },
+ "mutUerrAddr_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsMatch"
+  ]
+ },
+ "mutUerrAddrTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutDuringBackpressure_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "txUnderrunAfterBackpressure_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutCutWithinReaction_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxUnderrunLegal"
+  ]
+ },
+ "mutReenableMidFrame_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "txEnableChangesWhenDrained",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "ptxFrameLengthLegal",
+   "ptxUnderrunLegal",
+   "statTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutRxDisableMidFrame_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxEnableChangesWhenDrained",
+   "rxcBeatsFollowCalendar",
+   "rxPacketsMatchFrames",
+   "statRxEventsMatch",
+   "statRxEventsComplete",
+   "errRxEventsMatch",
+   "errRxEventsComplete"
+  ]
+ },
+ "mutMaxLenRxEnabled_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "configQuasiStatic"
+  ]
+ },
+ "mutMaxLenRxEnabledTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutPtxPortIdle_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxAnswersRequests"
+  ]
+ },
+ "mutPtxPortIdleTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutReqUnusedId_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ptxReqPortLegal"
+  ]
+ },
+ "mutReqUnusedIdTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutRxcPortIdle_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "rxcPortFollowsPrx"
+  ]
+ },
+ "mutTxcPortBeat_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "ramWritesMatchBeats",
+   "ramReadsInOrder",
+   "ptxFramesStartSendable",
+   "ptxFramesMatchPackets",
+   "statTxEventsComplete",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutTxcPortIdleTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mutUerrTwice_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "errTxEventsLegal",
+   "errTxEventsMatch",
+   "errTxEventsComplete"
+  ]
+ },
+ "mutUerrTwiceTwin_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard2Pass_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard3Corrupt_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxBackToBack_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5_129B_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard6TwoEnds_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrun_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrunThres4_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUerr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxAmGaps_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard11Errors_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxRegionFull_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCutThrough_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5Sizes_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtCard34SeqErr_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R17": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres0_R17": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card29Bp_thres4_R0": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card31Txdesc_PM4i": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card33Wrap_PM8": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card8AmGapsPm4Ref": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card17Reference": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card18SlotsClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard23Stats": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card28DropStatsPm4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep2a": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txEopSweep2b": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep2a": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxEopSweep2b": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txJumbo": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxJumbo": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN8": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN16": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN40": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunN64": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopLastSegment": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunUerr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard19BeatRule800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmPositions800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxIpgPositions800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxRuntBurst": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxDisabledBurst": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txReactionR2": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txPcsCross": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxPcsCross": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxSopEopCross": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txSopEopCross": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrderDrop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txBackToBack800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrun800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUnderrunThres4800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txUerr800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txAmGaps800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txRegionFull800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCutThrough800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCauses800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCheckOrder800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxInvalidCycles800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "twoPorts": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard1800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard2Pass800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard3Corrupt800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5_129B800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard6TwoEnds800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard11Errors800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rxCard14MinIpg800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes200G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes400G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "txCard5Sizes800G": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot0": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot2": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot3": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot5": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x200GSlot7": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x400GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x800GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx1x16TInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x200GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x400GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx2x800GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x200GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx3x400GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x200GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GInterleaved": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GClustered": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mx4x400GRandom": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix2": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix3": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "mxRandomMix4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard2Pass": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard3Corrupt": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxBackToBack": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5_129B": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard6TwoEnds": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrun": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUnderrunThres4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxUerr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxAmGaps": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard11Errors": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxRegionFull": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCutThrough": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtTxCard5Sizes": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "rtCard34SeqErr": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8drop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card22TxStats": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card32Rx_PM1_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card22TxStats_S4x6": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card30Rx_PM1Own_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1Next_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card22TxStats_S8x4": {
+  "agree": true,
+  "positive": false,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": [
+   "clientBeatsFitRegion"
+  ]
+ },
+ "card32Rx_PM1": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Next": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIX_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM1_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIX_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIX": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Own": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cNext": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Own_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Next_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXNext_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Own_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM8Next_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iNext_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4c": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXOwn": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXNext": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4i_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4c_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iNext_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXOwn_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4i_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8drop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXOwn_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PMMIXNext_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4i": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM1drop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4idrop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4cdrop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIXdrop": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iOwn": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iNext": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cOwn": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM1drop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4idrop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4cdrop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIXdrop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM8drop_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iOwn_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cOwn_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cNext_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1Own_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1Next_S4x6": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4c_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM1drop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4idrop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PM4cdrop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card32Rx_PMMIXdrop_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4iOwn_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cOwn_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM4cNext_S8x4": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1Own": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1Next": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ },
+ "card30Rx_PM1ViewNext": {
+  "agree": true,
+  "positive": true,
+  "problems": [],
+  "asExpected": true,
+  "expectedFail": []
+ }
+}

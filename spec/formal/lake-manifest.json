@@ -1,0 +1,13 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "«formal-lean-sdk»",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/mnt/hw/tools/customizable/payloads/grass/0.1.6",
+   "configFile": "lakefile.lean"}],
+ "name": "«mac-top-pack-unpack-pilot-formal»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

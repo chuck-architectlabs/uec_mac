@@ -1,0 +1,112 @@
+{
+ "pacing": {
+  "2": "line",
+  "4": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx2x400GRandom",
+ "map": "mx2x400GRandom",
+ "map_desc": "2 ports, same speed: 400G at ids 2, 4",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "2": 1,
+  "4": 1
+ },
+ "calendar": [
+  4,
+  null,
+  4,
+  null,
+  2,
+  null,
+  null,
+  2
+ ],
+ "R": 1,
+ "R_max": 1,
+ "cfg": {
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 5,
+   "thres": 2,
+   "xoff": 49,
+   "xon": 48,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 5,
+   "size": 5,
+   "thres": 1,
+   "xoff": 49,
+   "xon": 48,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  96,
+  197,
+  1360,
+  78,
+  120,
+  819,
+  237,
+  182,
+  198,
+  93,
+  215,
+  180,
+  1641,
+  250,
+  236,
+  157,
+  244,
+  225,
+  1165,
+  64,
+  163,
+  380,
+  94,
+  414
+ ],
+ "rx_lengths": [
+  548,
+  149,
+  1371,
+  178,
+  585,
+  1060,
+  244,
+  363,
+  198,
+  66,
+  188,
+  223,
+  1093
+ ],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 1,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x400GRandom (2 ports, same speed: 400G at ids 2, 4), seed 1, main bench, R 1",
+ "map_ports": [
+  2,
+  4
+ ],
+ "name": "rnd_mx2x400GRandom_s1_main",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 204,
+ "beats": 40
+}

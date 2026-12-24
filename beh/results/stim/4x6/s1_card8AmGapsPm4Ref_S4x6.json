@@ -1,0 +1,57 @@
+{
+ "source": "card8AmGapsPm4Ref_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/card8AmGapsPm4Ref_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 8's (spec <card-8>) reference run on PM-4: the traffic of card8AmGapsPm4 with no alignment-marker gaps (the metamorphic pair). Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-8-expected>): Port stream identical to the run with no gaps; DIC unchanged (D10, P2). Items and their checks: #1 Port stream identical to the run with no gaps: paired run card8 (card8AmGapsPm4 vs card8AmGapsPm4Ref); paired run card8Single (txAmGaps vs txAmGapsRef) | #2 DIC unchanged (D10, P2): clause ptxGapsFollowDic; paired run card8 (card8AmGapsPm4 vs card8AmGapsPm4Ref); paired run card8Single (txAmGaps vs txAmGapsRef).",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 96,
+  "beats_out": 96,
+  "packets_in": 12,
+  "packets_out": 12,
+  "frames_in": 0
+ },
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "trace_length": 197,
+ "cards": [
+  8
+ ],
+ "name": "s1_card8AmGapsPm4Ref_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 197,
+ "nrx": 197,
+ "beats": 96
+}

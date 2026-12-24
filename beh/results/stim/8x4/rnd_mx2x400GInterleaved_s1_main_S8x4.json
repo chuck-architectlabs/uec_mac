@@ -1,0 +1,97 @@
+{
+ "pacing": {
+  "2": "bursty",
+  "4": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx2x400GInterleaved",
+ "map": "mx2x400GInterleaved",
+ "map_desc": "2 ports, same speed: 400G at ids 2, 4",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "2": 1,
+  "4": 1
+ },
+ "calendar": [
+  2,
+  null,
+  4,
+  null,
+  2,
+  null,
+  4,
+  null
+ ],
+ "R": 12,
+ "R_max": 24,
+ "cfg": {
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 36,
+   "thres": 1,
+   "xoff": 422,
+   "xon": 233,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 36,
+   "size": 36,
+   "thres": 2,
+   "xoff": 220,
+   "xon": 137,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  143,
+  248,
+  231,
+  411,
+  958,
+  170,
+  723,
+  217,
+  181,
+  218,
+  950,
+  254,
+  252,
+  248,
+  1589
+ ],
+ "rx_lengths": [
+  88,
+  1539,
+  200,
+  386,
+  1613,
+  832,
+  2071
+ ],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 12,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x400GInterleaved (2 ports, same speed: 400G at ids 2, 4), seed 1, main bench, R 12",
+ "map_ports": [
+  2,
+  4
+ ],
+ "name": "rnd_mx2x400GInterleaved_s1_main_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 219,
+ "beats": 29
+}

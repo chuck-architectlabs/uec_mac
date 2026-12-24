@@ -1,0 +1,82 @@
+{
+ "source": "card30Rx_PM4cNext_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/card30Rx_PM4cNext_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 30's (spec <card-30>) boundary version (RX segment handout and leftovers), run PM-4c of spec/step1/cards/card30: each port's IF-PRX frames at their columns (at the shortest gaps A5 allows or later, spec <a5>), with the invalid slots between frames, the whole run Handout rule 3's held segment never goes in its own slot's beat, only a later one., from cycle 0. The MAC hands each packet's segments out as their bytes arrive (cut-through, its own boundary timing within the segment handout rule); the boundary checks D11-D16 (rxPacketsMatchFrames, rxcPortFollowsPrx, rxcBeatsFollowCalendar, rxcBeatsWellFormed, rxcVldOnlySegments, rxcSegmentsInTime for REQ-TOP-018, prxFramesWithinRate, the STAT and ERR events); the handout and RXDESC covers are Step 1 SVA. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-30-expected>): Every segment appears in its port's beat for the slot that completes it, or the port's next slot (handout rule 6, REQ-UPK-008); a segment held by handout rule 3 goes in its own slot's beat or a later one, as REQ-UPK-008 allows; the packet ending at a cycle edge has its last full segment as its EOP segment; every segment meets REQ-TOP-018; each beat at most 3 clk_txc after its slot's entries; no RX FIFO of any port holds more than RX_FIFO_DEPTH for its speed, every entry leaves by the beat of its slot, and none of its bytes is on IF-RXC before it leaves; beats carry segments of both RXDESC FIFO heads, 2 SOP and 2 EOP; packets match the model; both mutations fail. Items and their checks: #1 Every segment appears in its port's beat for the slot that completes it, or the port's next slot (handout rule 6, REQ-UPK-008): Step 1 S1-OB-13; Step 1 S1-OB-14; clause rxcSegmentsInTime | #2 a segment held by handout rule 3 goes in its own slot's beat or a later one, as REQ-UPK-008 allows: Step 1 S1-OB-13; clause rxcSegmentsInTime | #3 the packet ending at a cycle edge has its last full segment as its EOP segment: clause rxcBeatsWellFormed; clause rxPacketsMatchFrames | #4 every segment meets REQ-TOP-018: clause rxcSegmentsInTime | #5 each beat at most 3 clk_txc after its slot's entries: Step 1 S1-OB-13 | #6 no RX FIFO of any port holds more than RX_FIFO_DEPTH for its speed: Step 1 S1-OB-01; Step 1 S1-OB-07 | #7 every entry leaves by the beat of its slot: Step 1 S1-OB-04 | #8 none of its bytes is on IF-RXC before it leaves: Step 1 S1-OB-05 | #9 beats carry segments of both RXDESC FIFO heads, 2 SOP and 2 EOP: Step 1 S1-OB-06 | #10 packets match the model: clause rxPacketsMatchFrames; clause rxPacketsComplete | #11 both mutations fail: clause rxcSegmentsInTime; Step 1 S1-OB-04.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [
+   {
+    "port": 0,
+    "start": 1080,
+    "L": 63,
+    "why": "runt"
+   },
+   {
+    "port": 2,
+    "start": 1075,
+    "L": 63,
+    "why": "runt"
+   },
+   {
+    "port": 4,
+    "start": 1084,
+    "L": 63,
+    "why": "runt"
+   },
+   {
+    "port": 6,
+    "start": 1079,
+    "L": 63,
+    "why": "runt"
+   }
+  ],
+  "notes": [],
+  "beats_in": 0,
+  "beats_out": 0,
+  "packets_in": 0,
+  "packets_out": 0,
+  "frames_in": 874
+ },
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "trace_length": 1125,
+ "cards": [
+  30
+ ],
+ "name": "s1_card30Rx_PM4cNext_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 1125,
+ "nrx": 1125,
+ "beats": 0
+}

@@ -1,0 +1,102 @@
+{
+ "source": "gen_sweep.py, port map PM4, L 66 B",
+ "sweep": {
+  "map": "PM4",
+  "L": 66,
+  "frames": {
+   "0": 112,
+   "2": 112,
+   "4": 112,
+   "6": 112
+  }
+ },
+ "map": "PM4",
+ "bench": "lb",
+ "R": 2,
+ "ports": {
+  "0": 1,
+  "2": 1,
+  "4": 1,
+  "6": 1
+ },
+ "calendar": [
+  0,
+  2,
+  4,
+  6,
+  0,
+  2,
+  4,
+  6
+ ],
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 64,
+   "thres": 0,
+   "xoff": 1437,
+   "xon": 718,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 64,
+   "size": 64,
+   "thres": 0,
+   "xoff": 1437,
+   "xon": 718,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 128,
+   "size": 64,
+   "thres": 0,
+   "xoff": 1437,
+   "xon": 718,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 192,
+   "size": 64,
+   "thres": 0,
+   "xoff": 1437,
+   "xon": 718,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 2,
+  "D_BP": 2
+ },
+ "description": "Fixed-size line-rate sweep (REQ-TOP-004): 66 B GENERATE packets back to back on PM4, every port loaded 100 % by a greedy client obeying txc_bp with R = 2, loopback bench",
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "name": "sweep_PM4_66B_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 224
+}

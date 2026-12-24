@@ -1,0 +1,131 @@
+{
+ "pacing": {
+  "0": "bursty",
+  "4": "line",
+  "6": "line",
+  "7": "bursty"
+ },
+ "source": "gen_random.py, matrix row mxPmMix",
+ "map": "mxPmMix",
+ "map_desc": "PM-MIX: 800G at 0, 400G at 4, 200G at 6 and 7",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "0": 2,
+  "4": 1,
+  "6": 0,
+  "7": 0
+ },
+ "calendar": [
+  0,
+  4,
+  6,
+  0,
+  7,
+  0,
+  0,
+  4
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 5,
+   "thres": 0,
+   "xoff": 69,
+   "xon": 67,
+   "maxLen": 1518,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 5,
+   "size": 37,
+   "thres": 2,
+   "xoff": 347,
+   "xon": 330,
+   "maxLen": 1518,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 42,
+   "size": 6,
+   "thres": 2,
+   "xoff": 40,
+   "xon": 33,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "7": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 48,
+   "size": 6,
+   "thres": 4,
+   "xoff": 55,
+   "xon": 36,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  110,
+  1193,
+  1260,
+  222,
+  215,
+  1386,
+  1334,
+  730,
+  115,
+  412,
+  116,
+  122,
+  214,
+  115,
+  646,
+  153,
+  218,
+  353,
+  221,
+  126,
+  133,
+  371,
+  186,
+  957,
+  391,
+  773,
+  1214
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mxPmMix (PM-MIX: 800G at 0, 400G at 4, 200G at 6 and 7), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  0,
+  4,
+  6,
+  7
+ ],
+ "name": "rnd_mxPmMix_s1_lb_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 77
+}

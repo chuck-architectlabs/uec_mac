@@ -1,0 +1,81 @@
+{
+ "pacing": {
+  "4": "line"
+ },
+ "source": "gen_random.py, matrix row mx1x800GClustered",
+ "map": "mx1x800GClustered",
+ "map_desc": "1 port: 800G at id 4",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "4": 2
+ },
+ "calendar": [
+  4,
+  4,
+  4,
+  4,
+  null,
+  null,
+  null,
+  null
+ ],
+ "R": 2,
+ "R_max": 2,
+ "cfg": {
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 7,
+   "thres": 0,
+   "xoff": 81,
+   "xon": 80,
+   "maxLen": 2000,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  77,
+  138,
+  1202,
+  219,
+  100,
+  150,
+  137,
+  1849,
+  1892,
+  1425
+ ],
+ "rx_lengths": [
+  791,
+  193,
+  1265,
+  1672,
+  732,
+  158,
+  1152,
+  1886,
+  202,
+  96,
+  1747
+ ],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 2,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x800GClustered (1 port: 800G at id 4), seed 1, main bench, R 2",
+ "map_ports": [
+  4
+ ],
+ "name": "rnd_mx1x800GClustered_s1_main",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 261,
+ "beats": 31
+}

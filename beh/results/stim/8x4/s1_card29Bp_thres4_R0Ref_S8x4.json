@@ -1,0 +1,57 @@
+{
+ "source": "card29Bp_thres4_R0Ref_S8x4",
+ "source_path": "spec/formal/run/build/vera2/traces/card29Bp_thres4_R0Ref_S8x4.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 4,
+  "SEG_W": 8,
+  "EOP_BYTES_W": 6,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 29's (spec <card-29>) paired run, run PM-4i_thres4_R0: the paced traffic of ports 0, 4 and 6 of card29Bp_thres4_R0 with port 2 silent (metamorphic.py card29: other ports unaffected, REQ-TOP-011). Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 8 x 4 (IN_W 32). Expected (spec <card-29-expected>): Every beat written while there is room (no overflow); txc_bp follows cfg_bp_xoff_thres and cfg_bp_xon_thres (REQ-PCK-006); no underrun on port 2 after txc_bp falls; port 2's frames match the model; other ports unaffected. Items and their checks: #1 Every beat written while there is room (no overflow): clause txOverflowOnlyBeyondA2; clause ramWritesMatchBeats | #2 txc_bp follows cfg_bp_xoff_thres and cfg_bp_xon_thres (REQ-PCK-006): Step 1 S1-OB-25 | #3 no underrun on port 2 after txc_bp falls: clause ptxUnderrunLegal | #4 port 2's frames match the model: clause ptxFramesMatchPackets | #5 other ports unaffected: paired run card29 (card29Bp_* vs card29Bp_*Ref); clause ptxFramesMatchPackets.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 32,
+  "beats_out": 32,
+  "packets_in": 14,
+  "packets_out": 14,
+  "frames_in": 0
+ },
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "trace_length": 156,
+ "cards": [
+  29
+ ],
+ "name": "s1_card29Bp_thres4_R0Ref_S8x4",
+ "build": "8x4",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 156,
+ "nrx": 156,
+ "beats": 32
+}

@@ -1,0 +1,73 @@
+{
+ "source": "card32Rx_PM1_S8x4",
+ "source_path": "spec/formal/run/build/vera2/traces/card32Rx_PM1_S8x4.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 4,
+  "SEG_W": 8,
+  "EOP_BYTES_W": 6,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 32's (spec <card-32>) boundary version (RXDESC entry patterns), run PM-1 of spec/step1/cards/card32: each port's IF-PRX frames at their columns (at the shortest gaps A5 allows or later, spec <a5>), with the invalid slots between frames, the whole run, from cycle 0. The MAC hands each packet's segments out as their bytes arrive (cut-through, its own boundary timing within the segment handout rule); the boundary checks D11-D16 (rxPacketsMatchFrames, rxcPortFollowsPrx, rxcBeatsFollowCalendar, rxcBeatsWellFormed, rxcVldOnlySegments, rxcSegmentsInTime for REQ-TOP-018, prxFramesWithinRate, the STAT and ERR events); the handout and RXDESC covers are Step 1 SVA. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 8 x 4 (IN_W 32). Expected (spec <card-32-expected>): Every pattern covered on every build and port map; the RXDESC monitor passes (each entry fits its RXDATA entry, carry no larger than the bytes held, no EOP without SOP); entries alternate across the port's two RXDESC FIFOs; every packet delivered byte-exact and in order, with handout per section 7; no RX FIFO overflows. Items and their checks: #1 Every pattern covered on every build and port map: Step 1 S1-OB-03; Step 1 S1-OB-11 | #2 the RXDESC monitor passes (each entry fits its RXDATA entry, carry no larger than the bytes held, no EOP without SOP): Step 1 S1-OB-11 | #3 entries alternate across the port's two RXDESC FIFOs: Step 1 S1-OB-06 | #4 every packet delivered byte-exact and in order: clause rxPacketsMatchFrames; clause rxPacketsComplete | #5 with handout per section 7: Step 1 S1-OB-14 | #6 no RX FIFO overflows: Step 1 S1-OB-02; clause rxNoIntDrop.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [
+   {
+    "port": 0,
+    "start": 78,
+    "L": 40,
+    "why": "runt"
+   },
+   {
+    "port": 0,
+    "start": 80,
+    "L": 63,
+    "why": "runt"
+   },
+   {
+    "port": 0,
+    "start": 98,
+    "L": 1600,
+    "why": "TOO_LONG"
+   }
+  ],
+  "notes": [],
+  "beats_in": 0,
+  "beats_out": 0,
+  "packets_in": 0,
+  "packets_out": 0,
+  "frames_in": 125
+ },
+ "map_ports": [
+  0
+ ],
+ "trace_length": 395,
+ "cards": [
+  32
+ ],
+ "name": "s1_card32Rx_PM1_S8x4",
+ "build": "8x4",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 395,
+ "nrx": 395,
+ "beats": 0
+}

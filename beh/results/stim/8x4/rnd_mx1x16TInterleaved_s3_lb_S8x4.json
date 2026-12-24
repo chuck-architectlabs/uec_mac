@@ -1,0 +1,96 @@
+{
+ "pacing": {
+  "0": "line"
+ },
+ "source": "gen_random.py, matrix row mx1x16TInterleaved",
+ "map": "mx1x16TInterleaved",
+ "map_desc": "1 port: 1.6T at id 0",
+ "seed": 3,
+ "bench": "lb",
+ "ports": {
+  "0": 3
+ },
+ "calendar": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "R": 0,
+ "R_max": 1,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 3,
+   "base": 0,
+   "size": 6,
+   "thres": 0,
+   "xoff": 97,
+   "xon": 92,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  536,
+  694,
+  1277,
+  113,
+  1151,
+  1387,
+  70,
+  358,
+  88,
+  996,
+  73,
+  71,
+  1346,
+  226,
+  695,
+  829,
+  88,
+  139,
+  202,
+  1276,
+  148,
+  339,
+  955,
+  905,
+  130,
+  1182,
+  227,
+  118,
+  236,
+  217,
+  632,
+  169,
+  1449,
+  226,
+  209,
+  157,
+  1413
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x16TInterleaved (1 port: 1.6T at id 0), seed 3, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  0
+ ],
+ "name": "rnd_mx1x16TInterleaved_s3_lb_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 95
+}

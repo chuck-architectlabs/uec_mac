@@ -1,0 +1,88 @@
+{
+ "pacing": {
+  "2": "line",
+  "4": "line"
+ },
+ "source": "gen_random.py, matrix row mx2x400GInterleaved",
+ "map": "mx2x400GInterleaved",
+ "map_desc": "2 ports, same speed: 400G at ids 2, 4",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "2": 1,
+  "4": 1
+ },
+ "calendar": [
+  2,
+  null,
+  4,
+  null,
+  2,
+  null,
+  4,
+  null
+ ],
+ "R": 3,
+ "R_max": 7,
+ "cfg": {
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 37,
+   "thres": 0,
+   "xoff": 745,
+   "xon": 732,
+   "maxLen": 2000,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 37,
+   "size": 13,
+   "thres": 0,
+   "xoff": 49,
+   "xon": 48,
+   "maxLen": 2000,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  83,
+  1839,
+  231,
+  98,
+  1900,
+  1504,
+  140,
+  149,
+  251,
+  72,
+  191,
+  577,
+  85,
+  1859
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 3,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x400GInterleaved (2 ports, same speed: 400G at ids 2, 4), seed 1, loopback bench (IF-PRX = IF-PTX), R 3",
+ "map_ports": [
+  2,
+  4
+ ],
+ "name": "rnd_mx2x400GInterleaved_s1_lb_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 51
+}

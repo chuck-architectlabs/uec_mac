@@ -1,0 +1,54 @@
+{
+ "source": "txCard3Corrupt200G_S8x4",
+ "source_path": "spec/formal/run/build/vera2/traces/txCard3Corrupt200G_S8x4.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 4,
+  "SEG_W": 8,
+  "EOP_BYTES_W": 6,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 3 (spec <card-3>) on one 200G port at id 5 (slot 2): the card 1 packet with CORRUPT. Its frame carries the first 60 bytes and FCS' = ~crc32 of them. STAT-TX: one write-side CORRUPT event and no read-side event. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 8 x 4 (IN_W 32). Expected (spec <card-3-expected>): FCS' = ~crc32(K). Items and their checks: #1 FCS' = ~crc32(K): clause ptxFramesMatchPackets.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 1,
+  "beats_out": 1,
+  "packets_in": 1,
+  "packets_out": 1,
+  "frames_in": 0
+ },
+ "map_ports": [
+  5
+ ],
+ "trace_length": 12,
+ "cards": [
+  3
+ ],
+ "name": "s1_txCard3Corrupt200G_S8x4",
+ "build": "8x4",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 11,
+ "nrx": 12,
+ "beats": 1
+}

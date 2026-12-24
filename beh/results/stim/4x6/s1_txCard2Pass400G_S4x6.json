@@ -1,0 +1,61 @@
+{
+ "source": "txCard2Pass400G_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/txCard2Pass400G_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 2 (spec <card-2>) on one 400G port at id 6 (slots 0, 4): the card 1 packet with PASS and a wrong FCS field (~crc32 of its first 60 bytes). It is sent unchanged, and counted as sent OK. Its port stream is fed back as the port's IF-PRX stream, one RX slot later (P4, round trip): the frame is delivered on IF-RXC with cause FCS. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-2-expected>): Sent unchanged; fed back to RX it is delivered with FCS set. Items and their checks: #1 Sent unchanged: clause ptxFramesMatchPackets | #2 fed back to RX it is delivered with FCS set: clause rxPacketsMatchFrames; round trip rtTxCard2Pass.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [
+   {
+    "port": 6,
+    "start": 8,
+    "L": 64,
+    "why": "FCS"
+   }
+  ],
+  "notes": [],
+  "beats_in": 1,
+  "beats_out": 1,
+  "packets_in": 1,
+  "packets_out": 1,
+  "frames_in": 1
+ },
+ "map_ports": [
+  6
+ ],
+ "trace_length": 13,
+ "cards": [
+  2
+ ],
+ "name": "s1_txCard2Pass400G_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 13,
+ "nrx": 13,
+ "beats": 1
+}

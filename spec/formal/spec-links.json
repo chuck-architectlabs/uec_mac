@@ -1,0 +1,1136 @@
+{
+  "version": 1,
+  "params": {
+    "MAX_PORTS": {
+      "explanation": "Calendar slots and port ids, 8, fixed in Pilot B @param-max-ports"
+    },
+    "OUT_N": {
+      "explanation": "Core bus width in words @param-out-n"
+    },
+    "NUM_SEG": {
+      "explanation": "Segments per client beat, by SEG_W @param-num-seg @build-matrix"
+    },
+    "SEG_W": {
+      "explanation": "Segment size in words, the build @param-seg-w @conv-segment @conv-build"
+    },
+    "EOP_BYTES_W": {
+      "explanation": "Width of eop_bytes, log2(8 x SEG_W) @sig-txc-eop-bytes"
+    },
+    "FCS_PRESENT": {
+      "explanation": "Client packets carry the FCS field, 1, fixed @param-fcs-present"
+    },
+    "MAX_PKT_BYTES": {
+      "explanation": "Largest frame, 9216, fixed @param-max-pkt-bytes"
+    },
+    "TX_DF_DEPTH": {
+      "explanation": "TX data buffer rows, 256, fixed @param-tx-df-depth"
+    },
+    "AW": {
+      "explanation": "Row address width log2(TX_DF_DEPTH) @build-parameters-p1 @sig-ram-waddr"
+    },
+    "BANK_W": {
+      "explanation": "Bank part of the ERR-TX UERR addr, ceil(log2(IN_W)) @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "TX_DF_MEM_RD_LAT": {
+      "explanation": "TX buffer read latency, 1, fixed @param-tx-df-mem-rd-lat"
+    },
+    "RX_FIFO_DEPTH_MAX": {
+      "explanation": "RXDATA entries per port id on the RTL interface @param-rx-fifo-depth @rxif-rxdata-vld-p-i-rxdata-p-i"
+    },
+    "PCS_RTN_DLY": {
+      "explanation": "PCS request to answer, 7, fixed @param-pcs-rtn-dly"
+    },
+    "MC_LIST_N": {
+      "explanation": "Multicast list entries, 8, fixed @param-mc-list-n"
+    },
+    "R": {
+      "explanation": "Client reaction time of A2 @a2"
+    },
+    "D_BP": {
+      "explanation": "Backpressure delay the design states @req-pck-006 @a2"
+    }
+  },
+  "ports": {
+    "rst_txc_n": {
+      "explanation": "@sig-rst-txc-n-rst-core-n @a3"
+    },
+    "rst_core_n": {
+      "explanation": "@sig-rst-txc-n-rst-core-n @a3"
+    },
+    "txc_vld": {
+      "explanation": "@sig-txc-vld"
+    },
+    "txc_port": {
+      "explanation": "@sig-txc-port"
+    },
+    "txc_seg_vld": {
+      "explanation": "@sig-txc-seg-vld"
+    },
+    "txc_sop": {
+      "explanation": "@sig-txc-sop-txc-eop"
+    },
+    "txc_eop": {
+      "explanation": "@sig-txc-sop-txc-eop"
+    },
+    "txc_eop_bytes": {
+      "explanation": "@sig-txc-eop-bytes"
+    },
+    "txc_fcs_ctrl": {
+      "explanation": "@sig-txc-fcs-ctrl"
+    },
+    "txc_data": {
+      "explanation": "@sig-txc-data"
+    },
+    "txc_bp": {
+      "explanation": "@sig-txc-bp"
+    },
+    "rxc_vld": {
+      "explanation": "@sig-rxc-vld @d16 @req-top-015"
+    },
+    "rxc_port": {
+      "explanation": "@sig-rxc-port @d16 @req-top-015"
+    },
+    "rxc_seg_vld": {
+      "explanation": "@sig-rxc-seg-vld @d16"
+    },
+    "rxc_sop": {
+      "explanation": "@sig-rxc-sop-rxc-eop @d16"
+    },
+    "rxc_eop": {
+      "explanation": "@sig-rxc-sop-rxc-eop @d16"
+    },
+    "rxc_eop_bytes": {
+      "explanation": "@sig-rxc-eop-bytes @d16"
+    },
+    "rxc_data": {
+      "explanation": "@sig-rxc-data @d16"
+    },
+    "rxc_eop_err": {
+      "explanation": "@sig-rxc-eop-err"
+    },
+    "rxc_err_cause": {
+      "explanation": "@sig-rxc-err-cause"
+    },
+    "ptx_req_vld": {
+      "explanation": "@sig-ptx-req-vld"
+    },
+    "ptx_req_port": {
+      "explanation": "@sig-ptx-req-port @conv-port-map"
+    },
+    "ptx_vld": {
+      "explanation": "@sig-ptx-vld"
+    },
+    "ptx_port": {
+      "explanation": "@sig-ptx-port @req-top-015"
+    },
+    "ptx_d": {
+      "explanation": "@sig-ptx-d"
+    },
+    "ptx_c": {
+      "explanation": "@sig-ptx-c"
+    },
+    "prx_vld": {
+      "explanation": "@sig-prx-vld"
+    },
+    "prx_port": {
+      "explanation": "@sig-prx-port @conv-port-map"
+    },
+    "prx_d": {
+      "explanation": "@sig-prx-d"
+    },
+    "prx_c": {
+      "explanation": "@sig-prx-c"
+    },
+    "ram_we": {
+      "explanation": "@sig-ram-we"
+    },
+    "ram_waddr": {
+      "explanation": "@sig-ram-waddr"
+    },
+    "ram_wdata": {
+      "explanation": "@sig-ram-wdata"
+    },
+    "ram_re": {
+      "explanation": "@sig-ram-re"
+    },
+    "ram_raddr": {
+      "explanation": "@sig-ram-raddr"
+    },
+    "ram_rdata": {
+      "explanation": "@sig-ram-rdata"
+    },
+    "ram_uerr": {
+      "explanation": "@sig-ram-uerr"
+    },
+    "cfg_port_en_tx": {
+      "explanation": "@sig-cfg-port-en-tx-cfg-port-en-rx @cfg-port-en-tx-cfg-port-en-rx"
+    },
+    "cfg_port_en_rx": {
+      "explanation": "@sig-cfg-port-en-tx-cfg-port-en-rx @cfg-port-en-tx-cfg-port-en-rx"
+    },
+    "cfg_port_rst": {
+      "explanation": "@sig-cfg-port-rst @cfg-port-rst"
+    },
+    "cfg_port_speed": {
+      "explanation": "@sig-cfg-port-speed @cfg-port-speed"
+    },
+    "cfg_tx_df_base": {
+      "explanation": "@sig-cfg-tx-df-base @cfg-tx-df-base-cfg-tx-df-size"
+    },
+    "cfg_tx_df_size": {
+      "explanation": "@sig-cfg-tx-df-size @cfg-tx-df-base-cfg-tx-df-size"
+    },
+    "cfg_stream_thres": {
+      "explanation": "@sig-cfg-stream-thres @cfg-stream-thres"
+    },
+    "cfg_bp_xoff_thres": {
+      "explanation": "@sig-cfg-bp-xoff-thres-cfg-bp-xon-thres @cfg-bp-xoff-thres-cfg-bp-xon-thres"
+    },
+    "cfg_bp_xon_thres": {
+      "explanation": "@sig-cfg-bp-xoff-thres-cfg-bp-xon-thres @cfg-bp-xoff-thres-cfg-bp-xon-thres"
+    },
+    "cfg_max_pkt_bytes": {
+      "explanation": "@sig-cfg-max-pkt-bytes @cfg-max-pkt-bytes"
+    },
+    "cfg_mac_sa": {
+      "explanation": "@sig-cfg-mac-sa @cfg-mac-sa"
+    },
+    "cfg_promisc": {
+      "explanation": "@sig-cfg-promisc-cfg-mc-rx-en @cfg-promisc"
+    },
+    "cfg_mc_rx_en": {
+      "explanation": "@sig-cfg-promisc-cfg-mc-rx-en @cfg-mc-rx-en"
+    },
+    "cfg_mc_list_vld": {
+      "explanation": "@sig-cfg-mc-list-vld @cfg-mc-list-0-mc-list-n-1"
+    },
+    "cfg_mc_list_addr": {
+      "explanation": "@sig-cfg-mc-list-addr @cfg-mc-list-0-mc-list-n-1"
+    },
+    "cfg_addr_check_en": {
+      "explanation": "@sig-cfg-addr-check-en-cfg-drop-bad-sfd-c @cfg-addr-check-en"
+    },
+    "cfg_drop_bad_sfd": {
+      "explanation": "@sig-cfg-addr-check-en-cfg-drop-bad-sfd-c @cfg-drop-bad-sfd"
+    },
+    "cfg_drop_ctl": {
+      "explanation": "@sig-cfg-addr-check-en-cfg-drop-bad-sfd-c @cfg-drop-ctl"
+    },
+    "pcs_map_member": {
+      "explanation": "Testbench-side port-map setup, not a mac_top pin @conv-port-map @configuration-p2 @a4 @a5"
+    },
+    "stat_txw_vld": {
+      "explanation": "@sig-stat-txw-vld"
+    },
+    "stat_txw_port": {
+      "explanation": "@sig-stat-txw-port"
+    },
+    "stat_txw_kind": {
+      "explanation": "@sig-stat-txw-kind @interfaces-of-the-rtl-blocks-p25"
+    },
+    "stat_txw_len": {
+      "explanation": "@sig-stat-txw-len"
+    },
+    "stat_txw_mc": {
+      "explanation": "@sig-stat-txw-mc-stat-txw-bc"
+    },
+    "stat_txw_bc": {
+      "explanation": "@sig-stat-txw-mc-stat-txw-bc"
+    },
+    "stat_txr_vld": {
+      "explanation": "@sig-stat-txr-vld"
+    },
+    "stat_txr_port": {
+      "explanation": "@sig-stat-txr-port"
+    },
+    "stat_txr_kind": {
+      "explanation": "@sig-stat-txr-kind @interfaces-of-the-rtl-blocks-p25"
+    },
+    "stat_txr_len": {
+      "explanation": "@sig-stat-txr-len"
+    },
+    "stat_txr_mc": {
+      "explanation": "@sig-stat-txr-mc-stat-txr-bc"
+    },
+    "stat_txr_bc": {
+      "explanation": "@sig-stat-txr-mc-stat-txr-bc"
+    },
+    "stat_rx_vld": {
+      "explanation": "@sig-stat-rx-vld"
+    },
+    "stat_rx_port": {
+      "explanation": "@sig-stat-rx-port"
+    },
+    "stat_rx_drop": {
+      "explanation": "@sig-stat-rx-drop"
+    },
+    "stat_rx_len": {
+      "explanation": "@sig-stat-rx-len"
+    },
+    "stat_rx_mc": {
+      "explanation": "@sig-stat-rx-mc-stat-rx-bc-stat-rx-ctl"
+    },
+    "stat_rx_bc": {
+      "explanation": "@sig-stat-rx-mc-stat-rx-bc-stat-rx-ctl"
+    },
+    "stat_rx_ctl": {
+      "explanation": "@sig-stat-rx-mc-stat-rx-bc-stat-rx-ctl"
+    },
+    "stat_rx_cause": {
+      "explanation": "@sig-stat-rx-cause"
+    },
+    "stat_rx_oor": {
+      "explanation": "@sig-stat-rx-oor"
+    },
+    "stat_rxd_vld": {
+      "explanation": "@sig-stat-rxd-vld"
+    },
+    "stat_rxd_port": {
+      "explanation": "@sig-stat-rxd-port"
+    },
+    "stat_rxd_n_runt": {
+      "explanation": "@sig-stat-rxd-n-runt-stat-rxd-n-dis-stat @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "stat_rxd_n_dis": {
+      "explanation": "@sig-stat-rxd-n-runt-stat-rxd-n-dis-stat @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "stat_rxd_n_lost": {
+      "explanation": "@sig-stat-rxd-n-runt-stat-rxd-n-dis-stat @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "err_txw_vld": {
+      "explanation": "@sig-err-txw-vld"
+    },
+    "err_txw_port": {
+      "explanation": "@sig-err-txw-port"
+    },
+    "err_txw_code": {
+      "explanation": "@sig-err-txw-code @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "err_txr_vld": {
+      "explanation": "@sig-err-txr-vld"
+    },
+    "err_txr_port": {
+      "explanation": "@sig-err-txr-port"
+    },
+    "err_txr_code": {
+      "explanation": "@sig-err-txr-code @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "err_txr_addr": {
+      "explanation": "@sig-err-txr-addr @errtx-uerr @req-ram-001"
+    },
+    "err_rx_vld": {
+      "explanation": "@sig-err-rx-vld"
+    },
+    "err_rx_port": {
+      "explanation": "@sig-err-rx-port"
+    },
+    "err_rx_code": {
+      "explanation": "@sig-err-rx-code @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "err_core_vld": {
+      "explanation": "@sig-err-core-vld-err-core-port-err-core @errrx-rx-runt @errrx-rxdata-ovf-rxdesc-ovf"
+    },
+    "err_core_port": {
+      "explanation": "@sig-err-core-vld-err-core-port-err-core @errrx-rx-runt @errrx-rxdata-ovf-rxdesc-ovf"
+    },
+    "err_core_code": {
+      "explanation": "@sig-err-core-vld-err-core-port-err-core @errrx-rx-runt @errrx-rxdata-ovf-rxdesc-ovf"
+    }
+  },
+  "state": {
+    "tx": {
+      "explanation": "TX model, D1 to D10 @tx @d3 @d7"
+    },
+    "rx": {
+      "explanation": "RX model, D11 to D16 @rx @d12 @d16"
+    },
+    "dbg": {
+      "explanation": "Debug rows' frame decoder, display only @d5 @d12"
+    }
+  },
+  "events": {
+    "txSop": {
+      "explanation": "IF-TXC SOP beat, latency tracker @req-top-013"
+    },
+    "ptxStart": {
+      "explanation": "IF-PTX /S/, latency tracker @req-top-013"
+    },
+    "prxStart": {
+      "explanation": "IF-PRX /S/, latency tracker @req-top-014"
+    },
+    "rxcSop": {
+      "explanation": "IF-RXC SOP beat, latency tracker @req-top-014"
+    },
+    "ptxSlot": {
+      "explanation": "Line-rate tracker @req-top-004"
+    },
+    "rxcSlot": {
+      "explanation": "Slot-to-beat delay, the smallest live RX pipeline delay @d16 @sig-rxc-port @req-top-014"
+    },
+    "txBeat": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "txEop": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "txFrame": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "txStart": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "ptxSkip": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "ptxAnswer": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "rxEnd": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "prxCycle": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "rxcBeat": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "rxcEop": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "rxSopLatency": {
+      "explanation": "RX latency @req-top-014"
+    },
+    "cfgMap": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "calendar": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "cfgChange": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "bpChange": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "statTxw": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "statTxr": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "statRxd": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "errTxw": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "errTxr": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "errRx": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    },
+    "errCore": {
+      "explanation": "Coverage observation @scenario-cards-and-stimulus-p19"
+    }
+  },
+  "wires": {
+    "operationalActive": {
+      "explanation": "Both global resets deasserted @sig-rst-txc-n-rst-core-n @a3"
+    },
+    "resetActive": {
+      "explanation": "A global reset asserted @sig-rst-txc-n-rst-core-n @req-top-016"
+    },
+    "cfg": {
+      "explanation": "Per-port configuration @configuration"
+    },
+    "txIn": {
+      "explanation": "TX pins of a cycle @interfaces @d1"
+    },
+    "txStep": {
+      "explanation": "D1 to D10 for a cycle @tx"
+    },
+    "rxIn": {
+      "explanation": "RX pins of a cycle @interfaces @d11"
+    },
+    "rxStep": {
+      "explanation": "D11 to D16 for a cycle @rx"
+    },
+    "ptxCols": {
+      "explanation": "Debug row, IF-PTX columns @d5 @conv-column"
+    },
+    "prxCols": {
+      "explanation": "Debug row, IF-PRX columns @d12 @conv-column"
+    },
+    "ptxFrames": {
+      "explanation": "Debug row, IF-PTX frames @d5 @conv-frame"
+    },
+    "prxFrames": {
+      "explanation": "Debug row, IF-PRX frames @d12 @d13"
+    },
+    "txcSegs": {
+      "explanation": "Debug row, IF-TXC segments @d1 @d2"
+    },
+    "rxcSegs": {
+      "explanation": "Debug row, IF-RXC segments @d16"
+    },
+    "rxcPair": {
+      "explanation": "Debug row, the IF-PRX cycle each IF-RXC beat pairs with and the live RX pipeline delays @d16 @sig-rxc-port"
+    },
+    "prxBucket": {
+      "explanation": "Debug row, the A5 rate bucket per port @a5"
+    }
+  },
+  "rules": {
+    "paramsWellFormed": {
+      "explanation": "@build-parameters @build-matrix"
+    },
+    "resetsTogether": {
+      "explanation": "A3, the global resets asserted together and deasserted in the same cycle @a3 @sig-rst-txc-n-rst-core-n"
+    },
+    "clientBeatsLegal": {
+      "explanation": "A1 @a1"
+    },
+    "clientBeatsFitRegion": {
+      "explanation": "A2, one segment of headroom @a2 @req-pck-007"
+    },
+    "ptxRequestsLegal": {
+      "explanation": "A4 @a4"
+    },
+    "ptxReqPortLegal": {
+      "explanation": "A4, ptx_req_port every cycle, slots of the port map @a4 @sig-ptx-req-port @conv-port-map"
+    },
+    "prxCyclesLegal": {
+      "explanation": "A5 @a5"
+    },
+    "prxSlotPortLegal": {
+      "explanation": "A5, slots of the port map @a5 @sig-prx-port @conv-port-map"
+    },
+    "prxNoGapInFrame": {
+      "explanation": "A5 @a5 @d11"
+    },
+    "prxFramesWithinRate": {
+      "explanation": "A5 rate rule over windows holding their frames whole @a5 @req-top-017 @scenario-cards-and-stimulus-i16"
+    },
+    "ramReturnsWritten": {
+      "explanation": "A7 @a7"
+    },
+    "configQuasiStatic": {
+      "explanation": "A8 @a8 @configuration-p1"
+    },
+    "portMapLegal": {
+      "explanation": "A8, legal port map holding every enabled port @a8 @configuration-p2 @conv-port-map"
+    },
+    "txEnableChangesWhenDrained": {
+      "explanation": "A8 @a8"
+    },
+    "rxEnableChangesWhenDrained": {
+      "explanation": "A8 @a8"
+    },
+    "ptxAnswersRequests": {
+      "explanation": "@d10 @req-ptx-001 @req-top-015 @sig-ptx-vld @sig-ptx-port"
+    },
+    "ramWritesMatchBeats": {
+      "explanation": "@req-ram-001 @req-ram-002"
+    },
+    "txOverflowOnlyBeyondA2": {
+      "explanation": "REQ-PCK-007 (E4): no beat that fits dropped; the overflow beat is the first that does not fit, by occupancy @req-pck-007 @d3-r4"
+    },
+    "ramReadsInOrder": {
+      "explanation": "@req-ram-001 @req-ram-003 @req-ram-004"
+    },
+    "ramReadsOnePort": {
+      "explanation": "One TXRD read command a cycle: reads of one port @txrd-rd-vld-rd-port-rd-nw @errtx-uerr"
+    },
+    "ptxColumnsEncoded": {
+      "explanation": "@d5 @req-top-002"
+    },
+    "ptxGapsFollowDic": {
+      "explanation": "@d6 @req-top-003"
+    },
+    "ptxFramesStartSendable": {
+      "explanation": "@d7 @req-top-005"
+    },
+    "ptxFramesMatchPackets": {
+      "explanation": "@d4 @d8 @d9 @req-top-001 @req-top-006"
+    },
+    "ptxFrameLengthLegal": {
+      "explanation": "@req-ptx-003"
+    },
+    "ptxUnderrunLegal": {
+      "explanation": "@d8 @req-top-005"
+    },
+    "txFramesComplete": {
+      "explanation": "@req-top-001 @req-top-007"
+    },
+    "statTxEventsLegal": {
+      "explanation": "@statistics @stat-tx-statistics-events-from-tx-pack-t"
+    },
+    "statTxEventsMatch": {
+      "explanation": "@statistics @stat-tx-statistics-events-from-tx-pack-t"
+    },
+    "statTxEventsComplete": {
+      "explanation": "@statistics"
+    },
+    "errTxEventsLegal": {
+      "explanation": "@err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxEventsMatch": {
+      "explanation": "@check-error-events @errtx-uerr"
+    },
+    "errTxEventsComplete": {
+      "explanation": "@check-error-events @errtx-underrun @errtx-uerr"
+    },
+    "rxcBeatsWellFormed": {
+      "explanation": "@d16 @req-top-010"
+    },
+    "rxcVldOnlySegments": {
+      "explanation": "@d16 @req-top-015"
+    },
+    "rxcPortFollowsPrx": {
+      "explanation": "rxc_port is prx_port delayed by one constant @d16 @req-top-015 @sig-rxc-port"
+    },
+    "rxcBeatsFollowCalendar": {
+      "explanation": "@d16 @sig-rxc-port"
+    },
+    "rxcSegmentsInTime": {
+      "explanation": "REQ-TOP-018 (RX delivery) @req-top-018"
+    },
+    "rxPacketsMatchFrames": {
+      "explanation": "@d15 @d16 @req-top-008"
+    },
+    "rxPacketsComplete": {
+      "explanation": "@req-top-008"
+    },
+    "rxNoIntDrop": {
+      "explanation": "@req-top-009 @cause-int-drop"
+    },
+    "statRxEventsLegal": {
+      "explanation": "@statistics @stat-rx-statistics-events-from-rx-unpack"
+    },
+    "statRxEventsMatch": {
+      "explanation": "@statistics @stat-rx-statistics-events-from-rx-unpack @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "statRxEventsComplete": {
+      "explanation": "@statistics"
+    },
+    "errRxEventsLegal": {
+      "explanation": "@err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRxEventsMatch": {
+      "explanation": "@check-error-events @errrx-too-long-err-char-seq-err-fcs-len @errrx-rx-runt"
+    },
+    "errRxEventsComplete": {
+      "explanation": "@check-error-events"
+    }
+  },
+  "domains": {
+    "operational": {
+      "explanation": "Both global resets deasserted @sig-rst-txc-n-rst-core-n"
+    },
+    "reset": {
+      "explanation": "A global reset asserted @sig-rst-txc-n-rst-core-n @req-top-016"
+    }
+  },
+  "coverage": {
+    "txBeatSops": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txBeatEops": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txSopSeg": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txBeatSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txEopEnds": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txSopEop": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFcsSplit": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txEopFcs": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFcsSplitEnds": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txLen": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txLenMod8": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txSegSize": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFrameFcs": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFrameSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFcsSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txLenMod8Speed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txFrameDa": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txDaSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txPort": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txPortSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txCut": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txUnderrunSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txThres": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txUnderrunThres": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txCutN": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txUerr": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txUerrSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txUerrCut": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txBad": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txDic": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txStartSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txDicSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txGap": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txExtraIdle": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txCutThrough": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txCutThroughSpeed": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxST": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxSOpen": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxTPos": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxGapST": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxGapLane": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxStartsEnds": {
+      "explanation": "Coverage goal @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxSkipPos": {
+      "explanation": "Coverage goal @am-gap-generator @amgap-targeted @card-8"
+    },
+    "ptxSkipSpeed": {
+      "explanation": "Coverage goal @am-gap-generator @amgap-targeted @card-8"
+    },
+    "rxCause_TOO_LONG": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_ERR_CHAR": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_SEQ_ERR": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_FCS": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_LEN": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_INT_DROP": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_DA_MISMATCH": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCause_BAD_SFD": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCauses": {
+      "explanation": "Coverage goal @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxLenErr": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxOor": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxLenRange": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxDelivered": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxRunt": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxRuntInCycle": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxRuntKind": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxDisabled": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxCtl": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxLen": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxLenMod8": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxSegSize": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxDa": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxEndSpeed": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxDaSpeed": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxFcsErr": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "rxFcsSpeed": {
+      "explanation": "Coverage goal @d13 @d14 @scenario-cards-and-stimulus-p19"
+    },
+    "prxValid": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxOwned": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxSpeed": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxInvalidOwned": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxOwnedOnly": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxAfter": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxMinIpg": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxSCol": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxStartAfter": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxSCol0": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxEnds": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxStartsEnds": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxST": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxSOpen": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxTPos": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxGapST": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxGapLane": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcSops": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcEops": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcSegs": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcEopEnds": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcSopEop": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_TOO_LONG": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_ERR_CHAR": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_SEQ_ERR": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_FCS": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_LEN": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_INT_DROP": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_DA_MISMATCH": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcCause_BAD_SFD": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "cfgPorts": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfgShape": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfgR": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "calShape": {
+      "explanation": "Coverage goal @port-map-matrix"
+    },
+    "calPlacement": {
+      "explanation": "Coverage goal @port-map-matrix"
+    },
+    "calSlot200": {
+      "explanation": "Coverage goal @port-map-matrix"
+    },
+    "cfgChangeSpeed": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfg_txAddedSpeed": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfg_txRemovedSpeed": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfg_rxAddedSpeed": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "cfg_rxRemovedSpeed": {
+      "explanation": "Coverage goal @port-map-matrix @scenario-cards-and-stimulus-p19"
+    },
+    "bpRiseSpeed": {
+      "explanation": "Coverage goal @req-pck-006 @card-29"
+    },
+    "bpFallSpeed": {
+      "explanation": "Coverage goal @req-pck-006 @card-29"
+    },
+    "statTxwKind": {
+      "explanation": "Coverage goal @stat-tx-statistics-events-from-tx-pack-t"
+    },
+    "statTxrKind": {
+      "explanation": "Coverage goal @stat-tx-statistics-events-from-tx-pack-t"
+    },
+    "statTxrDa": {
+      "explanation": "Coverage goal @stat-tx-statistics-events-from-tx-pack-t"
+    },
+    "statRxdRunt": {
+      "explanation": "Coverage goal @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "statRxdDis": {
+      "explanation": "Coverage goal @stat-rxd-counts-of-frames-with-no-rxdesc"
+    },
+    "errTxw_SOP_IN_PKT": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_SEG_OUTSIDE": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_BEAT_RULE": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_RUNT": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_OVERSIZE": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_TX_DISABLED": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxw_OVERFLOW": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxwCodes": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxr_UERR": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxr_UNDERRUN": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errTxr_TXRD_ORDER": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_TOO_LONG": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_ERR_CHAR": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_SEQ_ERR": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_FCS": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_LEN": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_INT_DROP": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_DA_MISMATCH": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_BAD_SFD": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_RX_RUNT": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_RXDATA_OVF": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errRx_RXDESC_OVF": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo"
+    },
+    "errCore_RX_RUNT": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo @cardmap-int-drop-rxdata-ovf-rxdesc-ovf"
+    },
+    "errCore_RXDATA_OVF": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo @cardmap-int-drop-rxdata-ovf-rxdesc-ovf"
+    },
+    "errCore_RXDESC_OVF": {
+      "explanation": "Coverage goal @err-tx-and-err-rx-error-events-to-csr-mo @cardmap-int-drop-rxdata-ovf-rxdesc-ovf"
+    },
+    "txBeatShape": {
+      "explanation": "Coverage goal @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxSkipPosSpeed": {
+      "explanation": "Coverage goal @am-gap-generator @amgap-targeted @card-8"
+    },
+    "prxInvalidSpeed": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxIpgPosition": {
+      "explanation": "Coverage goal @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcBeatShape": {
+      "explanation": "Coverage goal @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "calShapePlacement": {
+      "explanation": "Coverage goal @port-map-matrix"
+    }
+  },
+  "waivers": {
+    "txBeatShape.two x zero": {
+      "explanation": "Unreachable cell @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "txBeatShape.zero x two": {
+      "explanation": "Unreachable cell @d1 @d3 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcBeatShape.two x zero": {
+      "explanation": "Unreachable cell @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "rxcBeatShape.zero x two": {
+      "explanation": "Unreachable cell @d16 @scenario-cards-and-stimulus-p19"
+    },
+    "prxIpgPosition.one x min_ipg x later": {
+      "explanation": "Unreachable cell @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxIpgPosition.several x min_ipg x later": {
+      "explanation": "Unreachable cell @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxStartsEnds.starts2_ends0": {
+      "explanation": "Unreachable cell @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "ptxStartsEnds.starts0_ends2": {
+      "explanation": "Unreachable cell @d5 @d6 @scenario-cards-and-stimulus-p19"
+    },
+    "prxStartsEnds.starts2_ends0": {
+      "explanation": "Unreachable cell @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "prxStartsEnds.starts0_ends2": {
+      "explanation": "Unreachable cell @d12 @scenario-cards-and-stimulus-p19"
+    },
+    "errCore_RXDATA_OVF.set": {
+      "explanation": "Unreachable cell @err-tx-and-err-rx-error-events-to-csr-mo @cardmap-int-drop-rxdata-ovf-rxdesc-ovf"
+    },
+    "errCore_RXDESC_OVF.set": {
+      "explanation": "Unreachable cell @err-tx-and-err-rx-error-events-to-csr-mo @cardmap-int-drop-rxdata-ovf-rxdesc-ovf"
+    }
+  },
+  "performance": {
+    "txStartLatency": {
+      "explanation": "@req-top-013"
+    },
+    "rxSopLatency": {
+      "explanation": "@req-top-014"
+    },
+    "rxcSlotDelay": {
+      "explanation": "@d16 @sig-rxc-port @req-top-014"
+    },
+    "ptxExtraIdle": {
+      "explanation": "@req-top-004"
+    }
+  }
+}

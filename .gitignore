@@ -1,0 +1,8 @@
+# Lean / Lake build output
+.lake/
+# Grass build and run output
+run/
+# Python
+__pycache__/
+*.pyc
+spec/formal/BuildMatrix/

@@ -1,0 +1,97 @@
+{
+ "pacing": {
+  "1": "line",
+  "6": "line"
+ },
+ "source": "gen_random.py, matrix row mx2x200GRandom",
+ "map": "mx2x200GRandom",
+ "map_desc": "2 ports, same speed: 200G at ids 1, 6",
+ "seed": 1,
+ "bench": "main",
+ "ports": {
+  "1": 0,
+  "6": 0
+ },
+ "calendar": [
+  null,
+  6,
+  1,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "1": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 36,
+   "thres": 1,
+   "xoff": 702,
+   "xon": 380,
+   "maxLen": 9216,
+   "inMap": true
+  },
+  "6": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 36,
+   "size": 4,
+   "thres": 0,
+   "xoff": 33,
+   "xon": 32,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  152,
+  228,
+  640,
+  245,
+  262,
+  104,
+  1184,
+  157,
+  240,
+  113
+ ],
+ "rx_lengths": [
+  192,
+  65,
+  1209,
+  143,
+  206,
+  96,
+  152,
+  246,
+  220,
+  141,
+  957,
+  1206
+ ],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x200GRandom (2 ports, same speed: 200G at ids 1, 6), seed 1, main bench, R 0",
+ "map_ports": [
+  1,
+  6
+ ],
+ "name": "rnd_mx2x200GRandom_s1_main_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 0,
+ "nrx": 286,
+ "beats": 16
+}

@@ -1,0 +1,54 @@
+{
+ "source": "rxInvalidCycles800G_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/rxInvalidCycles800G_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 15 (spec <card-15>) on one 800G port at id 4 (slots 0, 2, 4, 6): 115 B frames back to back at the shortest gaps A5 allows (spec <a5>: each frame fills one IF-PRX cycle, /T/ in lane 3 of column 15, and the next /S/ is in column 0 of the port's next cycle, right after it), so invalid cycles fall between them, where the PCS moves alignment-marker gaps; and inside the gap after a 64 B frame. Each slot, valid or not, still has its IF-RXC beat (rxc_vld = 0 when it carries no segment, rxc_port its prx_port); the packets are those of the run with no gaps (metamorphic.py card15 against rxInvalidCyclesRef). Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-15-expected>): Delivered packets identical to the run with no gaps. Items and their checks: #1 Delivered packets identical to the run with no gaps: paired run card15 (rxInvalidCycles vs rxInvalidCyclesRef).",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 0,
+  "beats_out": 0,
+  "packets_in": 0,
+  "packets_out": 0,
+  "frames_in": 7
+ },
+ "map_ports": [
+  4
+ ],
+ "trace_length": 25,
+ "cards": [
+  15
+ ],
+ "name": "s1_rxInvalidCycles800G_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 25,
+ "nrx": 25,
+ "beats": 0
+}

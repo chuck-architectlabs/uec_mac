@@ -1,0 +1,137 @@
+{
+ "card12Overflow": {
+  "build": "S16x2",
+  "port": 2,
+  "beat": 12,
+  "of": 36,
+  "cycle": 23,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP0": {
+  "build": "S16x2",
+  "port": 0,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP2": {
+  "build": "S16x2",
+  "port": 2,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP4": {
+  "build": "S16x2",
+  "port": 4,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP6": {
+  "build": "S16x2",
+  "port": 6,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card12Overflow_S8x4": {
+  "build": "S8x4",
+  "port": 2,
+  "beat": 12,
+  "of": 36,
+  "cycle": 23,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP0_S8x4": {
+  "build": "S8x4",
+  "port": 0,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP2_S8x4": {
+  "build": "S8x4",
+  "port": 2,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP4_S8x4": {
+  "build": "S8x4",
+  "port": 4,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card22OvfP6_S8x4": {
+  "build": "S8x4",
+  "port": 6,
+  "beat": 14,
+  "of": 36,
+  "cycle": 13,
+  "occ": 224,
+  "region": 256
+ },
+ "card12Overflow_S4x6": {
+  "build": "S4x6",
+  "port": 2,
+  "beat": 16,
+  "of": 48,
+  "cycle": 27,
+  "occ": 168,
+  "region": 192
+ },
+ "card22OvfP0_S4x6": {
+  "build": "S4x6",
+  "port": 0,
+  "beat": 20,
+  "of": 48,
+  "cycle": 19,
+  "occ": 168,
+  "region": 192
+ },
+ "card22OvfP2_S4x6": {
+  "build": "S4x6",
+  "port": 2,
+  "beat": 20,
+  "of": 48,
+  "cycle": 19,
+  "occ": 168,
+  "region": 192
+ },
+ "card22OvfP4_S4x6": {
+  "build": "S4x6",
+  "port": 4,
+  "beat": 20,
+  "of": 48,
+  "cycle": 19,
+  "occ": 168,
+  "region": 192
+ },
+ "card22OvfP6_S4x6": {
+  "build": "S4x6",
+  "port": 6,
+  "beat": 20,
+  "of": 48,
+  "cycle": 19,
+  "occ": 168,
+  "region": 192
+ }
+}

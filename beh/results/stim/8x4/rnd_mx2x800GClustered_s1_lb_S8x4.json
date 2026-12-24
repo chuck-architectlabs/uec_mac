@@ -1,0 +1,110 @@
+{
+ "pacing": {
+  "0": "bursty",
+  "4": "line"
+ },
+ "source": "gen_random.py, matrix row mx2x800GClustered",
+ "map": "mx2x800GClustered",
+ "map_desc": "2 ports, same speed: 800G at ids 0, 4",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "0": 2,
+  "4": 2
+ },
+ "calendar": [
+  0,
+  0,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4
+ ],
+ "R": 1,
+ "R_max": 1,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 37,
+   "thres": 1,
+   "xoff": 489,
+   "xon": 261,
+   "maxLen": 1518,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 37,
+   "size": 6,
+   "thres": 1,
+   "xoff": 88,
+   "xon": 82,
+   "maxLen": 1518,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  1224,
+  881,
+  675,
+  163,
+  111,
+  112,
+  183,
+  171,
+  235,
+  518,
+  134,
+  1445,
+  839,
+  185,
+  1338,
+  89,
+  213,
+  178,
+  257,
+  218,
+  78,
+  100,
+  235,
+  99,
+  119,
+  190,
+  1397,
+  286,
+  367,
+  238,
+  189,
+  145,
+  160,
+  1496,
+  242,
+  1446
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 8,
+  "NUM_SEG": 4,
+  "R": 1,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x800GClustered (2 ports, same speed: 800G at ids 0, 4), seed 1, loopback bench (IF-PRX = IF-PTX), R 1",
+ "map_ports": [
+  0,
+  4
+ ],
+ "name": "rnd_mx2x800GClustered_s1_lb_S8x4",
+ "build": "8x4",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 72
+}

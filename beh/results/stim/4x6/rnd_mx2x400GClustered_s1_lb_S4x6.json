@@ -1,0 +1,91 @@
+{
+ "pacing": {
+  "2": "line",
+  "4": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx2x400GClustered",
+ "map": "mx2x400GClustered",
+ "map_desc": "2 ports, same speed: 400G at ids 2, 4",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "2": 1,
+  "4": 1
+ },
+ "calendar": [
+  2,
+  2,
+  4,
+  4,
+  null,
+  null,
+  null,
+  null
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "2": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 0,
+   "size": 37,
+   "thres": 2,
+   "xoff": 522,
+   "xon": 175,
+   "maxLen": 1536,
+   "inMap": true
+  },
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 1,
+   "base": 37,
+   "size": 5,
+   "thres": 0,
+   "xoff": 68,
+   "xon": 64,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  150,
+  1527,
+  1005,
+  1169,
+  1520,
+  189,
+  191,
+  157,
+  1003,
+  152,
+  171,
+  112,
+  216,
+  243,
+  167,
+  195,
+  1982
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 4,
+  "NUM_SEG": 6,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx2x400GClustered (2 ports, same speed: 400G at ids 2, 4), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  2,
+  4
+ ],
+ "name": "rnd_mx2x400GClustered_s1_lb_S4x6",
+ "build": "4x6",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 59
+}

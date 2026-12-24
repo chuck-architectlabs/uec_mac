@@ -1,0 +1,54 @@
+{
+ "source": "txCard6TwoEnds200G_S4x6",
+ "source_path": "spec/formal/run/build/vera2/traces/txCard6TwoEnds200G_S4x6.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 6,
+  "SEG_W": 4,
+  "EOP_BYTES_W": 5,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 6 (spec <card-6>) on one 200G port at id 5 (slot 2) with NUM_SEG = 6, so its beat is spread over consecutive beats: a 236 B packet; then a beat with its tail and a whole 64 B packet (2 ends); a beat with a whole 64 B packet and the head of a 200 B packet (2 starts); and a beat with that tail and a 64 B packet. All five packets are sent in order with D6 gaps and no extra idle column. Build matrix (spec <build-matrix>): SEG_W x NUM_SEG = 4 x 6 (IN_W 24). Expected (spec <card-6-expected>): All four packets sent in order, at line rate. Items and their checks: #1 All four packets sent in order: clause ptxFramesMatchPackets; clause txFramesComplete | #2 at line rate: card check card6LineRate (txCard6TwoEnds).",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [],
+  "dropped_segments": [],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 4,
+  "beats_out": 4,
+  "packets_in": 5,
+  "packets_out": 5,
+  "frames_in": 0
+ },
+ "map_ports": [
+  5
+ ],
+ "trace_length": 52,
+ "cards": [
+  6
+ ],
+ "name": "s1_txCard6TwoEnds200G_S4x6",
+ "build": "4x6",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 51,
+ "nrx": 52,
+ "beats": 4
+}

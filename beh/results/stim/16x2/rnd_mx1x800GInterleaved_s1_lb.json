@@ -1,0 +1,75 @@
+{
+ "pacing": {
+  "4": "line"
+ },
+ "source": "gen_random.py, matrix row mx1x800GInterleaved",
+ "map": "mx1x800GInterleaved",
+ "map_desc": "1 port: 800G at id 4",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "4": 2
+ },
+ "calendar": [
+  4,
+  null,
+  4,
+  null,
+  4,
+  null,
+  4,
+  null
+ ],
+ "R": 2,
+ "R_max": 2,
+ "cfg": {
+  "4": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 2,
+   "base": 0,
+   "size": 7,
+   "thres": 1,
+   "xoff": 81,
+   "xon": 80,
+   "maxLen": 2000,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  244,
+  161,
+  251,
+  874,
+  188,
+  1171,
+  85,
+  106,
+  831,
+  140,
+  994,
+  137,
+  159,
+  186,
+  1741,
+  1986
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 2,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx1x800GInterleaved (1 port: 800G at id 4), seed 1, loopback bench (IF-PRX = IF-PTX), R 2",
+ "map_ports": [
+  4
+ ],
+ "name": "rnd_mx1x800GInterleaved_s1_lb",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 42
+}

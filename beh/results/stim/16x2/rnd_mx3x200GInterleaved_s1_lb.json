@@ -1,0 +1,103 @@
+{
+ "pacing": {
+  "0": "line",
+  "3": "line",
+  "7": "bursty"
+ },
+ "source": "gen_random.py, matrix row mx3x200GInterleaved",
+ "map": "mx3x200GInterleaved",
+ "map_desc": "3 ports, same speed: 200G at ids 0, 3, 7",
+ "seed": 1,
+ "bench": "lb",
+ "ports": {
+  "0": 0,
+  "3": 0,
+  "7": 0
+ },
+ "calendar": [
+  0,
+  null,
+  3,
+  null,
+  null,
+  7,
+  null,
+  null
+ ],
+ "R": 0,
+ "R_max": 0,
+ "cfg": {
+  "0": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 0,
+   "size": 12,
+   "thres": 1,
+   "xoff": 276,
+   "xon": 55,
+   "maxLen": 1518,
+   "inMap": true
+  },
+  "3": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 12,
+   "size": 4,
+   "thres": 2,
+   "xoff": 46,
+   "xon": 35,
+   "maxLen": 1518,
+   "inMap": true
+  },
+  "7": {
+   "enTx": true,
+   "enRx": true,
+   "speed": 0,
+   "base": 16,
+   "size": 12,
+   "thres": 0,
+   "xoff": 167,
+   "xon": 160,
+   "maxLen": 9216,
+   "inMap": true
+  }
+ },
+ "tx_lengths": [
+  95,
+  793,
+  124,
+  249,
+  161,
+  78,
+  864,
+  739,
+  191,
+  977,
+  878,
+  473,
+  804,
+  811
+ ],
+ "rx_lengths": [],
+ "params": {
+  "SEG_W": 16,
+  "NUM_SEG": 2,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Random good traffic (message item 6b) on port map mx3x200GInterleaved (3 ports, same speed: 200G at ids 0, 3, 7), seed 1, loopback bench (IF-PRX = IF-PTX), R 0",
+ "map_ports": [
+  0,
+  3,
+  7
+ ],
+ "name": "rnd_mx3x200GInterleaved_s1_lb",
+ "build": "16x2",
+ "D_BP": 2,
+ "loopback": 1,
+ "ntx": 0,
+ "nrx": 0,
+ "beats": 33
+}

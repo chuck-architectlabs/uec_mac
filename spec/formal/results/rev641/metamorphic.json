@@ -1,0 +1,1193 @@
+{
+ "card8": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card8AmGapsPm4",
+     "ref": "card8AmGapsPm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 12,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card8AmGapsPm4",
+     "ref": "card8AmGapsPm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 12,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card8AmGapsPm4",
+     "ref": "card8AmGapsPm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 12,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card8Single": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "txAmGaps",
+     "ref": "txAmGapsRef",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps200G",
+     "ref": "txAmGapsRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps400G",
+     "ref": "txAmGapsRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps800G",
+     "ref": "txAmGapsRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "txAmGaps",
+     "ref": "txAmGapsRef",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps200G",
+     "ref": "txAmGapsRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps400G",
+     "ref": "txAmGapsRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps800G",
+     "ref": "txAmGapsRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "txAmGaps",
+     "ref": "txAmGapsRef",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps200G",
+     "ref": "txAmGapsRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps400G",
+     "ref": "txAmGapsRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "txAmGaps800G",
+     "ref": "txAmGapsRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 3,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the DIC before its second frame changed",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card15": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "rxInvalidCycles",
+     "ref": "rxInvalidCyclesRef",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles200G",
+     "ref": "rxInvalidCyclesRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles400G",
+     "ref": "rxInvalidCyclesRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles800G",
+     "ref": "rxInvalidCyclesRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "rxInvalidCycles",
+     "ref": "rxInvalidCyclesRef",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles200G",
+     "ref": "rxInvalidCyclesRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles400G",
+     "ref": "rxInvalidCyclesRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles800G",
+     "ref": "rxInvalidCyclesRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "rxInvalidCycles",
+     "ref": "rxInvalidCyclesRef",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles200G",
+     "ref": "rxInvalidCyclesRef200G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 5: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 5: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles400G",
+     "ref": "rxInvalidCyclesRef400G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 6: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 6: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "rxInvalidCycles800G",
+     "ref": "rxInvalidCyclesRef800G",
+     "ok": true,
+     "problems": [],
+     "compared": 7,
+     "negatives": [
+      {
+       "mutation": "port 4: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 4: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card17": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card17Reconfig",
+     "ref": "card17Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 40,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: one extra idle column more than the reference",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card17Reconfig",
+     "ref": "card17Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 40,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: one extra idle column more than the reference",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card17Reconfig",
+     "ref": "card17Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 40,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: one extra idle column more than the reference",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card18": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card18SlotsInterleaved",
+     "ref": "card18SlotsClustered",
+     "ok": true,
+     "problems": [],
+     "compared": 28,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card18SlotsInterleaved",
+     "ref": "card18SlotsClustered",
+     "ok": true,
+     "problems": [],
+     "compared": 28,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card18SlotsInterleaved",
+     "ref": "card18SlotsClustered",
+     "ok": true,
+     "problems": [],
+     "compared": 28,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: byte 20 of its first IF-RXC packet flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: the FCS cause bit of its last packet flipped",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card12": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card12Overflow",
+     "ref": "card12Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card12Overflow",
+     "ref": "card12Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card12Overflow",
+     "ref": "card12Reference",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card19": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card19BeatRulePm4",
+     "ref": "card19BeatRulePm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 4,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card19BeatRulePm4",
+     "ref": "card19BeatRulePm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 4,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card19BeatRulePm4",
+     "ref": "card19BeatRulePm4Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 4,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card29": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card29Bp_thres0_R0",
+     "ref": "card29Bp_thres0_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 16,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres0_R17",
+     "ref": "card29Bp_thres0_R17Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 14,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R0",
+     "ref": "card29Bp_thres4_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 19,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R17",
+     "ref": "card29Bp_thres4_R17Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 18,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card29Bp_thres0_R0",
+     "ref": "card29Bp_thres0_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 17,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres0_R13",
+     "ref": "card29Bp_thres0_R13Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 17,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R0",
+     "ref": "card29Bp_thres4_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 15,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R13",
+     "ref": "card29Bp_thres4_R13Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 18,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card29Bp_thres0_R0",
+     "ref": "card29Bp_thres0_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 15,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres0_R17",
+     "ref": "card29Bp_thres0_R17Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 18,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R0",
+     "ref": "card29Bp_thres4_R0Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 14,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    },
+    {
+     "run": "card29Bp_thres4_R17",
+     "ref": "card29Bp_thres4_R17Ref",
+     "ok": true,
+     "problems": [],
+     "compared": 13,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "card34": {
+  "S16x2": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card34SeqErr",
+     "ref": "card34SeqErrRef",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S4x6": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card34SeqErr",
+     "ref": "card34SeqErrRef",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  },
+  "S8x4": {
+   "ok": true,
+   "instances": [
+    {
+     "run": "card34SeqErr",
+     "ref": "card34SeqErrRef",
+     "ok": true,
+     "problems": [],
+     "compared": 9,
+     "negatives": [
+      {
+       "mutation": "port 0: byte 20 of its first IF-PTX frame flipped",
+       "fired": true
+      },
+      {
+       "mutation": "port 0: a frame cut by underrun",
+       "fired": true
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

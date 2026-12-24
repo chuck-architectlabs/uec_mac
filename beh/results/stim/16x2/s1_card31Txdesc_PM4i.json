@@ -1,0 +1,212 @@
+{
+ "source": "card31Txdesc_PM4i",
+ "source_path": "spec/formal/run/build/vera2/traces/card31Txdesc_PM4i.json",
+ "params": {
+  "MAX_PORTS": 8,
+  "OUT_N": 16,
+  "NUM_SEG": 2,
+  "SEG_W": 16,
+  "EOP_BYTES_W": 7,
+  "FCS_PRESENT": 1,
+  "MAX_PKT_BYTES": 9216,
+  "TX_DF_DEPTH": 256,
+  "AW": 8,
+  "BANK_W": 5,
+  "TX_DF_MEM_RD_LAT": 1,
+  "RX_FIFO_DEPTH_MAX": 4,
+  "PCS_RTN_DLY": 7,
+  "MC_LIST_N": 8,
+  "R": 0,
+  "D_BP": 2
+ },
+ "description": "Card 31's (spec <card-31>) boundary version (TXDESC record forms), run PM-4i of spec/step1/cards/card31: port 0's directed beats for every record form (whole, sop, mid, eop and their pairs, forced ends with and without words, oversize cuts, runts beside packets, BEAT_RULE, SEG_OUTSIDE, every L mod 8, GENERATE, PASS, CORRUPT) and the other ports' random beats, cut with the other ports' random beats to about 6 KB on port 0 and 700 B elsewhere, each ended before the port's first packet over 2000 B (the random oversize jumbos); port 6 is disabled from reset, sends two packets that are discarded (TX_DISABLED), and is enabled 8 cycles after its last beat. Paced at 90% of each port's rate. The boundary judges D1-D3 (ramWritesMatchBeats, frames, STAT-TX and ERR-TX events); the TXDESC record covers are Step 1 SVA. Expected (spec <card-31-expected>): One TXDESC record per beat that writes words or ends a packet, 1 clk_txc after it (REQ-PCK-005); each piece's sop, eop and nw match the beat; len, fcs_ctrl and bad on EOP pieces; no piece for the runt or for discarded segments; buffer words per REQ-RAM-001 and 002; frames match the model; every record form covered on every build. Items and their checks: #1 One TXDESC record per beat that writes words or ends a packet, 1 clk_txc after it (REQ-PCK-005): Step 1 S1-OB-20 | #2 each piece's sop, eop and nw match the beat: Step 1 S1-OB-26 | #3 len, fcs_ctrl and bad on EOP pieces: Step 1 S1-OB-26 | #4 no piece for the runt or for discarded segments: Step 1 S1-OB-26; clause ramWritesMatchBeats | #5 buffer words per REQ-RAM-001 and 002: clause ramWritesMatchBeats | #6 frames match the model: clause ptxFramesMatchPackets | #7 every record form covered on every build: Step 1 S1-OB-27.",
+ "filters": {
+  "good_only": true,
+  "drop_cut": false,
+  "freeze_cfg": false
+ },
+ "report": {
+  "dropped_packets": [
+   {
+    "port": 0,
+    "ord": 22,
+    "L": 256,
+    "first": 97,
+    "why": [
+     "SOP_IN_PKT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 24,
+    "L": 384,
+    "first": 108,
+    "why": [
+     "SOP_IN_PKT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 26,
+    "L": 256,
+    "first": 123,
+    "why": [
+     "SOP_IN_PKT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 28,
+    "L": 40,
+    "first": 127,
+    "why": [
+     "RUNT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 29,
+    "L": 40,
+    "first": 142,
+    "why": [
+     "RUNT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 30,
+    "L": 40,
+    "first": 148,
+    "why": [
+     "RUNT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 32,
+    "L": 41,
+    "first": 151,
+    "why": [
+     "RUNT"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 33,
+    "L": 1546,
+    "first": 162,
+    "why": [
+     "OVERSIZE"
+    ]
+   },
+   {
+    "port": 0,
+    "ord": 34,
+    "L": 1546,
+    "first": 216,
+    "why": [
+     "OVERSIZE"
+    ]
+   }
+  ],
+  "dropped_segments": [
+   {
+    "cycle": 3,
+    "port": 6,
+    "seg": 1,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 11,
+    "port": 6,
+    "seg": 0,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 11,
+    "port": 6,
+    "seg": 1,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 19,
+    "port": 6,
+    "seg": 0,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 19,
+    "port": 6,
+    "seg": 1,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 20,
+    "port": 6,
+    "seg": 1,
+    "why": "disabled port"
+   },
+   {
+    "cycle": 25,
+    "port": 4,
+    "seg": 1,
+    "why": "SEG_OUTSIDE"
+   },
+   {
+    "cycle": 25,
+    "port": 4,
+    "seg": 0,
+    "why": "SEG_OUTSIDE"
+   },
+   {
+    "cycle": 136,
+    "port": 0,
+    "seg": 1,
+    "why": "SEG_OUTSIDE"
+   },
+   {
+    "cycle": 136,
+    "port": 0,
+    "seg": 0,
+    "why": "SEG_OUTSIDE"
+   },
+   {
+    "cycle": 142,
+    "port": 0,
+    "seg": 1,
+    "why": "SEG_OUTSIDE"
+   },
+   {
+    "cycle": 153,
+    "port": 0,
+    "seg": 0,
+    "why": "BEAT_RULE"
+   }
+  ],
+  "dropped_frames": [],
+  "notes": [],
+  "beats_in": 65,
+  "beats_out": 40,
+  "packets_in": 42,
+  "packets_out": 33,
+  "frames_in": 0
+ },
+ "map_ports": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "trace_length": 318,
+ "cards": [
+  31
+ ],
+ "name": "s1_card31Txdesc_PM4i",
+ "build": "16x2",
+ "R": 0,
+ "D_BP": 2,
+ "loopback": 0,
+ "ntx": 318,
+ "nrx": 318,
+ "beats": 40
+}

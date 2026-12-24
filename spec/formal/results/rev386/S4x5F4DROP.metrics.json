@@ -1,0 +1,56 @@
+{
+ "traces": 9,
+ "metrics": {
+  "txStartLatency": {
+   "samples": 0,
+   "min": null,
+   "max": null,
+   "values": {}
+  },
+  "rxSopLatency": {
+   "samples": 239,
+   "min": 2,
+   "max": 34,
+   "values": {
+    "2": 26,
+    "3": 37,
+    "4": 14,
+    "5": 9,
+    "6": 27,
+    "7": 2,
+    "8": 4,
+    "9": 13,
+    "10": 57,
+    "11": 10,
+    "13": 2,
+    "14": 4,
+    "17": 1,
+    "18": 19,
+    "26": 11,
+    "34": 3
+   }
+  },
+  "rxcSlotDelay": {
+   "samples": 884,
+   "min": 2,
+   "max": 2,
+   "values": {
+    "2": 884
+   }
+  },
+  "ptxExtraIdle": {
+   "samples": 839,
+   "min": 0,
+   "max": 0,
+   "values": {
+    "0": 839
+   }
+  }
+ },
+ "variantBins": {
+  "daPassed": 221,
+  "badSfdDropped": 56,
+  "ctlDropped": 40,
+  "ctlErrDropped": 2
+ }
+}
