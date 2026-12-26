@@ -1,0 +1,7 @@
+repo /home/chuck/eth_mac_crc_pilot rev 79ec25533a3f4b99f0d36123cc7b1c21aaabc579
+f3d90795698e523d src/rtl/eth_crc_words.sv
+b25426fd6be1ebd5 src/rtl/eth_crc_lut.sv
+a1d05c6048ae311c src/rtl/eth_crc_expand.sv
+c47f858eb4796885 src/rtl/eth_crc_mul.sv
+8d91ff6c16eedfd7 src/rtl/eth_crc_mat.sv
+6292262e5991c175 src/rtl/eth_mac_crc_pilot.sv

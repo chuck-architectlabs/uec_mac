@@ -1,0 +1,8 @@
+repo /home/chuck/eth_mac_crc_mint2 rev fb86381d141949da4d9bea288a1ccf3e8025b898
+f3d90795698e523d src/rtl/eth_crc_words.sv
+b25426fd6be1ebd5 src/rtl/eth_crc_lut.sv
+a1d05c6048ae311c src/rtl/eth_crc_expand.sv
+c47f858eb4796885 src/rtl/eth_crc_mul.sv
+1662d087fb5574c0 src/rtl/eth_crc_mul2.sv
+8d91ff6c16eedfd7 src/rtl/eth_crc_mat.sv
+3a2ffc3008f99f49 src/rtl/eth_mac_crc_pilot.sv

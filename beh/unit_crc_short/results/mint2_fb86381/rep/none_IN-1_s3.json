@@ -1,0 +1,22 @@
+{
+ "stim": "/home/chuck/uec_mac/mac_top_pack_unpack_pilot/beh/unit_crc_short/out/mint2_fb86381/stim/none_IN-1_s3",
+ "cal": "IN-1",
+ "mode": "none",
+ "directed": false,
+ "cycles": 20017,
+ "good": 5750,
+ "good_ok": 5750,
+ "good_fail": 0,
+ "good_port_moved": 0,
+ "extra_results": 0,
+ "out_ch_bad": 0,
+ "shorts": 0,
+ "shorts_split": 0,
+ "shorts_idle_between": 0,
+ "short_lengths": [],
+ "two_endings_with_short": 0,
+ "first_fails": [],
+ "first_port_moves": [],
+ "first_extra": [],
+ "verdict": "PASS"
+}
